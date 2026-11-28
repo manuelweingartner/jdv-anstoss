@@ -1,57 +1,51 @@
 {
-  "stand": "2026-11-27T17:00:28+01:00",
+  "stand": "2026-11-28T17:00:12+01:00",
   "lauf": "1700",
   "fotos": [
     {
       "id": "1700-1",
-      "titel": "«Schönheitsfehler» – Blocher kritisiert SVP-Ticket und bringt Schnegg zurück ins Spiel",
-      "was": "Christoph Blocher im Porträt, gestikulierend, als SVP-Doyen vor Mikrofonen",
-      "richtung": "Mechanik: Rollenrede aus Sicht des Abgebildeten. Achse: offiziell längst abgetreten gegen das selbstverständliche letzte Wort über das Ticket der eigenen Partei.",
+      "titel": "Handgemenge im Bundeshaus – Neues Video zeigt weitere Details der Bundeshaus-Rangelei",
+      "was": "Handgemenge im Bundeshaus, Neues Video zeigt weitere Details der Bundeshaus-Rangelei",
+      "richtung": "",
       "grund": "breit",
       "raum": "schweiz",
       "quelle": "SRF",
       "auch_bei": [
-        "20 Minuten",
-        "NZZ"
+        "20 Minuten"
       ],
-      "artikel": "https://www.srf.ch/news/schweiz/schoenheitsfehler-blocher-kritisiert-svp-ticket-und-bringt-schnegg-zurueck-ins-spiel",
-      "bild": "https://www.srf.ch/static/cms/images/branded_srf_news/b0991a.jpg",
-      "zeit": "2026-11-27T14:35+01:00"
+      "artikel": "https://www.srf.ch/news/schweiz/handgemenge-im-bundeshaus-neues-video-zeigt-weitere-details-der-bundeshaus-rangelei",
+      "bild": "https://www.srf.ch/static/cms/images/branded_srf_news/dd2825.jpg",
+      "zeit": "2026-11-28T14:48+01:00"
     },
     {
       "id": "1700-2",
-      "titel": "Warnung an Putin: Trump ändert einseitig Erklärung mit Rutte",
-      "was": "Trump und Nato-Generalsekretär Rutte beim Handschlag vor Flaggen",
-      "richtung": "Mechanik: Umetikettieren derselben Handlung. Achse: gemeinsam vereinbarte Erklärung gegen einen Partner, der sie nachträglich allein umschreibt, während der andere weiterlächelt.",
+      "titel": "Neues Video zeigt, wie weit Graber beim Bundeshaus-Gerangel ging",
+      "was": "Neues Video zeigt, wie weit Graber beim Bundeshaus-Gerangel ging",
+      "richtung": "",
       "grund": "breit",
-      "raum": "weltweit",
-      "quelle": "taz",
+      "raum": "schweiz",
+      "quelle": "20 Minuten",
       "auch_bei": [
-        "NZZ"
+        "SRF"
       ],
-      "artikel": "https://taz.de/Warnung-an-Putin/!6233818/",
-      "bild": "https://taz.de/picture/8891771/948/42647069.jpeg",
-      "zeit": "2026-11-27T12:45+01:00"
+      "artikel": "https://www.20min.ch/story/bundesratskandidat-neues-video-zeigt-wie-weit-graber-beim-bundeshaus-gerangel-ging-103675086",
+      "bild": "https://image.20min.ch/2026/11/28/fa2fd715-19af-43ad-93e8-99f378dbd08f.png?s=fc476986fdf50ce4e76d5221b01163d7",
+      "zeit": "2026-11-28T10:49+01:00"
     },
     {
       "id": "1700-3",
-      "titel": "Stärkung der Expertise – Schweiz und Frankreich unterzeichnen Weltall-Absichtserklärung",
-      "was": "Bundesrat Pfister und französische Amtskollegin unterzeichnen Dokument, Handschlag vor Flaggen",
-      "richtung": "Mechanik: Grössenordnung an etwas Unpassendem messen. Achse: Ambition Weltall gegen die Unverbindlichkeit einer blossen Absichtserklärung am Konferenztisch.",
+      "titel": "Nvidia-Affäre: Donald Trump, der Sex und die Frage nach Hochverrat – Meinung",
+      "was": "Nvidia-Affäre: Donald Trump, der Sex und die Frage nach Hochverrat, Meinung",
+      "richtung": "",
       "grund": "memetauglich",
-      "raum": "schweiz",
-      "quelle": "SRF",
+      "raum": "weltweit",
+      "quelle": "Spiegel",
       "auch_bei": [],
-      "artikel": "https://www.srf.ch/news/schweiz/staerkung-der-expertise-schweiz-und-frankreich-unterzeichnen-weltall-absichtserklaerung",
-      "bild": "https://www.srf.ch/static/cms/images/branded_srf_news/ac141c3.jpg",
-      "zeit": "2026-11-27T16:14+01:00"
+      "artikel": "https://www.spiegel.de/ausland/nvidia-affaere-donald-trump-der-sex-und-die-frage-nach-hochverrat-meinung-a-80b99851-30e6-4141-8914-f3b1bb1e3576#ref=rss",
+      "bild": "https://cdn.prod.www.spiegel.de/images/35f21051-9f04-4a18-8e75-1dfa37ad61f3_w520_r2.08_fpx57.5_fpy50.jpg",
+      "zeit": "2026-11-28T16:06+01:00"
     }
   ],
-  "erwartet": [
-    {
-      "wann": "heute im Lauf des Abends",
-      "was": "BSW-Parteitag in Dresden: Parteispitze auf der Bühne, Jubel- und Abstimmungsbilder mit hochgehaltenen Stimmkarten"
-    }
-  ],
-  "hinweis": ""
+  "erwartet": [],
+  "hinweis": "Auswahl ohne Modell zusammengestellt, Details in tages-anstoss.log."
 }
