@@ -1,51 +1,58 @@
 {
-  "stand": "2026-11-28T17:00:12+01:00",
+  "stand": "2026-11-29T17:00:25+01:00",
   "lauf": "1700",
   "fotos": [
     {
       "id": "1700-1",
-      "titel": "Handgemenge im Bundeshaus – Neues Video zeigt weitere Details der Bundeshaus-Rangelei",
-      "was": "Handgemenge im Bundeshaus, Neues Video zeigt weitere Details der Bundeshaus-Rangelei",
-      "richtung": "",
+      "titel": "Fertig Feuerwerk: Die Schweizer wollen das Böllern verbieten, weil sie ein Herz für Tiere haben – noch mehr als für den Menschen",
+      "was": "Initiant Roman Huber jubelt mit Unterstützern über das angenommene Feuerwerksverbot",
+      "richtung": "Mechanik: Grössenordnung an etwas Unpassendem messen. Achse: der lauteste Jubel des Sonntags feiert ausgerechnet das Verbot von Lärm.",
       "grund": "breit",
       "raum": "schweiz",
-      "quelle": "SRF",
+      "quelle": "NZZ",
       "auch_bei": [
-        "20 Minuten"
+        "20 Minuten",
+        "Spiegel"
       ],
-      "artikel": "https://www.srf.ch/news/schweiz/handgemenge-im-bundeshaus-neues-video-zeigt-weitere-details-der-bundeshaus-rangelei",
-      "bild": "https://www.srf.ch/static/cms/images/branded_srf_news/dd2825.jpg",
-      "zeit": "2026-11-28T14:48+01:00"
+      "artikel": "https://www.nzz.ch/schweiz/fertig-feuerwerk-die-schweizer-wollen-das-boellern-verbieten-weil-sie-ein-herz-fuer-tiere-haben-noch-mehr-als-fuer-den-menschen-ld.10076379",
+      "bild": "https://img-msp-prod.nzz.ch/2023/07/03/f871f9d6-f387-4136-8f00-f78b8b4a1a64.jpeg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=3400,3400,x1011,y0",
+      "zeit": "2026-11-29T15:18+01:00"
     },
     {
       "id": "1700-2",
-      "titel": "Neues Video zeigt, wie weit Graber beim Bundeshaus-Gerangel ging",
-      "was": "Neues Video zeigt, wie weit Graber beim Bundeshaus-Gerangel ging",
-      "richtung": "",
+      "titel": "Volksabstimmung: Schweizer votieren für einfachere Waffenexporte",
+      "was": "Bürgerliche Politiker und Bundesrat feiern Ja zu Kriegsmaterialexporten vor Mikrofonen",
+      "richtung": "Mechanik: Umetikettieren derselben Handlung. Achse: Neutralität als heiliges Prinzip gegen Neutralität als Exportprodukt mit Lieferschein.",
       "grund": "breit",
       "raum": "schweiz",
-      "quelle": "20 Minuten",
+      "quelle": "Tagesschau",
       "auch_bei": [
-        "SRF"
+        "NZZ",
+        "Spiegel"
       ],
-      "artikel": "https://www.20min.ch/story/bundesratskandidat-neues-video-zeigt-wie-weit-graber-beim-bundeshaus-gerangel-ging-103675086",
-      "bild": "https://image.20min.ch/2026/11/28/fa2fd715-19af-43ad-93e8-99f378dbd08f.png?s=fc476986fdf50ce4e76d5221b01163d7",
-      "zeit": "2026-11-28T10:49+01:00"
+      "artikel": "https://www.tagesschau.de/ausland/europa/schweiz-waffenexporte-volksabstimmung-100.html",
+      "bild": "https://images.tagesschau.de/image/b86acfe4-1b0f-40af-adcb-9480f3ce83b1/AAABohxXKAY/AAABnSSvrFg/16x9-big/flyer-112.jpg?width=1280",
+      "zeit": "2026-11-29T15:08+01:00"
     },
     {
       "id": "1700-3",
-      "titel": "Nvidia-Affäre: Donald Trump, der Sex und die Frage nach Hochverrat – Meinung",
-      "was": "Nvidia-Affäre: Donald Trump, der Sex und die Frage nach Hochverrat, Meinung",
-      "richtung": "",
+      "titel": "Mitte-Rezept zur Ehepaarbesteuerung wird abgelehnt",
+      "was": "Mitte-Präsident Bregy mit enttäuschter Miene vor Kameras nach dem Nein",
+      "richtung": "Mechanik: Rollenrede aus Sicht des Abgebildeten. Achse: die Familienpartei rettet die Ehe, und das Volk will lieber getrennt veranlagt werden.",
       "grund": "memetauglich",
-      "raum": "weltweit",
-      "quelle": "Spiegel",
+      "raum": "schweiz",
+      "quelle": "20 Minuten",
       "auch_bei": [],
-      "artikel": "https://www.spiegel.de/ausland/nvidia-affaere-donald-trump-der-sex-und-die-frage-nach-hochverrat-meinung-a-80b99851-30e6-4141-8914-f3b1bb1e3576#ref=rss",
-      "bild": "https://cdn.prod.www.spiegel.de/images/35f21051-9f04-4a18-8e75-1dfa37ad61f3_w520_r2.08_fpx57.5_fpy50.jpg",
-      "zeit": "2026-11-28T16:06+01:00"
+      "artikel": "https://www.20min.ch/story/fairnessinitiative-der-mitte-stimmbevoelkerung-sagt-mit-nein-103672938",
+      "bild": "https://image.20min.ch/2026/11/29/caa76873-a0b8-451d-af8f-03af888680b1.jpg?s=50bf44da621c79760db2967587d2299b",
+      "zeit": "2026-11-29T16:12+01:00"
     }
   ],
-  "erwartet": [],
-  "hinweis": "Auswahl ohne Modell zusammengestellt, Details in tages-anstoss.log."
+  "erwartet": [
+    {
+      "wann": "heute ab 20:00",
+      "was": "Wahlabend in Spanien, Sánchez und Rivalen auf der Bühne vor Anhängern"
+    }
+  ],
+  "hinweis": ""
 }
