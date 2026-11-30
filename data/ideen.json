@@ -1,6 +1,6 @@
 {
   "datum": "2026-11-30",
-  "hinweis": "10 Vorschläge, Dubletten-Check läuft noch.",
+  "hinweis": "1 Idee aussortiert und nicht ersetzt, Liste hat 9 statt 10.",
   "fertig": true,
   "ideen": [
     {
@@ -19,6 +19,21 @@
       }
     },
     {
+      "id": "2026-11-30-1944-02",
+      "typ": "politisch-aktuell",
+      "stichwort": "Kiews Kraftwerke über fünfzig Mal bombardiert, gleiche Woche verlängert Nato-Mitglied Türkei zärtlich den Gasvertrag mit Gazprom",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Russland hat Kiews Kraftwerke dieses Jahr über fünfzig Mal bombardiert. Gleiche Woche, Nato-Mitglied Türkei so: Gazprom, Schatz, Gasvertrag drei Jahre verlängert, gern auch länger.",
+      "jury": {
+        "anker": true,
+        "witz": false,
+        "neu": false
+      }
+    },
+    {
       "id": "2026-11-30-1944-03",
       "typ": "politisch-aktuell",
       "stichwort": "Schweizer Dschihadisten im Irak, die SVP prüft, ob sie rückwirkend Ausländer waren",
@@ -31,21 +46,6 @@
         "anker": true,
         "witz": true,
         "neu": true
-      }
-    },
-    {
-      "id": "2026-11-30-1944-04",
-      "typ": "politisch-aktuell",
-      "stichwort": "UBS-Sorgenbarometer: Gesundheitskosten sind die grösste Sorge, am selben Wochenende Ja zu einfacheren Waffenexporten, gespielte Ratlosigkeit mit Krankenkassen-Logik",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "steil",
-      "haltbarkeit": "tagesgebunden",
-      "format": "frei",
-      "text": "Seh ich das richtig, die grösste Sorge im UBS-Sorgenbarometer sind Gesundheitskosten, und am selben Wochenende erleichtert die Schweiz Waffenexporte? Die Verletzten versichert ja eine andere Krankenkasse.",
-      "jury": {
-        "anker": true,
-        "witz": true,
-        "neu": false
       }
     },
     {
@@ -79,48 +79,33 @@
       }
     },
     {
-      "id": "2026-11-30-1944-09",
+      "id": "2026-11-30-1944-12",
       "typ": "politisch-aktuell",
-      "stichwort": "Auf einer Bank schlafen: am Bahnhof weggewiesen, in Genf verzinst",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "mittel",
-      "haltbarkeit": "evergreen",
-      "format": 1,
-      "text": "Wer am Bahnhof auf einer Bank schläft, wird weggewiesen. Wer in Genf auf einer Bank schläft, wird verzinst.",
-      "jury": {
-        "anker": true,
-        "witz": true,
-        "neu": false
-      }
-    },
-    {
-      "id": "2026-11-30-1944-21",
-      "typ": "politisch-aktuell",
-      "stichwort": "Studie: Europas Aufrüstung bringt der Wirtschaft kaum Schwung, Rheinmetall-Aktionär*innen fragen, welche Wirtschaft gemeint ist",
+      "stichwort": "Die Kundenkarte weiss seit Jahren, wann wir Kondome kaufen, aber Angst vor Überwachung macht die E-ID",
       "plattform": "Threads + Bluesky",
       "schaerfe": "breit",
-      "haltbarkeit": "tagesgebunden",
+      "haltbarkeit": "evergreen",
       "format": "frei",
-      "text": "Studie: Europas Aufrüstung bringt der Wirtschaft kaum Schwung. Rheinmetall-Aktionär*innen fragen, welche Wirtschaft gemeint ist.",
+      "text": "Cumulus weiss seit Jahren, wann wir Kondome kaufen. Und Angst macht uns die E-ID?",
       "jury": {
         "anker": true,
         "neu": true,
-        "witz": true
+        "witz": false
       }
     },
     {
-      "id": "2026-11-30-1944-23",
+      "id": "2026-11-30-1944-26",
       "typ": "politisch-aktuell",
-      "stichwort": "Schweizer Dschihadisten im Irak in Haft, SVP prüft, ob Doppelbürger oder bloss Einzelfälle",
+      "stichwort": "Meeresvögel verraten geheime Fischerboote, gespielte Erleichterung für den Paradeplatz",
       "plattform": "Threads + Bluesky",
-      "schaerfe": "steil",
-      "haltbarkeit": "tagesgebunden",
+      "schaerfe": "breit",
+      "haltbarkeit": "evergreen",
       "format": "frei",
-      "text": "Schweizer Dschihadisten sitzen im Irak in Haft. Die SVP prüft noch, ob es Doppelbürger sind oder bloss Einzelfälle.",
+      "text": "Seevögel verraten jetzt geheime Fischerboote. Zum Glück sitzen am Paradeplatz nur Tauben.",
       "jury": {
         "anker": true,
-        "neu": true,
-        "witz": true
+        "witz": false,
+        "neu": true
       }
     },
     {
