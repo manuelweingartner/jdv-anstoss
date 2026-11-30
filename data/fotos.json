@@ -1,56 +1,61 @@
 {
-  "stand": "2026-11-30T08:05:03+01:00",
-  "lauf": "0804",
+  "stand": "2026-11-30T17:00:30+01:00",
+  "lauf": "1700",
   "fotos": [
     {
-      "id": "0804-1",
-      "titel": "Rechtsruck in Spanien: Die Königsmacher sprechen in der Wahlnacht von Rache",
-      "was": "Feijóo und Abascal jubeln in der Wahlnacht vor Fahnen und Anhängern",
-      "richtung": "Mechanik: Umetikettieren derselben Handlung, der Siegerjubel als etwas anderes gelesen. Achse: Konservative, die sich als bürgerliche Mitte geben, gegen den Juniorpartner, der in derselben Nacht offen",
+      "id": "1700-1",
+      "titel": "Höchste Schweizerin – Katja Christ: «Mein grösster Skandal war Wahl in den Nationalrat»",
+      "was": "Katja Christ mit Blumenstrauss nach der Wahl im Nationalratssaal",
+      "richtung": "Mechanik: Rollenrede aus Sicht der Abgebildeten. Achse: höchste Schweizerin für ein Jahr gegen eine Partei, die im Rat sonst kaum den Ton angibt.",
       "grund": "breit",
-      "raum": "weltweit",
-      "quelle": "NZZ",
-      "auch_bei": [
-        "SRF",
-        "Tagesschau"
-      ],
-      "artikel": "https://www.nzz.ch/international/spaniens-konservative-verlieren-mandate-und-gewinnen-die-wahlen-ld.10078163",
-      "bild": "https://img-msp-prod.nzz.ch/2026/11/29/9ab64f7d-abe7-4f73-9dca-7f81a2169fdb.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=2828,2828,x707,y0",
-      "zeit": "2026-11-30T07:31+01:00"
-    },
-    {
-      "id": "0804-2",
-      "titel": "Arbeitsminister Alexander Schweitzer: Ökonomen zerpflücken Rentenkonzept",
-      "was": "Arbeitsminister Schweitzer präsentiert vor Mikrofonen seinen Rentenentwurf",
-      "richtung": "Mechanik: Rollenrede aus Sicht des Abgebildeten. Achse: ein Konzept, das Renten für Jahrzehnte sichern soll, gegen eine Haltbarkeit von einem Wochenende, bis Union und Ökonomen es zerlegt haben.",
-      "grund": "breit",
-      "raum": "",
-      "quelle": "Spiegel",
-      "auch_bei": [
-        "Tagesschau"
-      ],
-      "artikel": "https://www.spiegel.de/wirtschaft/arbeitsminister-alexander-schweitzer-oekonomen-zerpfluecken-rentenkonzept-a-45fd9307-bce7-4ca3-83a2-de8c16315925#ref=rss",
-      "bild": "https://cdn.prod.www.spiegel.de/images/166e547c-9ad7-4eaa-a102-c8599fb1c984_w520_r2.08_fpx48.65_fpy52.99.jpg",
-      "zeit": "2026-11-30T07:08+01:00"
-    },
-    {
-      "id": "0804-3",
-      "titel": "Artenvielfalt – Schweine befreien den Wald von Neophyten",
-      "was": "Schweine wühlen im Zolliker Wald zwischen Bäumen im Unterholz",
-      "richtung": "Mechanik: Grössenordnung an etwas Unpassendem messen, die Schweine als Massstab für das Bundeshaus. Achse: Tiere räumen in ein paar Tagen auf, während das Parlament zum Sessionsauftakt erst die Trakta",
-      "grund": "memetauglich",
       "raum": "schweiz",
       "quelle": "SRF",
-      "auch_bei": [],
-      "artikel": "https://www.srf.ch/news/schweiz/artenvielfalt-schweine-befreien-den-wald-von-neophyten",
-      "bild": "https://www.srf.ch/static/cms/images/branded_srf_news/f660e6.jpg",
-      "zeit": "2026-11-30T05:51+01:00"
+      "auch_bei": [
+        "20 Minuten"
+      ],
+      "artikel": "https://www.srf.ch/news/schweiz/hoechste-schweizerin-katja-christ-mein-groesster-skandal-war-wahl-in-den-nationalrat",
+      "bild": "https://www.srf.ch/static/cms/images/branded_srf_news/09f672.jpg",
+      "zeit": "2026-11-30T15:36+01:00"
+    },
+    {
+      "id": "1700-2",
+      "titel": "Ein Lobgesang nach schwierigen Tagen: Der Bauernverband stellt sich hinter Thomas Aeschi und Michael Graber",
+      "was": "Aeschi und Graber beim Hearing vor Bauernvertretern am Tisch",
+      "richtung": "Mechanik: Umetikettieren derselben Handlung. Achse: Bundesratshearing gegen Viehschau, bei der die Bauern die Kandidaten wie Zuchtstiere prüfen.",
+      "grund": "breit",
+      "raum": "",
+      "quelle": "NZZ",
+      "auch_bei": [
+        "SRF"
+      ],
+      "artikel": "https://www.nzz.ch/schweiz/ein-lobgesang-nach-schwierigen-tagen-der-bauernverband-stellt-sich-hinter-thomas-aeschi-und-michael-graber-ld.10078427",
+      "bild": "https://img-msp-prod.nzz.ch/2026/11/30/000a96c4-1a62-4380-829c-e7acd86f1473.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=1750,1750,x928,y579",
+      "zeit": "2026-11-30T16:28+01:00"
+    },
+    {
+      "id": "1700-3",
+      "titel": "Trotz SVP-Appell: Michaël Buffat erscheint nach seiner Verurteilung im Nationalrat",
+      "was": "Trotz SVP-Appell: Michaël Buffat erscheint nach seiner Verurteilung im Nationalrat",
+      "richtung": "Mechanik: Grössenordnung an etwas Unpassendem messen. Achse: gemütlicher Sonntagsausflug mit der Familie gegen eine Kulisse aus Kampfjets und Drohnen.",
+      "grund": "breit",
+      "raum": "schweiz",
+      "quelle": "NZZ",
+      "auch_bei": [
+        "SRF"
+      ],
+      "artikel": "https://www.nzz.ch/schweiz/der-svp-nationalrat-michael-buffat-wird-wegen-gewalt-gegen-seine-ex-partnerin-zu-drei-jahren-freiheitsstrafe-verurteilt-ld.10074500",
+      "bild": "https://img-msp-prod.nzz.ch/2026/11/30/afc46b9f-1143-4fad-b0ca-88582dca7b78.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=1935,1935,x568,y0",
+      "zeit": "2026-11-30T16:06+01:00"
     }
   ],
   "erwartet": [
     {
-      "wann": "heute ab 14:30",
-      "was": "Auftakt der Wintersession im Bundeshaus mit Wahl der neuen Ratspräsidien, Blumensträussen, Händeschütteln und Engler bei"
+      "wann": "heute Nachmittag",
+      "was": "Merz und Meloni beim Handschlag in Rom nach der Papstaudienz"
+    },
+    {
+      "wann": "heute im Lauf des Tages",
+      "was": "Erste Hearings der Bundesratskandidaten bei den Fraktionen im Bundeshaus"
     }
   ],
   "hinweis": ""
