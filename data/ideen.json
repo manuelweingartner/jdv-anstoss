@@ -1,6 +1,6 @@
 {
   "datum": "2026-11-30",
-  "hinweis": "9 von 10 da, Dubletten-Check läuft noch.",
+  "hinweis": "3 Ideen aussortiert und nicht ersetzt, Liste hat 7 statt 10.",
   "fertig": true,
   "ideen": [
     {
@@ -49,6 +49,21 @@
       }
     },
     {
+      "id": "2026-11-30-0757-06",
+      "typ": "politisch-aktuell",
+      "stichwort": "Trockenheit ruiniert die Zuckerrübenernte, die Stammtisch-Angst vor dem grünen Zuckerverbot ernst genommen",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Ganze Stammtische hatten Angst, die Grünen nehmen ihnen den Zucker weg. Jetzt erledigt das die Trockenheit bei den Zuckerrüben, ohne Abstimmung, ohne Referendum, ohne Ansprechperson.",
+      "jury": {
+        "anker": true,
+        "neu": true,
+        "witz": false
+      }
+    },
+    {
       "id": "2026-11-30-0757-08",
       "typ": "politisch-aktuell",
       "stichwort": "Leere Liste der Väter, die im Bewerbungsgespräch gefragt wurden, wer die Kinder betreut",
@@ -79,21 +94,6 @@
       }
     },
     {
-      "id": "2026-11-30-0757-21",
-      "typ": "politisch-aktuell",
-      "stichwort": "UBS-Sorgenbarometer: grösste Sorge der Schweiz ist die Krankenkassenprämie, die UBS selbst stand nicht zur Auswahl, weil sie die Fragen gestellt hat",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "breit",
-      "haltbarkeit": "tagesgebunden",
-      "format": "frei",
-      "text": "Grösste Sorge der Schweiz laut UBS-Sorgenbarometer: die Krankenkassenprämie. Die UBS stand nicht zur Auswahl, sie hat die Fragen gestellt.",
-      "jury": {
-        "neu": true,
-        "anker": true,
-        "witz": true
-      }
-    },
-    {
       "id": "2026-11-30-0757-23",
       "typ": "politisch-aktuell",
       "stichwort": "Lukaschenko stellt Putins Krieg in Frage, rhetorische Frage an die Weltwoche",
@@ -102,36 +102,6 @@
       "haltbarkeit": "tagesgebunden",
       "format": "frei",
       "text": "Wie schlecht läuft ein Krieg, wenn sogar Lukaschenko Putin widerspricht? Frage für die Weltwoche.",
-      "jury": {
-        "anker": true,
-        "neu": true,
-        "witz": true
-      }
-    },
-    {
-      "id": "2026-11-30-0757-29",
-      "typ": "politisch-aktuell",
-      "stichwort": "Leere Liste der Superreichen, die nach der Drohung mit Auswandern wirklich ausgewandert sind",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "mittel",
-      "haltbarkeit": "evergreen",
-      "format": "frei",
-      "text": "Hier alle Superreichen, die nach «Dann wandere ich halt aus» wirklich ausgewandert sind:\n-\n-\nGstaad ist weiterhin ausgebucht.",
-      "jury": {
-        "neu": false,
-        "anker": true,
-        "witz": true
-      }
-    },
-    {
-      "id": "2026-11-30-0757-31",
-      "typ": "schnittmenge",
-      "stichwort": "Ja zum Kriegsmaterialgesetz: Schweizer Waffen dürfen leichter weiterverkauft werden, Taylor-Swift-Tickets weiterhin nicht",
-      "plattform": "Threads + Bluesky, IG-Textgrafik",
-      "schaerfe": "mittel",
-      "haltbarkeit": "tagesgebunden",
-      "format": 1,
-      "text": "Seit Sonntag dürfen Schweizer Waffen leichter weiterverkauft werden. Taylor-Swift-Tickets weiterhin nicht.",
       "jury": {
         "anker": true,
         "neu": true,
