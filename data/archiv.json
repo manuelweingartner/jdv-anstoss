@@ -25333,6 +25333,166 @@
         "neu": false
       },
       "datum": "2026-11-24"
+    },
+    {
+      "id": "2026-11-27-0757-01",
+      "typ": "politisch-aktuell",
+      "stichwort": "Adventskalender-Boom, Firmen verdienen Milliarden mit 24 Türchen, rhetorische Frage nach dem Kalender der Hausverwaltung",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Adventskalender gibt es inzwischen von Dior, Lego und Jack Daniel's. Wann kommt der von der Hausverwaltung, hinter jedem Türchen ein Grund für die Mieterhöhung?",
+      "jury": {
+        "witz": false,
+        "anker": true,
+        "neu": true
+      },
+      "datum": "2026-11-27"
+    },
+    {
+      "id": "2026-11-27-0757-04",
+      "typ": "politisch-aktuell",
+      "stichwort": "Gegenvorschlag zur Konzernverantwortung kommt Konzernen bei der Haftung entgegen, gespielter Vorschlag, dasselbe beim Ladendiebstahl ab einem gewissen Umsatz einzuführen",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "steil",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Konzernverantwortung: Der Bundesrat kommt Konzernen bei der Haftung entgegen. Vielleicht sollten wir das beim Ladendiebstahl auch so machen, ab einem gewissen Umsatz.",
+      "jury": {
+        "anker": true,
+        "neu": false,
+        "witz": true
+      },
+      "datum": "2026-11-27"
+    },
+    {
+      "id": "2026-11-27-0757-07",
+      "typ": "politisch-aktuell",
+      "stichwort": "Über Lohn spricht man nicht, ausser mit Vermieter, Krankenkasse und Betreibungsamt",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Über Lohn spricht man in der Schweiz nicht. Ausser mit dem Vermieter, der Krankenkasse und dem Betreibungsamt.",
+      "jury": {
+        "anker": true,
+        "neu": true,
+        "witz": false
+      },
+      "datum": "2026-11-27"
+    },
+    {
+      "id": "2026-11-27-0757-09",
+      "typ": "politisch-aktuell",
+      "stichwort": "Offene Lohnlisten schaden dem Betriebsklima wie Licht im Vorratskeller dem Klima der Ratten",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "steil",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Offene Lohnlisten schaden dem Betriebsklima, warnt der Arbeitgeberverband. Genau wie das Licht im Vorratskeller dem Betriebsklima der Ratten.",
+      "jury": {
+        "anker": true,
+        "neu": true,
+        "witz": false
+      },
+      "datum": "2026-11-27"
+    },
+    {
+      "id": "2026-11-27-0757-12",
+      "typ": "politisch-aktuell",
+      "stichwort": "Chipstüte halb voll Luft heisst Mogelpackung, bei der Pensionskasse heisst dasselbe Rente",
+      "plattform": "Threads + Bluesky, IG-Textgrafik",
+      "schaerfe": "breit",
+      "haltbarkeit": "evergreen",
+      "format": 16,
+      "text": "Halb Luft heisst bei der Chipstüte Mogelpackung. Bei der Pensionskasse heisst es Rente.",
+      "jury": {
+        "anker": true,
+        "neu": false,
+        "witz": true
+      },
+      "datum": "2026-11-27"
+    },
+    {
+      "id": "2026-11-27-0757-21",
+      "typ": "politisch-aktuell",
+      "stichwort": "EU verlängert Energie-Staatshilfen für Industrie und Landwirtschaft, gleiche Woche Studie: kalt duschen ist gesünder",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "tagesgebunden",
+      "format": 18,
+      "text": "Brüssel verlängert die Energie-Staatshilfen für Industrie und Landwirtschaft. Für alle anderen erscheint in derselben Woche eine Studie: Kalt duschen ist gesünder.",
+      "jury": {
+        "anker": true,
+        "witz": true,
+        "neu": false
+      },
+      "datum": "2026-11-27"
+    },
+    {
+      "id": "2026-11-27-0757-22",
+      "typ": "politisch-aktuell",
+      "stichwort": "US-Bericht wirft der Schweiz unlauteren Wettbewerb vor, Delaware hört zu",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Die USA werfen der Schweiz in einem offiziellen Bericht unlauteren Wettbewerb vor. Delaware so: mehr Firmen als Einwohner*innen, aber erzählt ruhig weiter.",
+      "jury": {
+        "anker": true,
+        "witz": false,
+        "neu": true
+      },
+      "datum": "2026-11-27"
+    },
+    {
+      "id": "2026-11-27-0757-23",
+      "typ": "politisch-aktuell",
+      "stichwort": "Menschenrechtsgerichtshof erlaubt Pushbacks in Ausnahmefällen, Menschenrechte mit Rückgaberecht",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "steil",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Der Menschenrechtsgerichtshof erlaubt Pushbacks an der EU-Grenze. Menschenrechte jetzt mit Rückgaberecht, in Ausnahmefällen.",
+      "jury": {
+        "anker": false,
+        "witz": true,
+        "neu": true
+      },
+      "datum": "2026-11-27"
+    },
+    {
+      "id": "2026-11-27-0757-24",
+      "typ": "politisch-aktuell",
+      "stichwort": "China baut Solarparks im Rekordtempo, neben den Kohlemeilern. Das Argument «zuerst muss China etwas tun» wird ernst genommen und die Frist verschoben",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Stimmt, zuerst muss China etwas fürs Klima tun. Jetzt baut China Solarparks im Rekordtempo, aber nebendran rauchen noch Kohlemeiler, also warten wir sicherheitshalber noch ein bisschen.",
+      "jury": {
+        "witz": false,
+        "anker": true,
+        "neu": true
+      },
+      "datum": "2026-11-27"
+    },
+    {
+      "id": "2026-11-27-0757-29",
+      "typ": "politisch-aktuell",
+      "stichwort": "Mail der Geschäftsleitung: leider kein Teuerungsausgleich, gesendet aus der Swiss First Lounge",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Leider kein Teuerungsausgleich dieses Jahr, die Lage sei angespannt, schreibt die Geschäftsleitung. Gesendet aus der Swiss First Lounge in Kloten.",
+      "jury": {
+        "witz": true,
+        "anker": true,
+        "neu": true
+      },
+      "datum": "2026-11-27"
     }
   ]
 }
