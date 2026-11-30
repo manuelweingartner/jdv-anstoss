@@ -1,8 +1,38 @@
 {
   "datum": "2026-11-30",
-  "hinweis": "7 von 10 da, der Rest lädt noch.",
+  "hinweis": "10 von 10 da, der Rest lädt noch.",
   "fertig": false,
   "ideen": [
+    {
+      "id": "2026-11-30-0757-21",
+      "typ": "politisch-aktuell",
+      "stichwort": "UBS-Sorgenbarometer: grösste Sorge der Schweiz ist die Krankenkassenprämie, die UBS selbst stand nicht zur Auswahl, weil sie die Fragen gestellt hat",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Grösste Sorge der Schweiz laut UBS-Sorgenbarometer: die Krankenkassenprämie. Die UBS stand nicht zur Auswahl, sie hat die Fragen gestellt."
+    },
+    {
+      "id": "2026-11-30-0757-22",
+      "typ": "politisch-aktuell",
+      "stichwort": "Huthis greifen saudische Häfen an, Pakistan schickt Truppen, am selben Wochenende lockert die Schweiz per Abstimmung die Waffenexporte",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Huthis greifen saudische Häfen an, Pakistan schickt Truppen. Schweiz so: neutral, ganz klar, Waffenexporte am selben Wochenende gelockert, Lieferung ab Lager."
+    },
+    {
+      "id": "2026-11-30-0757-23",
+      "typ": "politisch-aktuell",
+      "stichwort": "Lukaschenko stellt Putins Krieg in Frage, rhetorische Frage an die Weltwoche",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "steil",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Wie schlecht läuft ein Krieg, wenn sogar Lukaschenko Putin widerspricht? Frage für die Weltwoche."
+    },
     {
       "id": "2026-11-30-0757-24",
       "typ": "politisch-aktuell",
