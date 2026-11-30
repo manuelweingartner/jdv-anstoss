@@ -1,8 +1,38 @@
 {
   "datum": "2026-11-30",
-  "hinweis": "9 von 10 da, der Rest lädt noch.",
+  "hinweis": "10 von 10 da, der Rest lädt noch.",
   "fertig": false,
   "ideen": [
+    {
+      "id": "2026-11-30-1944-04",
+      "typ": "politisch-aktuell",
+      "stichwort": "UBS-Sorgenbarometer: Gesundheitskosten sind die grösste Sorge, am selben Wochenende Ja zu einfacheren Waffenexporten, gespielte Ratlosigkeit mit Krankenkassen-Logik",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "steil",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Seh ich das richtig, die grösste Sorge im UBS-Sorgenbarometer sind Gesundheitskosten, und am selben Wochenende erleichtert die Schweiz Waffenexporte? Die Verletzten versichert ja eine andere Krankenkasse."
+    },
+    {
+      "id": "2026-11-30-1944-05",
+      "typ": "politisch-aktuell",
+      "stichwort": "Guénaël Mettraux als erster Schweizer Richter am ICC, die Angst vor fremden Richtern ernst genommen, bis Putin sie teilt",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Stimmt, fremde Richter sind eine Zumutung. Das sieht ab heute auch Putin so, in Den Haag sitzt erstmals ein Schweizer am Strafgerichtshof, neutral, aber zuständig."
+    },
+    {
+      "id": "2026-11-30-1944-06",
+      "typ": "politisch-aktuell",
+      "stichwort": "Spendenreport: jeder Haushalt spendet 500 Franken, die Angst vor Umverteilung ernst genommen",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Jeder Haushalt spendet 500 Franken im Jahr. Erschreckend, wie weit die Umverteilung schon ist."
+    },
     {
       "id": "2026-11-30-1944-11",
       "typ": "schnittmenge",
@@ -72,26 +102,6 @@
       "haltbarkeit": "evergreen",
       "format": 3,
       "text": "Vertrauensarbeitszeit heisst, die Firma vertraut darauf, dass du nicht nachzählst. Die Stempeluhr hängt trotzdem noch, im Untergeschoss, bei der Reinigung."
-    },
-    {
-      "id": "2026-11-30-1944-29",
-      "typ": "politisch-aktuell",
-      "stichwort": "Managerlöhne regelt der Markt, und der Markt spielt Golf mit sich selbst",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "mittel",
-      "haltbarkeit": "evergreen",
-      "format": 17,
-      "text": "Managerlöhne regelt der Markt. Der Markt spielt samstags Golf mit sich selbst."
-    },
-    {
-      "id": "2026-11-30-1944-30",
-      "typ": "politisch-aktuell",
-      "stichwort": "Leere Liste der Milliardär*innen, die ihr Vermögen mit eigener Arbeit verdient haben",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "steil",
-      "haltbarkeit": "evergreen",
-      "format": "frei",
-      "text": "Hier alle Milliardär*innen, die ihr Vermögen mit eigener Arbeit verdient haben:\n-\n-\nDer Rest hat Mitarbeitende."
     }
   ]
 }
