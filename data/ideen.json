@@ -1,6 +1,6 @@
 {
   "datum": "2026-11-30",
-  "hinweis": "3 von 10 da, der Rest lädt noch.",
+  "hinweis": "7 von 10 da, der Rest lädt noch.",
   "fertig": false,
   "ideen": [
     {
@@ -32,6 +32,46 @@
       "haltbarkeit": "evergreen",
       "format": "frei",
       "text": "Musk schickt eine Million Satelliten ins All. Zum Glück ohne Kopftuch, sonst gäb's Dichtestress."
+    },
+    {
+      "id": "2026-11-30-0757-27",
+      "typ": "politisch-aktuell",
+      "stichwort": "Pflege der eigenen Mutter zählt nicht als Erwerb, Besitz ihres Pflegeheims gilt als Leistung",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "evergreen",
+      "format": 1,
+      "text": "Wer die eigene Mutter pflegt, gilt als nicht erwerbstätig. Wer ihr Pflegeheim besitzt, als Leistungsträger."
+    },
+    {
+      "id": "2026-11-30-0757-28",
+      "typ": "politisch-aktuell",
+      "stichwort": "Arbeitgeberverband hält die Vier-Tage-Woche für unbezahlbar, gesagt am freien Mittwochnachmittag auf dem Golfplatz",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Vier-Tage-Woche sei nicht finanzierbar, warnt der Arbeitgeberverband. Gesagt am Mittwochnachmittag. Auf dem Golfplatz. Vor dem Apéro."
+    },
+    {
+      "id": "2026-11-30-0757-29",
+      "typ": "politisch-aktuell",
+      "stichwort": "Leere Liste der Superreichen, die nach der Drohung mit Auswandern wirklich ausgewandert sind",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Hier alle Superreichen, die nach «Dann wandere ich halt aus» wirklich ausgewandert sind:\n-\n-\nGstaad ist weiterhin ausgebucht."
+    },
+    {
+      "id": "2026-11-30-0757-30",
+      "typ": "politisch-aktuell",
+      "stichwort": "Enteignung gilt als undenkbar, ausser ein Bauernhof steht der Autobahn im Weg, bei Immobilienkonzernen fehlt die Ausfahrt",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "steil",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Enteignung ist in der Schweiz undenkbar, ausser ein Bauernhof steht der Autobahn im Weg. Bei Immobilienkonzernen fehlt leider die Ausfahrt."
     }
   ]
 }
