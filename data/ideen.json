@@ -1,6 +1,6 @@
 {
   "datum": "2026-11-30",
-  "hinweis": "5 von 10 da, der Rest lädt noch.",
+  "hinweis": "9 von 10 da, der Rest lädt noch.",
   "fertig": false,
   "ideen": [
     {
@@ -52,6 +52,46 @@
       "haltbarkeit": "tagesgebunden",
       "format": "frei",
       "text": "Schweizer Dschihadisten sitzen im Irak in Haft. Die SVP prüft noch, ob es Doppelbürger sind oder bloss Einzelfälle."
+    },
+    {
+      "id": "2026-11-30-1944-27",
+      "typ": "politisch-aktuell",
+      "stichwort": "Bankwerbung «Lassen Sie Ihr Geld für sich arbeiten», rhetorische Frage, ob jemand das Geld je im Frühbus gesehen hat",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "«Lassen Sie Ihr Geld für sich arbeiten», wirbt die UBS. Hat schon mal jemand das Geld morgens im ersten Bus gesehen?"
+    },
+    {
+      "id": "2026-11-30-1944-28",
+      "typ": "politisch-aktuell",
+      "stichwort": "Vertrauensarbeitszeit als Euphemismus, die Stempeluhr gibt es weiter, aber nur für die Reinigung",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "evergreen",
+      "format": 3,
+      "text": "Vertrauensarbeitszeit heisst, die Firma vertraut darauf, dass du nicht nachzählst. Die Stempeluhr hängt trotzdem noch, im Untergeschoss, bei der Reinigung."
+    },
+    {
+      "id": "2026-11-30-1944-29",
+      "typ": "politisch-aktuell",
+      "stichwort": "Managerlöhne regelt der Markt, und der Markt spielt Golf mit sich selbst",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "evergreen",
+      "format": 17,
+      "text": "Managerlöhne regelt der Markt. Der Markt spielt samstags Golf mit sich selbst."
+    },
+    {
+      "id": "2026-11-30-1944-30",
+      "typ": "politisch-aktuell",
+      "stichwort": "Leere Liste der Milliardär*innen, die ihr Vermögen mit eigener Arbeit verdient haben",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "steil",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Hier alle Milliardär*innen, die ihr Vermögen mit eigener Arbeit verdient haben:\n-\n-\nDer Rest hat Mitarbeitende."
     }
   ]
 }
