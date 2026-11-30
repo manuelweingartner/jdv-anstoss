@@ -1,8 +1,83 @@
 {
   "datum": "2026-11-30",
-  "hinweis": "10 Vorschläge, Dubletten-Check läuft noch.",
+  "hinweis": "9 von 10 da, Dubletten-Check läuft noch.",
   "fertig": true,
   "ideen": [
+    {
+      "id": "2026-11-30-0757-03",
+      "typ": "politisch-aktuell",
+      "stichwort": "Schweine befreien in Zollikon den Wald von artfremden Pflanzen, SVP sieht ein Pilotprojekt",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "steil",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "In Zollikon jagen Schweine artfremde Pflanzen aus dem Wald. SVP so: Pilotprojekt.",
+      "jury": {
+        "neu": true,
+        "anker": true,
+        "witz": true
+      }
+    },
+    {
+      "id": "2026-11-30-0757-04",
+      "typ": "politisch-aktuell",
+      "stichwort": "Am selben Abstimmungssonntag verbietet die Schweiz private Böller und lockert den Kriegsmaterialexport, gespielte Ratlosigkeit, wo es knallen darf",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "steil",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Seh ich das richtig: Am selben Sonntag verbietet die Schweiz private Böller und lockert den Export von Kriegsmaterial? Knallen darf es, einfach nicht hier.",
+      "jury": {
+        "anker": true,
+        "neu": false,
+        "witz": true
+      }
+    },
+    {
+      "id": "2026-11-30-0757-05",
+      "typ": "politisch-aktuell",
+      "stichwort": "Musk will mit Starmind eine Million Satelliten ins All schiessen, die Angst vor Dichtestress ernst genommen",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Stimmt, Dichtestress ist real. Musk will eine Million Satelliten ins All, ohne Einbürgerungstest.",
+      "jury": {
+        "anker": true,
+        "neu": true,
+        "witz": true
+      }
+    },
+    {
+      "id": "2026-11-30-0757-08",
+      "typ": "politisch-aktuell",
+      "stichwort": "Leere Liste der Väter, die im Bewerbungsgespräch gefragt wurden, wer die Kinder betreut",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Hier alle Väter, die im Bewerbungsgespräch gefragt wurden, wer dann eigentlich die Kinder betreut:\n-\n-\nWir melden uns.",
+      "jury": {
+        "neu": false,
+        "anker": true,
+        "witz": true
+      }
+    },
+    {
+      "id": "2026-11-30-0757-11",
+      "typ": "schnittmenge",
+      "stichwort": "Unersetzlichkeit: beim Nvidia-Chef ein Klumpenrisiko für die Aktionär*innen, bei der Pflegerin der Grund für den Weihnachtsdienst",
+      "plattform": "Threads + Bluesky, IG-Textgrafik",
+      "schaerfe": "mittel",
+      "haltbarkeit": "evergreen",
+      "format": 1,
+      "text": "Ist der Nvidia-Chef unersetzlich, ist das ein Risiko. Ist es die Pflegerin, hat sie Weihnachtsdienst.",
+      "jury": {
+        "neu": false,
+        "anker": true,
+        "witz": true
+      }
+    },
     {
       "id": "2026-11-30-0757-21",
       "typ": "politisch-aktuell",
@@ -11,17 +86,12 @@
       "schaerfe": "breit",
       "haltbarkeit": "tagesgebunden",
       "format": "frei",
-      "text": "Grösste Sorge der Schweiz laut UBS-Sorgenbarometer: die Krankenkassenprämie. Die UBS stand nicht zur Auswahl, sie hat die Fragen gestellt."
-    },
-    {
-      "id": "2026-11-30-0757-22",
-      "typ": "politisch-aktuell",
-      "stichwort": "Huthis greifen saudische Häfen an, Pakistan schickt Truppen, am selben Wochenende lockert die Schweiz per Abstimmung die Waffenexporte",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "mittel",
-      "haltbarkeit": "tagesgebunden",
-      "format": "frei",
-      "text": "Huthis greifen saudische Häfen an, Pakistan schickt Truppen. Schweiz so: neutral, ganz klar, Waffenexporte am selben Wochenende gelockert, Lieferung ab Lager."
+      "text": "Grösste Sorge der Schweiz laut UBS-Sorgenbarometer: die Krankenkassenprämie. Die UBS stand nicht zur Auswahl, sie hat die Fragen gestellt.",
+      "jury": {
+        "neu": true,
+        "anker": true,
+        "witz": true
+      }
     },
     {
       "id": "2026-11-30-0757-23",
@@ -31,57 +101,12 @@
       "schaerfe": "steil",
       "haltbarkeit": "tagesgebunden",
       "format": "frei",
-      "text": "Wie schlecht läuft ein Krieg, wenn sogar Lukaschenko Putin widerspricht? Frage für die Weltwoche."
-    },
-    {
-      "id": "2026-11-30-0757-24",
-      "typ": "politisch-aktuell",
-      "stichwort": "Gleicher Abstimmungssonntag: Böllerverbot angenommen und Kriegsmaterialexport gelockert, gespielte Ratlosigkeit über das Knallen",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "mittel",
-      "haltbarkeit": "tagesgebunden",
-      "format": "frei",
-      "text": "Seh ich das richtig, die Schweiz verbietet am selben Sonntag private Böller und erleichtert den Export von Kriegsmaterial? Knallen darf es also weiterhin. Einfach nicht hier."
-    },
-    {
-      "id": "2026-11-30-0757-25",
-      "typ": "politisch-aktuell",
-      "stichwort": "Zuckerrüben-Ernte bricht wegen Trockenheit ein, die Angst vor dem CO2-Gesetz als Bauernkiller ernst genommen",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "breit",
-      "haltbarkeit": "tagesgebunden",
-      "format": "frei",
-      "text": "Stimmt, das CO2-Gesetz hätte die Bauern ruiniert. Das erledigt jetzt die Trockenheit bei den Zuckerrüben, ganz ohne Abstimmung."
-    },
-    {
-      "id": "2026-11-30-0757-26",
-      "typ": "politisch-aktuell",
-      "stichwort": "Musk schickt eine Million Satelliten ins All, gespielte Erleichterung, dass dabei kein Dichtestress aufkommt",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "steil",
-      "haltbarkeit": "evergreen",
-      "format": "frei",
-      "text": "Musk schickt eine Million Satelliten ins All. Zum Glück ohne Kopftuch, sonst gäb's Dichtestress."
-    },
-    {
-      "id": "2026-11-30-0757-27",
-      "typ": "politisch-aktuell",
-      "stichwort": "Pflege der eigenen Mutter zählt nicht als Erwerb, Besitz ihres Pflegeheims gilt als Leistung",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "breit",
-      "haltbarkeit": "evergreen",
-      "format": 1,
-      "text": "Wer die eigene Mutter pflegt, gilt als nicht erwerbstätig. Wer ihr Pflegeheim besitzt, als Leistungsträger."
-    },
-    {
-      "id": "2026-11-30-0757-28",
-      "typ": "politisch-aktuell",
-      "stichwort": "Arbeitgeberverband hält die Vier-Tage-Woche für unbezahlbar, gesagt am freien Mittwochnachmittag auf dem Golfplatz",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "mittel",
-      "haltbarkeit": "evergreen",
-      "format": "frei",
-      "text": "Vier-Tage-Woche sei nicht finanzierbar, warnt der Arbeitgeberverband. Gesagt am Mittwochnachmittag. Auf dem Golfplatz. Vor dem Apéro."
+      "text": "Wie schlecht läuft ein Krieg, wenn sogar Lukaschenko Putin widerspricht? Frage für die Weltwoche.",
+      "jury": {
+        "anker": true,
+        "neu": true,
+        "witz": true
+      }
     },
     {
       "id": "2026-11-30-0757-29",
@@ -91,17 +116,27 @@
       "schaerfe": "mittel",
       "haltbarkeit": "evergreen",
       "format": "frei",
-      "text": "Hier alle Superreichen, die nach «Dann wandere ich halt aus» wirklich ausgewandert sind:\n-\n-\nGstaad ist weiterhin ausgebucht."
+      "text": "Hier alle Superreichen, die nach «Dann wandere ich halt aus» wirklich ausgewandert sind:\n-\n-\nGstaad ist weiterhin ausgebucht.",
+      "jury": {
+        "neu": false,
+        "anker": true,
+        "witz": true
+      }
     },
     {
-      "id": "2026-11-30-0757-30",
-      "typ": "politisch-aktuell",
-      "stichwort": "Enteignung gilt als undenkbar, ausser ein Bauernhof steht der Autobahn im Weg, bei Immobilienkonzernen fehlt die Ausfahrt",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "steil",
-      "haltbarkeit": "evergreen",
-      "format": "frei",
-      "text": "Enteignung ist in der Schweiz undenkbar, ausser ein Bauernhof steht der Autobahn im Weg. Bei Immobilienkonzernen fehlt leider die Ausfahrt."
+      "id": "2026-11-30-0757-31",
+      "typ": "schnittmenge",
+      "stichwort": "Ja zum Kriegsmaterialgesetz: Schweizer Waffen dürfen leichter weiterverkauft werden, Taylor-Swift-Tickets weiterhin nicht",
+      "plattform": "Threads + Bluesky, IG-Textgrafik",
+      "schaerfe": "mittel",
+      "haltbarkeit": "tagesgebunden",
+      "format": 1,
+      "text": "Seit Sonntag dürfen Schweizer Waffen leichter weiterverkauft werden. Taylor-Swift-Tickets weiterhin nicht.",
+      "jury": {
+        "anker": true,
+        "neu": true,
+        "witz": true
+      }
     }
   ]
 }
