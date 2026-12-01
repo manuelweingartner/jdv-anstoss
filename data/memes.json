@@ -1,46 +1,46 @@
 {
-  "stand": "2026-11-30T08:05:41+01:00",
+  "stand": "2026-12-01T08:01:34+01:00",
   "vorschlaege": [
     {
       "vorlage": "schild",
       "name": "Change My Mind",
       "zeilen": [
-        "Nvidias Nachfolgeplan heisst Jensen Huang"
+        "Der Betreibungsauszug ist Social Scoring"
       ],
-      "warum": "eine These, gegen die niemand etwas sagen kann, weil es gar keinen Nachfolger gibt",
+      "warum": "die Studie warnt vor etwas, das jede Wohnungsbewerbung in der Schweiz längst verlangt",
       "bild": "vorschlag-1.jpg"
     },
     {
       "vorlage": "abzweigung",
       "name": "Left Exit 12 Off Ramp",
       "zeilen": [
-        "Waffenexporte lockern",
-        "AHV finanzieren",
-        "Stimmvolk am 29. November"
+        "Budget ablehnen",
+        "Aufrüstung bezahlen",
+        "Finanzkommission Nationalrat"
       ],
-      "warum": "am selben Sonntag Ja zur Lockerung und Nein zur Rente, also genau der Schwenker in der letzten Sekunde",
+      "warum": "wer erst Milliarden für die Armee beschliesst und dann das Budget kippt, reisst das Steuer in letzter Sekunde herum",
       "bild": "vorschlag-2.jpg"
     },
     {
       "vorlage": "doge",
       "name": "Buff Doge vs. Cheems",
       "zeilen": [
-        "Gotthard 1882",
-        "Tunnel in 10 Jahren",
-        "Solarexpress 2026",
-        "Bewilligung hängig"
+        "Exportweltmeister",
+        "Wirtschaftswunder Schweiz",
+        "BIP plus 0.2 Prozent",
+        "Schätzung immerhin bestätigt"
       ],
-      "warum": "Der Mythos von der Schweiz als Baunation gegen den Solarexpress, der in den Kantonen stockt",
+      "warum": "der behauptete Glanz von früher prallt auf ein Quartal, dessen einziger Erfolg die korrekte Prognose ist",
       "bild": "vorschlag-3.jpg"
     },
     {
       "vorlage": "winnie",
       "name": "Tuxedo Winnie The Pooh",
       "zeilen": [
-        "Schweizer Firmen verschiffen Skandalöl",
-        "Problematische Lieferketten"
+        "Stellenabbau bei Clariant",
+        "Synergien von 170 Millionen"
       ],
-      "warum": "der Fachbegriff aus der Meldung ist selbst schon der Euphemismus, Pooh muss ihn nur noch vornehm vortragen",
+      "warum": "bei einer Übernahme heisst der Abbau in der vornehmen Sprache Synergie, und genau dieses Wort ist die Pointe",
       "bild": "vorschlag-4.jpg"
     }
   ]
