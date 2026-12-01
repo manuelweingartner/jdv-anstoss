@@ -1,57 +1,57 @@
 {
-  "stand": "2026-12-01T08:01:09+01:00",
-  "lauf": "0800",
+  "stand": "2026-12-01T17:00:31+01:00",
+  "lauf": "1700",
   "fotos": [
     {
-      "id": "0800-1",
-      "titel": "ERKLÄRT - Nvidia-CEO Jensen Huang erwartet diese Woche eine ruppige Befragung im amerikanischen Kongress. Die wichtigsten Fragen und Antworten",
-      "was": "Jensen Huang in Lederjacke am Zeugentisch vor dem US-Kongressausschuss",
-      "richtung": "Mechanik: Umetikettieren derselben Handlung, die Anhörung als Produktpräsentation lesen. Achse: der Chef, der die Zukunft verkauft, gegen den Mann, der Fragen zur eigenen Firma nicht beantworten will.",
+      "id": "1700-1",
+      "titel": "Huang bestreitet Weitergabe von vertraulichen Nvidia-Informationen",
+      "was": "Nvidia-Chef Jensen Huang in Lederjacke vor dem US-Kongress",
+      "richtung": "Mechanik: Grössenordnung an etwas Unpassendem messen. Achse: Konzern, der die geheimsten Chips der Welt bewacht, gegen Chef, der das Vertrauliche privat nicht für sich behalten haben soll.",
       "grund": "breit",
       "raum": "",
-      "quelle": "NZZ",
+      "quelle": "Spiegel",
       "auch_bei": [
-        "Tagesschau"
+        "NZZ"
       ],
-      "artikel": "https://www.nzz.ch/international/nvidia-ceo-huang-erwartet-eine-ruppige-befragung-im-amerikanischen-kongress-ld.10078874",
-      "bild": "https://img-msp-prod.nzz.ch/2026/11/25/c8b5a572-734e-4172-912b-e20e35df5382.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=3870,3870,x0,y0",
-      "zeit": "2026-12-01T05:30+01:00"
+      "artikel": "https://www.spiegel.de/wirtschaft/unternehmen/jensen-huang-bestreitet-weitergabe-von-sensiblen-nvidia-informationen-a-fdcbaa18-f055-41c6-866e-eccbcb96fea5#ref=rss",
+      "bild": "https://cdn.prod.www.spiegel.de/images/7042b7c9-d604-46ae-8de4-fa1b18a2795d_w520_r2.08_fpx48.58_fpy44.86.jpg",
+      "zeit": "2026-12-01T15:52+01:00"
     },
     {
-      "id": "0800-2",
-      "titel": "Wintersession 2026 – Nationalrat will Budget ablehnen – kommt es jetzt zum Shutdown?",
-      "was": "Volle Ränge im Nationalratssaal, Abstimmungsanzeige zum Bundesbudget",
-      "richtung": "Mechanik: Grössenordnung an etwas Unpassendem messen, den Shutdown eines Milliardenhaushalts wie einen geplatzten Vereinsabend behandeln. Achse: Sparwut bei allem ausser der Armee gegen ein Parlament,",
+      "id": "1700-2",
+      "titel": "«Wo ist der Baum hin?»: Melania Trump bringt Kinder zum Staunen",
+      "was": "Melania Trump zwischen Weihnachtsdekoration und staunenden Schulkindern im Weissen Haus",
+      "richtung": "Mechanik: Rollenrede aus Sicht der abgebildeten Kinder. Achse: inszenierte Festtagswärme gegen die kühle Distanz der Gastgeberin.",
       "grund": "breit",
-      "raum": "schweiz",
-      "quelle": "SRF",
+      "raum": "weltweit",
+      "quelle": "20 Minuten",
       "auch_bei": [],
-      "artikel": "https://www.srf.ch/news/schweiz/wintersession-2026-nationalrat-will-budget-ablehnen-kommt-es-jetzt-zum-shutdown",
-      "bild": "https://www.srf.ch/static/cms/images/branded_srf_news/b40956.jpg",
-      "zeit": "2026-12-01T05:46+01:00"
+      "artikel": "https://www.20min.ch/video/hologramm-weihnachtsbaum-wo-ist-der-baum-hin-melania-trump-bringt-kinder-zum-staunen-103676976",
+      "bild": "https://image.20min.ch/2026/12/01/777a1936-03da-41bc-b9d9-0c210acab053.jpg?s=eebdcece979e54efd185e4dc8a7f8a6c",
+      "zeit": "2026-12-01T16:40+01:00"
     },
     {
-      "id": "0800-3",
-      "titel": "Bundesratswahl vom 9. Dezember – Aeschi zu Rangelei: «Ich möchte mich in aller Form entschuldigen»",
-      "was": "Thomas Aeschi mit ernster Miene vor Mikrofonen im Bundeshaus",
-      "richtung": "Mechanik: Rollenrede aus Sicht des Abgebildeten. Achse: die Partei von Recht und Ordnung, deren Fraktionschef sich nach einer Rangelei im Bundeshaus förmlich entschuldigen muss.",
+      "id": "1700-3",
+      "titel": "Alle Kerzen brennen jetzt schon – Zürcher Adventskranz verspottet",
+      "was": "Zürcher Adventskranz am Bellevue, alle vier Kerzen brennen bereits",
+      "richtung": "Mechanik: Umetikettieren derselben Handlung. Achse: sprichwörtliche Schweizer Pünktlichkeit gegen einen Advent, der vier Wochen zu früh fertig ist.",
       "grund": "memetauglich",
       "raum": "schweiz",
-      "quelle": "SRF",
+      "quelle": "20 Minuten",
       "auch_bei": [],
-      "artikel": "https://www.srf.ch/news/schweiz/bundesratswahl-vom-9-dezember-aeschi-zu-rangelei-ich-moechte-mich-in-aller-form-entschuldigen",
-      "bild": "https://www.srf.ch/static/cms/images/branded_srf_news/1bb40e.jpg",
-      "zeit": "2026-11-30T14:53+01:00"
+      "artikel": "https://www.20min.ch/story/bellevue-noel-vier-leuchtende-adventskerzen-sorgen-fuer-spott-103677074",
+      "bild": "https://image.20min.ch/2026/11/04/bc35278e-f8d4-4d54-9f31-2afcd1616e1c.jpg?s=b0a0642d0eb47848393bb358470d6147",
+      "zeit": "2026-12-01T16:22+01:00"
     }
   ],
   "erwartet": [
     {
-      "wann": "heute ab etwa 16:00",
-      "was": "Jensen Huang bei der Anhörung im US-Kongress, Vereidigung und Zeugentisch"
+      "wann": "heute Abend",
+      "was": "Jensen Huang bei der Anhörung vor dem US-Kongress, Schwurhand oder Blick zur Seite"
     },
     {
-      "wann": "heute Abend",
-      "was": "Frauen-Nati gegen Österreich, Jubel oder Verzweiflung nach dem Spiel"
+      "wann": "heute im Lauf des Abends",
+      "was": "Kim Jong Un und Xi Jinping beim Staatsbesuch in Peking, Handschlag und Ehrengarde"
     }
   ],
   "hinweis": ""
