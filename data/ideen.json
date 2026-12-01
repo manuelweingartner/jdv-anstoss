@@ -4,14 +4,79 @@
   "fertig": true,
   "ideen": [
     {
-      "id": "2026-12-01-0757-08",
+      "id": "2026-12-01-0757-01",
       "typ": "politisch-aktuell",
-      "stichwort": "Leere Liste der Firmen, die nach einer Steuersenkung freiwillig die Löhne erhöht haben",
+      "stichwort": "Unteroffizier wegen Trunkenheitsfahrt entlassen, gleiche Woche verschiffen Schweizer Rohstoffhändler folgenlos das Öl einer Skandalfirma",
       "plattform": "Threads + Bluesky",
       "schaerfe": "mittel",
-      "haltbarkeit": "evergreen",
+      "haltbarkeit": "tagesgebunden",
+      "format": 18,
+      "text": "Ein Unteroffizier wird entlassen, weil er betrunken Auto fuhr, gleiche Woche verschiffen Schweizer Rohstoffhändler folgenlos das schmutzige Öl einer Skandalfirma. Warum nimmt der Mann keinen Tanker?",
+      "jury": {
+        "anker": true,
+        "witz": true,
+        "neu": false
+      }
+    },
+    {
+      "id": "2026-12-01-0757-02",
+      "typ": "politisch-aktuell",
+      "stichwort": "Massenkarambolage A1 Winterthur mit 37 Fahrzeugen, die Autolobby fordert reflexhaft mehr Spur",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "tagesgebunden",
       "format": "frei",
-      "text": "Hier alle Firmen, die nach einer Steuersenkung von sich aus die Löhne erhöht haben:\n-\n-\nListe wird laufend ergänzt."
+      "text": "37 Autos krachen auf der A1 ineinander. Die Autolobby fordert sofort eine Spur mehr.",
+      "jury": {
+        "anker": true,
+        "witz": false,
+        "neu": true
+      }
+    },
+    {
+      "id": "2026-12-01-0757-04",
+      "typ": "politisch-aktuell",
+      "stichwort": "US-Militär greift in der Karibik wieder ein Boot an, sechs Tote: die Warnung, dass Drogen tödlich sind, ernst genommen",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "steil",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Stimmt, Drogen sind tödlich. Darum erledigt das US-Militär das in der Karibik jetzt selbst, sechs Tote auf einem Boot, ganz ohne Prozess.",
+      "jury": {
+        "anker": true,
+        "witz": true,
+        "neu": false
+      }
+    },
+    {
+      "id": "2026-12-01-0757-05",
+      "typ": "politisch-aktuell",
+      "stichwort": "Nationalrat sucht in der Wintersession Geld für die Aufrüstung, naiver Vorschlag zum Umetikettieren",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Der Nationalrat sucht Geld für die Aufrüstung. Vielleicht sollten wir Kitas Kasernen nennen.",
+      "jury": {
+        "anker": true,
+        "witz": false,
+        "neu": true
+      }
+    },
+    {
+      "id": "2026-12-01-0757-06",
+      "typ": "politisch-aktuell",
+      "stichwort": "Polens Präsident Nawrocki stoppt die Lockerung des Abtreibungsrechts, das Argument «jedes Leben zählt» zu Ende gedacht",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Klar, jedes Leben zählt, findet Polens Präsident und stoppt die Lockerung des Abtreibungsrechts. Die Frau hat ja immerhin schon eins.",
+      "jury": {
+        "anker": true,
+        "witz": true,
+        "neu": false
+      }
     },
     {
       "id": "2026-12-01-0757-09",
@@ -21,27 +86,12 @@
       "schaerfe": "mittel",
       "haltbarkeit": "evergreen",
       "format": "frei",
-      "text": "Pflegende Angehörige werden in diesem Land abgeschrieben. Der Firmen-Porsche auch, aber von den Steuern."
-    },
-    {
-      "id": "2026-12-01-0757-10",
-      "typ": "politisch-aktuell",
-      "stichwort": "Wirtschaftsflüchtling heisst nur der Eritreer, nie der Milliardär, der wegen der Steuern nach Wollerau zieht",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "steil",
-      "haltbarkeit": "evergreen",
-      "format": "frei",
-      "text": "Warum heisst eigentlich nur der Eritreer Wirtschaftsflüchtling und nicht der Milliardär, der wegen der Steuern nach Wollerau zieht? Frage für einen Herrn in Herrliberg."
-    },
-    {
-      "id": "2026-12-01-0757-11",
-      "typ": "schnittmenge",
-      "stichwort": "Ersparnis bei der Konzernfusion heisst Synergie und geht an die Aktionär*innen, Ersparnis beim Rentner*innen-Ehepaar heisst Plafonierung und geht an die AHV",
-      "plattform": "Threads + Bluesky + Instagram",
-      "schaerfe": "mittel",
-      "haltbarkeit": "evergreen",
-      "format": 1,
-      "text": "Fusioniert ein Konzern, behalten die Aktionär*innen die Ersparnis und nennen sie «Synergie». Heiraten zwei Rentner*innen, behält die AHV die Ersparnis und nennt sie «Plafonierung»."
+      "text": "Pflegende Angehörige werden in diesem Land abgeschrieben. Der Firmen-Porsche auch, aber von den Steuern.",
+      "jury": {
+        "anker": true,
+        "witz": true,
+        "neu": true
+      }
     },
     {
       "id": "2026-12-01-0757-12",
@@ -51,37 +101,12 @@
       "schaerfe": "breit",
       "haltbarkeit": "evergreen",
       "format": "frei",
-      "text": "Hier alle Vermieter*innen, die zur Besichtigung ihren eigenen Betreibungsauszug mitgebracht haben:\n-\n-\nDanke für die Bewerbung."
-    },
-    {
-      "id": "2026-12-01-0757-21",
-      "typ": "politisch-aktuell",
-      "stichwort": "Solarexpress für alpine Solaranlagen stockt in mehreren Kantonen, der Express hält bei jeder Einsprache",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "breit",
-      "haltbarkeit": "tagesgebunden",
-      "format": "frei",
-      "text": "Der «Solarexpress» für Alpenstrom stockt in mehreren Kantonen. Hält auf Verlangen, bei jeder Einsprache."
-    },
-    {
-      "id": "2026-12-01-0757-23",
-      "typ": "politisch-aktuell",
-      "stichwort": "Israel stimmt Schutztruppe für Gaza als Zugeständnis an Trump zu, rhetorische Frage, wer da geschützt wird",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "mittel",
-      "haltbarkeit": "tagesgebunden",
-      "format": "frei",
-      "text": "Israel stimmt einer Schutztruppe für Gaza zu, als Zugeständnis an Trump. Wer wird da eigentlich geschützt, Gaza oder sein Ego?"
-    },
-    {
-      "id": "2026-12-01-0757-24",
-      "typ": "politisch-aktuell",
-      "stichwort": "Wort des Jahres: «Hitzewelle» nur auf dem dritten Platz hinter «KI-generiert», gespielte Klima-Entwarnung",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "breit",
-      "haltbarkeit": "tagesgebunden",
-      "format": "frei",
-      "text": "Stimmt, so schlimm ist das mit dem Klima nicht: «Hitzewelle» hat es nicht einmal zum Wort des Jahres geschafft. Sogar «KI-generiert» war heisser."
+      "text": "Hier alle Vermieter*innen, die zur Besichtigung ihren eigenen Betreibungsauszug mitgebracht haben:\n-\n-\nDanke für die Bewerbung.",
+      "jury": {
+        "anker": true,
+        "witz": true,
+        "neu": false
+      }
     },
     {
       "id": "2026-12-01-0757-25",
@@ -91,17 +116,42 @@
       "schaerfe": "steil",
       "haltbarkeit": "tagesgebunden",
       "format": "frei",
-      "text": "Das US-Militär beschiesst wieder ein Boot in der Karibik, die Toten waren laut Washington Drogenschmuggler. Seh ich das richtig, ein Gericht hätten nur Überlebende gebraucht?"
+      "text": "Das US-Militär beschiesst wieder ein Boot in der Karibik, die Toten waren laut Washington Drogenschmuggler. Seh ich das richtig, ein Gericht hätten nur Überlebende gebraucht?",
+      "jury": {
+        "anker": true,
+        "witz": true,
+        "neu": true
+      }
     },
     {
-      "id": "2026-12-01-0757-26",
+      "id": "2026-12-01-0757-29",
       "typ": "politisch-aktuell",
-      "stichwort": "Nationalrat sucht Geld für die Armeeaufrüstung, hilfsbereiter Vorschlag Kuchenverkauf wie beim Schullager",
+      "stichwort": "Teilzeit sei ein Luxus, sagen Erben beim Brunch an einem Dienstag",
       "plattform": "Threads + Bluesky",
-      "schaerfe": "mittel",
-      "haltbarkeit": "tagesgebunden",
+      "schaerfe": "breit",
+      "haltbarkeit": "evergreen",
       "format": "frei",
-      "text": "Nationalrat sucht Geld für die Aufrüstung. Vielleicht ein Kuchenverkauf, wie beim Schullager?"
+      "text": "Teilzeit sei ein Luxus, sagen Erben. Beim Brunch. An einem Dienstag.",
+      "jury": {
+        "anker": true,
+        "witz": true,
+        "neu": false
+      }
+    },
+    {
+      "id": "2026-12-01-0757-32",
+      "typ": "politisch-aktuell",
+      "stichwort": "Gratis-App macht dich zum Produkt, die teure Mietwohnung auch, nur mit Nebenkosten",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "evergreen",
+      "format": 17,
+      "text": "Ist eine App gratis, bist du das Produkt. Kostet die Wohnung 3400 Franken, bist du es trotzdem, einfach mit Nebenkosten.",
+      "jury": {
+        "anker": true,
+        "witz": true,
+        "neu": false
+      }
     }
   ]
 }
