@@ -1,61 +1,57 @@
 {
-  "stand": "2026-11-30T17:00:30+01:00",
-  "lauf": "1700",
+  "stand": "2026-12-01T08:01:09+01:00",
+  "lauf": "0800",
   "fotos": [
     {
-      "id": "1700-1",
-      "titel": "Höchste Schweizerin – Katja Christ: «Mein grösster Skandal war Wahl in den Nationalrat»",
-      "was": "Katja Christ mit Blumenstrauss nach der Wahl im Nationalratssaal",
-      "richtung": "Mechanik: Rollenrede aus Sicht der Abgebildeten. Achse: höchste Schweizerin für ein Jahr gegen eine Partei, die im Rat sonst kaum den Ton angibt.",
-      "grund": "breit",
-      "raum": "schweiz",
-      "quelle": "SRF",
-      "auch_bei": [
-        "20 Minuten"
-      ],
-      "artikel": "https://www.srf.ch/news/schweiz/hoechste-schweizerin-katja-christ-mein-groesster-skandal-war-wahl-in-den-nationalrat",
-      "bild": "https://www.srf.ch/static/cms/images/branded_srf_news/09f672.jpg",
-      "zeit": "2026-11-30T15:36+01:00"
-    },
-    {
-      "id": "1700-2",
-      "titel": "Ein Lobgesang nach schwierigen Tagen: Der Bauernverband stellt sich hinter Thomas Aeschi und Michael Graber",
-      "was": "Aeschi und Graber beim Hearing vor Bauernvertretern am Tisch",
-      "richtung": "Mechanik: Umetikettieren derselben Handlung. Achse: Bundesratshearing gegen Viehschau, bei der die Bauern die Kandidaten wie Zuchtstiere prüfen.",
+      "id": "0800-1",
+      "titel": "ERKLÄRT - Nvidia-CEO Jensen Huang erwartet diese Woche eine ruppige Befragung im amerikanischen Kongress. Die wichtigsten Fragen und Antworten",
+      "was": "Jensen Huang in Lederjacke am Zeugentisch vor dem US-Kongressausschuss",
+      "richtung": "Mechanik: Umetikettieren derselben Handlung, die Anhörung als Produktpräsentation lesen. Achse: der Chef, der die Zukunft verkauft, gegen den Mann, der Fragen zur eigenen Firma nicht beantworten will.",
       "grund": "breit",
       "raum": "",
       "quelle": "NZZ",
       "auch_bei": [
-        "SRF"
+        "Tagesschau"
       ],
-      "artikel": "https://www.nzz.ch/schweiz/ein-lobgesang-nach-schwierigen-tagen-der-bauernverband-stellt-sich-hinter-thomas-aeschi-und-michael-graber-ld.10078427",
-      "bild": "https://img-msp-prod.nzz.ch/2026/11/30/000a96c4-1a62-4380-829c-e7acd86f1473.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=1750,1750,x928,y579",
-      "zeit": "2026-11-30T16:28+01:00"
+      "artikel": "https://www.nzz.ch/international/nvidia-ceo-huang-erwartet-eine-ruppige-befragung-im-amerikanischen-kongress-ld.10078874",
+      "bild": "https://img-msp-prod.nzz.ch/2026/11/25/c8b5a572-734e-4172-912b-e20e35df5382.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=3870,3870,x0,y0",
+      "zeit": "2026-12-01T05:30+01:00"
     },
     {
-      "id": "1700-3",
-      "titel": "Trotz SVP-Appell: Michaël Buffat erscheint nach seiner Verurteilung im Nationalrat",
-      "was": "Trotz SVP-Appell: Michaël Buffat erscheint nach seiner Verurteilung im Nationalrat",
-      "richtung": "Mechanik: Grössenordnung an etwas Unpassendem messen. Achse: gemütlicher Sonntagsausflug mit der Familie gegen eine Kulisse aus Kampfjets und Drohnen.",
+      "id": "0800-2",
+      "titel": "Wintersession 2026 – Nationalrat will Budget ablehnen – kommt es jetzt zum Shutdown?",
+      "was": "Volle Ränge im Nationalratssaal, Abstimmungsanzeige zum Bundesbudget",
+      "richtung": "Mechanik: Grössenordnung an etwas Unpassendem messen, den Shutdown eines Milliardenhaushalts wie einen geplatzten Vereinsabend behandeln. Achse: Sparwut bei allem ausser der Armee gegen ein Parlament,",
       "grund": "breit",
       "raum": "schweiz",
-      "quelle": "NZZ",
-      "auch_bei": [
-        "SRF"
-      ],
-      "artikel": "https://www.nzz.ch/schweiz/der-svp-nationalrat-michael-buffat-wird-wegen-gewalt-gegen-seine-ex-partnerin-zu-drei-jahren-freiheitsstrafe-verurteilt-ld.10074500",
-      "bild": "https://img-msp-prod.nzz.ch/2026/11/30/afc46b9f-1143-4fad-b0ca-88582dca7b78.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=1935,1935,x568,y0",
-      "zeit": "2026-11-30T16:06+01:00"
+      "quelle": "SRF",
+      "auch_bei": [],
+      "artikel": "https://www.srf.ch/news/schweiz/wintersession-2026-nationalrat-will-budget-ablehnen-kommt-es-jetzt-zum-shutdown",
+      "bild": "https://www.srf.ch/static/cms/images/branded_srf_news/b40956.jpg",
+      "zeit": "2026-12-01T05:46+01:00"
+    },
+    {
+      "id": "0800-3",
+      "titel": "Bundesratswahl vom 9. Dezember – Aeschi zu Rangelei: «Ich möchte mich in aller Form entschuldigen»",
+      "was": "Thomas Aeschi mit ernster Miene vor Mikrofonen im Bundeshaus",
+      "richtung": "Mechanik: Rollenrede aus Sicht des Abgebildeten. Achse: die Partei von Recht und Ordnung, deren Fraktionschef sich nach einer Rangelei im Bundeshaus förmlich entschuldigen muss.",
+      "grund": "memetauglich",
+      "raum": "schweiz",
+      "quelle": "SRF",
+      "auch_bei": [],
+      "artikel": "https://www.srf.ch/news/schweiz/bundesratswahl-vom-9-dezember-aeschi-zu-rangelei-ich-moechte-mich-in-aller-form-entschuldigen",
+      "bild": "https://www.srf.ch/static/cms/images/branded_srf_news/1bb40e.jpg",
+      "zeit": "2026-11-30T14:53+01:00"
     }
   ],
   "erwartet": [
     {
-      "wann": "heute Nachmittag",
-      "was": "Merz und Meloni beim Handschlag in Rom nach der Papstaudienz"
+      "wann": "heute ab etwa 16:00",
+      "was": "Jensen Huang bei der Anhörung im US-Kongress, Vereidigung und Zeugentisch"
     },
     {
-      "wann": "heute im Lauf des Tages",
-      "was": "Erste Hearings der Bundesratskandidaten bei den Fraktionen im Bundeshaus"
+      "wann": "heute Abend",
+      "was": "Frauen-Nati gegen Österreich, Jubel oder Verzweiflung nach dem Spiel"
     }
   ],
   "hinweis": ""
