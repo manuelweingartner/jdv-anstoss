@@ -1,142 +1,27 @@
 {
-  "datum": "2026-11-30",
-  "hinweis": "1 Idee aussortiert und nicht ersetzt, Liste hat 9 statt 10.",
-  "fertig": true,
+  "datum": "2026-12-01",
+  "hinweis": "2 von 10 da, der Rest lädt noch.",
+  "fertig": false,
   "ideen": [
     {
-      "id": "2026-11-30-1944-01",
-      "typ": "politisch-aktuell",
-      "stichwort": "Studie: Europas Aufrüstung bringt der Wirtschaft kaum Schwung, rhetorische Frage, warum der Leopard-Panzer nach Feierabend nicht konsumiert",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "breit",
-      "haltbarkeit": "tagesgebunden",
-      "format": "frei",
-      "text": "Europas Aufrüstung bringt der Wirtschaft laut Studie kaum Schwung. Wer hätte ahnen können, dass ein Leopard-Panzer nach Feierabend nicht shoppen geht, nicht mal bei Ikea?",
-      "jury": {
-        "anker": true,
-        "witz": false,
-        "neu": true
-      }
-    },
-    {
-      "id": "2026-11-30-1944-02",
-      "typ": "politisch-aktuell",
-      "stichwort": "Kiews Kraftwerke über fünfzig Mal bombardiert, gleiche Woche verlängert Nato-Mitglied Türkei zärtlich den Gasvertrag mit Gazprom",
-      "plattform": "Threads + Bluesky",
+      "id": "2026-12-01-0757-11",
+      "typ": "schnittmenge",
+      "stichwort": "Ersparnis bei der Konzernfusion heisst Synergie und geht an die Aktionär*innen, Ersparnis beim Rentner*innen-Ehepaar heisst Plafonierung und geht an die AHV",
+      "plattform": "Threads + Bluesky + Instagram",
       "schaerfe": "mittel",
-      "haltbarkeit": "tagesgebunden",
-      "format": "frei",
-      "text": "Russland hat Kiews Kraftwerke dieses Jahr über fünfzig Mal bombardiert. Gleiche Woche, Nato-Mitglied Türkei so: Gazprom, Schatz, Gasvertrag drei Jahre verlängert, gern auch länger.",
-      "jury": {
-        "anker": true,
-        "witz": false,
-        "neu": false
-      }
+      "haltbarkeit": "evergreen",
+      "format": 1,
+      "text": "Fusioniert ein Konzern, behalten die Aktionär*innen die Ersparnis und nennen sie «Synergie». Heiraten zwei Rentner*innen, behält die AHV die Ersparnis und nennt sie «Plafonierung»."
     },
     {
-      "id": "2026-11-30-1944-03",
+      "id": "2026-12-01-0757-12",
       "typ": "politisch-aktuell",
-      "stichwort": "Schweizer Dschihadisten im Irak, die SVP prüft, ob sie rückwirkend Ausländer waren",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "steil",
-      "haltbarkeit": "tagesgebunden",
-      "format": "frei",
-      "text": "Im Irak sitzen Schweizer Dschihadisten. Die SVP prüft, ob sie rückwirkend Ausländer waren.",
-      "jury": {
-        "anker": true,
-        "witz": true,
-        "neu": true
-      }
-    },
-    {
-      "id": "2026-11-30-1944-05",
-      "typ": "politisch-aktuell",
-      "stichwort": "Guénaël Mettraux als erster Schweizer Richter am ICC, die Angst vor fremden Richtern ernst genommen, bis Putin sie teilt",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "mittel",
-      "haltbarkeit": "tagesgebunden",
-      "format": "frei",
-      "text": "Stimmt, fremde Richter sind eine Zumutung. Das sieht ab heute auch Putin so, in Den Haag sitzt erstmals ein Schweizer am Strafgerichtshof, neutral, aber zuständig.",
-      "jury": {
-        "anker": true,
-        "witz": false,
-        "neu": true
-      }
-    },
-    {
-      "id": "2026-11-30-1944-06",
-      "typ": "politisch-aktuell",
-      "stichwort": "Spendenreport: jeder Haushalt spendet 500 Franken, die Angst vor Umverteilung ernst genommen",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "breit",
-      "haltbarkeit": "tagesgebunden",
-      "format": "frei",
-      "text": "Jeder Haushalt spendet 500 Franken im Jahr. Erschreckend, wie weit die Umverteilung schon ist.",
-      "jury": {
-        "anker": false,
-        "witz": true,
-        "neu": true
-      }
-    },
-    {
-      "id": "2026-11-30-1944-12",
-      "typ": "politisch-aktuell",
-      "stichwort": "Die Kundenkarte weiss seit Jahren, wann wir Kondome kaufen, aber Angst vor Überwachung macht die E-ID",
+      "stichwort": "Leere Liste der Vermieter*innen, die zur Besichtigung ihren Betreibungsauszug mitbringen, Schluss mit der Absage-Floskel",
       "plattform": "Threads + Bluesky",
       "schaerfe": "breit",
       "haltbarkeit": "evergreen",
       "format": "frei",
-      "text": "Cumulus weiss seit Jahren, wann wir Kondome kaufen. Und Angst macht uns die E-ID?",
-      "jury": {
-        "anker": true,
-        "neu": true,
-        "witz": false
-      }
-    },
-    {
-      "id": "2026-11-30-1944-26",
-      "typ": "politisch-aktuell",
-      "stichwort": "Meeresvögel verraten geheime Fischerboote, gespielte Erleichterung für den Paradeplatz",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "breit",
-      "haltbarkeit": "evergreen",
-      "format": "frei",
-      "text": "Seevögel verraten jetzt geheime Fischerboote. Zum Glück sitzen am Paradeplatz nur Tauben.",
-      "jury": {
-        "anker": true,
-        "witz": false,
-        "neu": true
-      }
-    },
-    {
-      "id": "2026-11-30-1944-28",
-      "typ": "politisch-aktuell",
-      "stichwort": "Vertrauensarbeitszeit als Euphemismus, die Stempeluhr gibt es weiter, aber nur für die Reinigung",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "mittel",
-      "haltbarkeit": "evergreen",
-      "format": 3,
-      "text": "Vertrauensarbeitszeit heisst, die Firma vertraut darauf, dass du nicht nachzählst. Die Stempeluhr hängt trotzdem noch, im Untergeschoss, bei der Reinigung.",
-      "jury": {
-        "anker": true,
-        "neu": false,
-        "witz": true
-      }
-    },
-    {
-      "id": "2026-11-30-1944-29",
-      "typ": "politisch-aktuell",
-      "stichwort": "Managerlöhne regelt der Markt, und der Markt spielt Golf mit sich selbst",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "mittel",
-      "haltbarkeit": "evergreen",
-      "format": 17,
-      "text": "Managerlöhne regelt der Markt. Der Markt spielt samstags Golf mit sich selbst.",
-      "jury": {
-        "anker": true,
-        "neu": true,
-        "witz": true
-      }
+      "text": "Hier alle Vermieter*innen, die zur Besichtigung ihren eigenen Betreibungsauszug mitgebracht haben:\n-\n-\nDanke für die Bewerbung."
     }
   ]
 }
