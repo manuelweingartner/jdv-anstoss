@@ -1,6 +1,6 @@
 {
   "datum": "2026-12-01",
-  "hinweis": "10 Vorschläge, Dubletten-Check läuft noch.",
+  "hinweis": "2 Ideen aussortiert und nicht ersetzt, Liste hat 8 statt 10.",
   "fertig": true,
   "ideen": [
     {
@@ -79,21 +79,6 @@
       }
     },
     {
-      "id": "2026-12-01-0757-09",
-      "typ": "politisch-aktuell",
-      "stichwort": "Abgeschrieben: pflegende Angehörige von der Gesellschaft, der Firmen-Porsche von den Steuern",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "mittel",
-      "haltbarkeit": "evergreen",
-      "format": "frei",
-      "text": "Pflegende Angehörige werden in diesem Land abgeschrieben. Der Firmen-Porsche auch, aber von den Steuern.",
-      "jury": {
-        "anker": true,
-        "witz": true,
-        "neu": true
-      }
-    },
-    {
       "id": "2026-12-01-0757-12",
       "typ": "politisch-aktuell",
       "stichwort": "Leere Liste der Vermieter*innen, die zur Besichtigung ihren Betreibungsauszug mitbringen, Schluss mit der Absage-Floskel",
@@ -109,33 +94,18 @@
       }
     },
     {
-      "id": "2026-12-01-0757-25",
+      "id": "2026-12-01-0757-21",
       "typ": "politisch-aktuell",
-      "stichwort": "US-Militär beschiesst wieder ein Boot in der Karibik, die Toten laut Washington Drogenschmuggler, Unschuldsvermutung nur für Überlebende",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "steil",
-      "haltbarkeit": "tagesgebunden",
-      "format": "frei",
-      "text": "Das US-Militär beschiesst wieder ein Boot in der Karibik, die Toten waren laut Washington Drogenschmuggler. Seh ich das richtig, ein Gericht hätten nur Überlebende gebraucht?",
-      "jury": {
-        "anker": true,
-        "witz": true,
-        "neu": true
-      }
-    },
-    {
-      "id": "2026-12-01-0757-29",
-      "typ": "politisch-aktuell",
-      "stichwort": "Teilzeit sei ein Luxus, sagen Erben beim Brunch an einem Dienstag",
+      "stichwort": "Solarexpress für alpine Solaranlagen stockt in mehreren Kantonen, der Express hält bei jeder Einsprache",
       "plattform": "Threads + Bluesky",
       "schaerfe": "breit",
-      "haltbarkeit": "evergreen",
+      "haltbarkeit": "tagesgebunden",
       "format": "frei",
-      "text": "Teilzeit sei ein Luxus, sagen Erben. Beim Brunch. An einem Dienstag.",
+      "text": "Der «Solarexpress» für Alpenstrom stockt in mehreren Kantonen. Hält auf Verlangen, bei jeder Einsprache.",
       "jury": {
         "anker": true,
-        "witz": true,
-        "neu": false
+        "witz": false,
+        "neu": true
       }
     },
     {
