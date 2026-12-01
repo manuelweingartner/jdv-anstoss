@@ -1,6 +1,6 @@
 {
   "datum": "2026-12-01",
-  "hinweis": "2 von 10 da, der Rest lädt noch.",
+  "hinweis": "5 von 10 da, der Rest lädt noch.",
   "fertig": false,
   "ideen": [
     {
@@ -22,6 +22,36 @@
       "haltbarkeit": "evergreen",
       "format": "frei",
       "text": "Hier alle Vermieter*innen, die zur Besichtigung ihren eigenen Betreibungsauszug mitgebracht haben:\n-\n-\nDanke für die Bewerbung."
+    },
+    {
+      "id": "2026-12-01-0757-24",
+      "typ": "politisch-aktuell",
+      "stichwort": "Wort des Jahres: «Hitzewelle» nur auf dem dritten Platz hinter «KI-generiert», gespielte Klima-Entwarnung",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Stimmt, so schlimm ist das mit dem Klima nicht: «Hitzewelle» hat es nicht einmal zum Wort des Jahres geschafft. Sogar «KI-generiert» war heisser."
+    },
+    {
+      "id": "2026-12-01-0757-25",
+      "typ": "politisch-aktuell",
+      "stichwort": "US-Militär beschiesst wieder ein Boot in der Karibik, die Toten laut Washington Drogenschmuggler, Unschuldsvermutung nur für Überlebende",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "steil",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Das US-Militär beschiesst wieder ein Boot in der Karibik, die Toten waren laut Washington Drogenschmuggler. Seh ich das richtig, ein Gericht hätten nur Überlebende gebraucht?"
+    },
+    {
+      "id": "2026-12-01-0757-26",
+      "typ": "politisch-aktuell",
+      "stichwort": "Nationalrat sucht Geld für die Armeeaufrüstung, hilfsbereiter Vorschlag Kuchenverkauf wie beim Schullager",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Nationalrat sucht Geld für die Aufrüstung. Vielleicht ein Kuchenverkauf, wie beim Schullager?"
     }
   ]
 }
