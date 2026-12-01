@@ -1,6 +1,6 @@
 {
   "datum": "2026-12-01",
-  "hinweis": "8 von 10 da, der Rest lädt noch.",
+  "hinweis": "10 von 10 da, der Rest lädt noch.",
   "fertig": false,
   "ideen": [
     {
@@ -52,6 +52,26 @@
       "haltbarkeit": "evergreen",
       "format": "frei",
       "text": "Hier alle Vermieter*innen, die zur Besichtigung ihren eigenen Betreibungsauszug mitgebracht haben:\n-\n-\nDanke für die Bewerbung."
+    },
+    {
+      "id": "2026-12-01-0757-21",
+      "typ": "politisch-aktuell",
+      "stichwort": "Solarexpress für alpine Solaranlagen stockt in mehreren Kantonen, der Express hält bei jeder Einsprache",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Der «Solarexpress» für Alpenstrom stockt in mehreren Kantonen. Hält auf Verlangen, bei jeder Einsprache."
+    },
+    {
+      "id": "2026-12-01-0757-23",
+      "typ": "politisch-aktuell",
+      "stichwort": "Israel stimmt Schutztruppe für Gaza als Zugeständnis an Trump zu, rhetorische Frage, wer da geschützt wird",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Israel stimmt einer Schutztruppe für Gaza zu, als Zugeständnis an Trump. Wer wird da eigentlich geschützt, Gaza oder sein Ego?"
     },
     {
       "id": "2026-12-01-0757-24",
