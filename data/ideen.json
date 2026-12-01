@@ -1,8 +1,38 @@
 {
   "datum": "2026-12-01",
-  "hinweis": "5 von 10 da, der Rest lädt noch.",
+  "hinweis": "8 von 10 da, der Rest lädt noch.",
   "fertig": false,
   "ideen": [
+    {
+      "id": "2026-12-01-0757-08",
+      "typ": "politisch-aktuell",
+      "stichwort": "Leere Liste der Firmen, die nach einer Steuersenkung freiwillig die Löhne erhöht haben",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Hier alle Firmen, die nach einer Steuersenkung von sich aus die Löhne erhöht haben:\n-\n-\nListe wird laufend ergänzt."
+    },
+    {
+      "id": "2026-12-01-0757-09",
+      "typ": "politisch-aktuell",
+      "stichwort": "Abgeschrieben: pflegende Angehörige von der Gesellschaft, der Firmen-Porsche von den Steuern",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Pflegende Angehörige werden in diesem Land abgeschrieben. Der Firmen-Porsche auch, aber von den Steuern."
+    },
+    {
+      "id": "2026-12-01-0757-10",
+      "typ": "politisch-aktuell",
+      "stichwort": "Wirtschaftsflüchtling heisst nur der Eritreer, nie der Milliardär, der wegen der Steuern nach Wollerau zieht",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "steil",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Warum heisst eigentlich nur der Eritreer Wirtschaftsflüchtling und nicht der Milliardär, der wegen der Steuern nach Wollerau zieht? Frage für einen Herrn in Herrliberg."
+    },
     {
       "id": "2026-12-01-0757-11",
       "typ": "schnittmenge",
