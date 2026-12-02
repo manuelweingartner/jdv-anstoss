@@ -4,14 +4,79 @@
   "fertig": true,
   "ideen": [
     {
-      "id": "2026-12-02-0757-11",
-      "typ": "schnittmenge",
-      "stichwort": "Umzug wegen Geld: beim Konzern «Standortwettbewerb», beim Menschen «Wirtschaftsflüchtling»",
-      "plattform": "Instagram + Threads",
+      "id": "2026-12-02-0757-01",
+      "typ": "politisch-aktuell",
+      "stichwort": "KI hackt sich in Schweizer Behörden, endlich kommt dort jemand durch",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Eine KI hackt sich in Schweizer Behörden. Kommt also doch jemand durch. Ohne Termin.",
+      "jury": {
+        "witz": true,
+        "anker": true,
+        "neu": true
+      }
+    },
+    {
+      "id": "2026-12-02-0757-03",
+      "typ": "politisch-aktuell",
+      "stichwort": "Putins Rekord-Kriegsbudget von 189 Milliarden Euro gemessen am Schweizer Bundeshaushalt, Frage an die SVP",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "steil",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Putin budgetiert 189 Milliarden Euro für den Krieg, rund doppelt so viel wie der Schweizer Bundeshaushalt. Ab welchem Betrag zweifelt die SVP eigentlich an seinem Friedenswillen?",
+      "jury": {
+        "witz": true,
+        "anker": true,
+        "neu": false
+      }
+    },
+    {
+      "id": "2026-12-02-0757-05",
+      "typ": "politisch-aktuell",
+      "stichwort": "Musk will Texas kaufen, am selben Tag Tempo 30 in Kriens: die Freiheitsangst der Autolobby ernst genommen",
+      "plattform": "Threads + Bluesky",
       "schaerfe": "mittel",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Elon Musk will Texas kaufen, am selben Tag führt Kriens Tempo 30 ein. Weiss jetzt auch nicht genau, wo die Freiheit gerade mehr leidet.",
+      "jury": {
+        "anker": true,
+        "witz": true,
+        "neu": false
+      }
+    },
+    {
+      "id": "2026-12-02-0757-06",
+      "typ": "politisch-aktuell",
+      "stichwort": "Ebola-Ausbruch im Kongo ohne zugelassenen Impfstoff, das Argument «Forschung braucht halt Zeit» an Corona gemessen",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "steil",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Gegen den Ebola-Ausbruch im Kongo gibt es noch immer keinen zugelassenen Impfstoff. Stimmt, bei Corona ging das schneller, aber da hustete ja auch Europa.",
+      "jury": {
+        "witz": true,
+        "anker": true,
+        "neu": true
+      }
+    },
+    {
+      "id": "2026-12-02-0757-07",
+      "typ": "politisch-aktuell",
+      "stichwort": "Milliardär spendet Spitalflügel und bekommt den Namen an die Fassade, Steuerzahlende finanzieren den Rest und bekommen eine Mahnung",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
       "haltbarkeit": "evergreen",
       "format": 1,
-      "text": "Zieht ein Konzern wegen der Steuern um, ist das «Standortwettbewerb». Zieht ein Mensch wegen des Lohns um, ist er «Wirtschaftsflüchtling»."
+      "text": "Ein Milliardär spendet einen Spitalflügel und bekommt dafür seinen Namen an die Fassade. Alle anderen bezahlen den Rest des Spitals und bekommen eine Mahnung.",
+      "jury": {
+        "witz": true,
+        "anker": true,
+        "neu": false
+      }
     },
     {
       "id": "2026-12-02-0757-12",
@@ -21,7 +86,12 @@
       "schaerfe": "breit",
       "haltbarkeit": "evergreen",
       "format": 16,
-      "text": "Dem Computer muss man beweisen, kein Roboter zu sein. Dem Arbeitgeber das Gegenteil."
+      "text": "Dem Computer muss man beweisen, kein Roboter zu sein. Dem Arbeitgeber das Gegenteil.",
+      "jury": {
+        "witz": true,
+        "anker": true,
+        "neu": true
+      }
     },
     {
       "id": "2026-12-02-0757-21",
@@ -31,37 +101,12 @@
       "schaerfe": "breit",
       "haltbarkeit": "tagesgebunden",
       "format": "frei",
-      "text": "KI hackt sich selbstständig in Schweizer Behörden. Endlich jemand, der dort durchkommt."
-    },
-    {
-      "id": "2026-12-02-0757-22",
-      "typ": "politisch-aktuell",
-      "stichwort": "Haftstrafe gegen Sarkozy wegen Libyen-Geld bestätigt, gespieltes Staunen, dass Korruption in Frankreich kein Standortvorteil ist",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "mittel",
-      "haltbarkeit": "tagesgebunden",
-      "format": "frei",
-      "text": "Sarkozy muss wegen Wahlkampfgeld aus Libyen ins Gefängnis, bestätigt ein Pariser Gericht. Seh ich das richtig, in Frankreich gilt Korruption nicht als Standortvorteil?"
-    },
-    {
-      "id": "2026-12-02-0757-23",
-      "typ": "politisch-aktuell",
-      "stichwort": "Staatsverweigerer entführt Betreibungsbeamten und steht vor Gericht, Staatsverweigerung mit Sitz in Zug bekommt den Standortförderer",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "steil",
-      "haltbarkeit": "tagesgebunden",
-      "format": 1,
-      "text": "Ein Staatsverweigerer soll einen Betreibungsbeamten entführt haben und steht vor Gericht. Wer den Staat mit einem Sitz in Zug verweigert, bekommt Besuch vom Standortförderer."
-    },
-    {
-      "id": "2026-12-02-0757-24",
-      "typ": "politisch-aktuell",
-      "stichwort": "Nvidia-Chef Huang mit Gedächtnislücken im Kongress, gemessen am vergessenen Kontoauszug beim Sozialamt",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "mittel",
-      "haltbarkeit": "tagesgebunden",
-      "format": "frei",
-      "text": "Seh ich das richtig, wer beim Sozialamt einen Kontoauszug vergisst, ist ein Betrüger, und wer im US-Kongress alles vergisst, ist Nvidia-Chef?"
+      "text": "KI hackt sich selbstständig in Schweizer Behörden. Endlich jemand, der dort durchkommt.",
+      "jury": {
+        "anker": false,
+        "witz": true,
+        "neu": true
+      }
     },
     {
       "id": "2026-12-02-0757-25",
@@ -71,7 +116,12 @@
       "schaerfe": "breit",
       "haltbarkeit": "tagesgebunden",
       "format": "frei",
-      "text": "Elon Musk will Texas kaufen, am selben Tag bekommt Kriens bei Luzern Tempo 30. Weiss jetzt auch nicht, welcher Eingriff in die Freiheit schlimmer ist."
+      "text": "Elon Musk will Texas kaufen, am selben Tag bekommt Kriens bei Luzern Tempo 30. Weiss jetzt auch nicht, welcher Eingriff in die Freiheit schlimmer ist.",
+      "jury": {
+        "witz": true,
+        "anker": true,
+        "neu": false
+      }
     },
     {
       "id": "2026-12-02-0757-26",
@@ -81,27 +131,27 @@
       "schaerfe": "steil",
       "haltbarkeit": "tagesgebunden",
       "format": "frei",
-      "text": "Gegen Ebola im Kongo fehlt ein zugelassener Impfstoff. Vielleicht müsste das Virus Business fliegen."
+      "text": "Gegen Ebola im Kongo fehlt ein zugelassener Impfstoff. Vielleicht müsste das Virus Business fliegen.",
+      "jury": {
+        "witz": true,
+        "anker": true,
+        "neu": true
+      }
     },
     {
-      "id": "2026-12-02-0757-27",
+      "id": "2026-12-02-0757-30",
       "typ": "politisch-aktuell",
-      "stichwort": "Teilzeit der Mutter heisst Lifestyle, null Prozent des Erben heisst Privatier, rhetorische Frage",
+      "stichwort": "Flucht vor dem Krieg wird jahrelang geprüft, Flucht vor dem Fiskus bekommt Pauschaltarif und Seesicht",
       "plattform": "Threads + Bluesky",
-      "schaerfe": "mittel",
+      "schaerfe": "steil",
       "haltbarkeit": "evergreen",
-      "format": "frei",
-      "text": "Seit wann heisst es eigentlich «Lifestyle-Teilzeit», wenn eine Mutter sechzig Prozent arbeitet, und «Privatier», wenn ein Erbe null Prozent arbeitet?"
-    },
-    {
-      "id": "2026-12-02-0757-28",
-      "typ": "politisch-aktuell",
-      "stichwort": "Neid auf die Briefkastenfirma: so herzlich aufgenommen werden wie sie",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "mittel",
-      "haltbarkeit": "evergreen",
-      "format": "frei",
-      "text": "Einmal in der Schweiz so herzlich aufgenommen werden wie eine Briefkastenfirma im Kanton Zug."
+      "format": 1,
+      "text": "Menschen auf der Flucht vor dem Krieg prüft die Schweiz jahrelang. Vermögen auf der Flucht vor dem Fiskus bekommen einen Pauschaltarif und Seesicht.",
+      "jury": {
+        "anker": true,
+        "witz": true,
+        "neu": false
+      }
     }
   ]
 }
