@@ -1,57 +1,61 @@
 {
-  "stand": "2026-12-01T17:00:31+01:00",
-  "lauf": "1700",
+  "stand": "2026-12-02T08:03:18+01:00",
+  "lauf": "0802",
   "fotos": [
     {
-      "id": "1700-1",
-      "titel": "Huang bestreitet Weitergabe von vertraulichen Nvidia-Informationen",
-      "was": "Nvidia-Chef Jensen Huang in Lederjacke vor dem US-Kongress",
-      "richtung": "Mechanik: Grössenordnung an etwas Unpassendem messen. Achse: Konzern, der die geheimsten Chips der Welt bewacht, gegen Chef, der das Vertrauliche privat nicht für sich behalten haben soll.",
+      "id": "0802-1",
+      "titel": "Bundesrats-Ticket fällt beim Volk durch – selbst SVPler gespalten",
+      "was": "Aeschi und Graber als offizielles SVP-Ticket vor den Medien",
+      "richtung": "Mechanik: Rollenrede aus Sicht der beiden Kandidaten. Achse: offiziell präsentierte Auswahl gegen ein Publikum, das keinen von beiden bestellt hat, nicht einmal die eigene Basis.",
       "grund": "breit",
-      "raum": "",
-      "quelle": "Spiegel",
-      "auch_bei": [
-        "NZZ"
-      ],
-      "artikel": "https://www.spiegel.de/wirtschaft/unternehmen/jensen-huang-bestreitet-weitergabe-von-sensiblen-nvidia-informationen-a-fdcbaa18-f055-41c6-866e-eccbcb96fea5#ref=rss",
-      "bild": "https://cdn.prod.www.spiegel.de/images/7042b7c9-d604-46ae-8de4-fa1b18a2795d_w520_r2.08_fpx48.58_fpy44.86.jpg",
-      "zeit": "2026-12-01T15:52+01:00"
-    },
-    {
-      "id": "1700-2",
-      "titel": "«Wo ist der Baum hin?»: Melania Trump bringt Kinder zum Staunen",
-      "was": "Melania Trump zwischen Weihnachtsdekoration und staunenden Schulkindern im Weissen Haus",
-      "richtung": "Mechanik: Rollenrede aus Sicht der abgebildeten Kinder. Achse: inszenierte Festtagswärme gegen die kühle Distanz der Gastgeberin.",
-      "grund": "breit",
-      "raum": "weltweit",
-      "quelle": "20 Minuten",
-      "auch_bei": [],
-      "artikel": "https://www.20min.ch/video/hologramm-weihnachtsbaum-wo-ist-der-baum-hin-melania-trump-bringt-kinder-zum-staunen-103676976",
-      "bild": "https://image.20min.ch/2026/12/01/777a1936-03da-41bc-b9d9-0c210acab053.jpg?s=eebdcece979e54efd185e4dc8a7f8a6c",
-      "zeit": "2026-12-01T16:40+01:00"
-    },
-    {
-      "id": "1700-3",
-      "titel": "Alle Kerzen brennen jetzt schon – Zürcher Adventskranz verspottet",
-      "was": "Zürcher Adventskranz am Bellevue, alle vier Kerzen brennen bereits",
-      "richtung": "Mechanik: Umetikettieren derselben Handlung. Achse: sprichwörtliche Schweizer Pünktlichkeit gegen einen Advent, der vier Wochen zu früh fertig ist.",
-      "grund": "memetauglich",
       "raum": "schweiz",
       "quelle": "20 Minuten",
+      "auch_bei": [
+        "SRF"
+      ],
+      "artikel": "https://www.20min.ch/story/parmelin-nachfolge-bundesrats-ticket-faellt-beim-volk-durch-selbst-svpler-gespalten-103676891",
+      "bild": "https://image.20min.ch/2026/12/01/a3124b2c-4f22-496a-b1be-5564da538e0c.jpg?s=34515fb6f1890e6376b81c1c5504f117",
+      "zeit": "2026-12-02T05:00+01:00"
+    },
+    {
+      "id": "0802-2",
+      "titel": "Affäre um mutmassliche Spionin – Nvidia-Chef mit Gedächtnislücken in Kongressbefragung",
+      "was": "Jensen Huang in Lederjacke vor dem Kongressausschuss, Hand zum Schwur",
+      "richtung": "Mechanik: Grössenordnung an etwas Unpassendem messen. Achse: Chef der Firma, die der Welt das Rechnen und Speichern verkauft, gegen ein eigenes Gedächtnis ohne Speicherplatz.",
+      "grund": "breit",
+      "raum": "",
+      "quelle": "SRF",
+      "auch_bei": [
+        "NZZ",
+        "Spiegel",
+        "Tagesschau"
+      ],
+      "artikel": "https://www.srf.ch/news/international/usa/affaere-um-mutmassliche-spionin-nvidia-chef-mit-gedaechtnisluecken-in-kongressbefragung",
+      "bild": "https://www.srf.ch/static/cms/images/branded_srf_news/886ae6.jpg",
+      "zeit": "2026-12-02T07:19+01:00"
+    },
+    {
+      "id": "0802-3",
+      "titel": "KOMMENTAR - Kim ist für Xi wichtiger geworden: Der nordkoreanische Diktator ist ein Instrument im Umgang mit Trump",
+      "was": "Xi Jinping und Kim Jong Un beim Handschlag vor Flaggenreihe",
+      "richtung": "Mechanik: Umetikettieren derselben Handlung. Achse: feierlicher Staatsbesuch unter Gleichen gegen ein Verhältnis, in dem einer der einzige Kunde und der andere das Werkzeug ist.",
+      "grund": "memetauglich",
+      "raum": "weltweit",
+      "quelle": "NZZ",
       "auch_bei": [],
-      "artikel": "https://www.20min.ch/story/bellevue-noel-vier-leuchtende-adventskerzen-sorgen-fuer-spott-103677074",
-      "bild": "https://image.20min.ch/2026/11/04/bc35278e-f8d4-4d54-9f31-2afcd1616e1c.jpg?s=b0a0642d0eb47848393bb358470d6147",
-      "zeit": "2026-12-01T16:22+01:00"
+      "artikel": "https://www.nzz.ch/meinung/kim-jong-un-bei-xi-jinping-peking-nutzt-nordkorea-als-hebel-gegen-trump-nzz-ld.10079593",
+      "bild": "https://img-msp-prod.nzz.ch/2026/12/01/85fa2957-c4f0-4795-bb73-89dc9254fe90.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=3000,3000,x838,y0",
+      "zeit": "2026-12-02T05:30+01:00"
     }
   ],
   "erwartet": [
     {
-      "wann": "heute Abend",
-      "was": "Jensen Huang bei der Anhörung vor dem US-Kongress, Schwurhand oder Blick zur Seite"
+      "wann": "heute tagsüber",
+      "was": "Budgetdebatte im Nationalrat, Gesten und Gesichter der unheiligen Allianz im Saal"
     },
     {
-      "wann": "heute im Lauf des Abends",
-      "was": "Kim Jong Un und Xi Jinping beim Staatsbesuch in Peking, Handschlag und Ehrengarde"
+      "wann": "heute ab Abend",
+      "was": "Auftakt der Innenministerkonferenz in Hamburg, Gruppenfoto der Ministerinnen und Minister"
     }
   ],
   "hinweis": ""
