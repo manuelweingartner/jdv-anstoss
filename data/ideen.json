@@ -1,6 +1,6 @@
 {
   "datum": "2026-12-02",
-  "hinweis": "9 von 10 da, der Rest lädt noch.",
+  "hinweis": "10 von 10 da, der Rest lädt noch.",
   "fertig": false,
   "ideen": [
     {
@@ -22,6 +22,36 @@
       "haltbarkeit": "evergreen",
       "format": 16,
       "text": "Dem Computer muss man beweisen, kein Roboter zu sein. Dem Arbeitgeber das Gegenteil."
+    },
+    {
+      "id": "2026-12-02-0757-21",
+      "typ": "politisch-aktuell",
+      "stichwort": "KI hackt sich autonom in Schweizer Behörden, endlich kommt dort jemand durch",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "KI hackt sich selbstständig in Schweizer Behörden. Endlich jemand, der dort durchkommt."
+    },
+    {
+      "id": "2026-12-02-0757-22",
+      "typ": "politisch-aktuell",
+      "stichwort": "Haftstrafe gegen Sarkozy wegen Libyen-Geld bestätigt, gespieltes Staunen, dass Korruption in Frankreich kein Standortvorteil ist",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Sarkozy muss wegen Wahlkampfgeld aus Libyen ins Gefängnis, bestätigt ein Pariser Gericht. Seh ich das richtig, in Frankreich gilt Korruption nicht als Standortvorteil?"
+    },
+    {
+      "id": "2026-12-02-0757-23",
+      "typ": "politisch-aktuell",
+      "stichwort": "Staatsverweigerer entführt Betreibungsbeamten und steht vor Gericht, Staatsverweigerung mit Sitz in Zug bekommt den Standortförderer",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "steil",
+      "haltbarkeit": "tagesgebunden",
+      "format": 1,
+      "text": "Ein Staatsverweigerer soll einen Betreibungsbeamten entführt haben und steht vor Gericht. Wer den Staat mit einem Sitz in Zug verweigert, bekommt Besuch vom Standortförderer."
     },
     {
       "id": "2026-12-02-0757-24",
@@ -72,26 +102,6 @@
       "haltbarkeit": "evergreen",
       "format": "frei",
       "text": "Einmal in der Schweiz so herzlich aufgenommen werden wie eine Briefkastenfirma im Kanton Zug."
-    },
-    {
-      "id": "2026-12-02-0757-29",
-      "typ": "politisch-aktuell",
-      "stichwort": "Putzkraft im Grossraumbüro: Name unbekannt, Stundenlohn auf den Rappen bekannt",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "breit",
-      "haltbarkeit": "evergreen",
-      "format": 16,
-      "text": "Im Grossraumbüro weiss niemand, wie die Frau heisst, die abends putzt. Ihren Stundenlohn kennt die Geschäftsleitung auf den Rappen genau."
-    },
-    {
-      "id": "2026-12-02-0757-30",
-      "typ": "politisch-aktuell",
-      "stichwort": "Flucht vor dem Krieg wird jahrelang geprüft, Flucht vor dem Fiskus bekommt Pauschaltarif und Seesicht",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "steil",
-      "haltbarkeit": "evergreen",
-      "format": 1,
-      "text": "Menschen auf der Flucht vor dem Krieg prüft die Schweiz jahrelang. Vermögen auf der Flucht vor dem Fiskus bekommen einen Pauschaltarif und Seesicht."
     }
   ]
 }
