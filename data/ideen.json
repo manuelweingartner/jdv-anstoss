@@ -1,6 +1,6 @@
 {
   "datum": "2026-12-02",
-  "hinweis": "2 von 10 da, der Rest lädt noch.",
+  "hinweis": "5 von 10 da, der Rest lädt noch.",
   "fertig": false,
   "ideen": [
     {
@@ -22,6 +22,36 @@
       "haltbarkeit": "evergreen",
       "format": 16,
       "text": "Dem Computer muss man beweisen, kein Roboter zu sein. Dem Arbeitgeber das Gegenteil."
+    },
+    {
+      "id": "2026-12-02-0757-24",
+      "typ": "politisch-aktuell",
+      "stichwort": "Nvidia-Chef Huang mit Gedächtnislücken im Kongress, gemessen am vergessenen Kontoauszug beim Sozialamt",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Seh ich das richtig, wer beim Sozialamt einen Kontoauszug vergisst, ist ein Betrüger, und wer im US-Kongress alles vergisst, ist Nvidia-Chef?"
+    },
+    {
+      "id": "2026-12-02-0757-25",
+      "typ": "politisch-aktuell",
+      "stichwort": "Musk will Texas kaufen, am selben Tag Tempo 30 in Kriens, gespielte Ratlosigkeit beim Freiheitseingriff",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Elon Musk will Texas kaufen, am selben Tag bekommt Kriens bei Luzern Tempo 30. Weiss jetzt auch nicht, welcher Eingriff in die Freiheit schlimmer ist."
+    },
+    {
+      "id": "2026-12-02-0757-26",
+      "typ": "politisch-aktuell",
+      "stichwort": "Ebola im Kongo ohne zugelassenen Impfstoff, naiver Vorschlag: das Virus müsste Business fliegen",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "steil",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Gegen Ebola im Kongo fehlt ein zugelassener Impfstoff. Vielleicht müsste das Virus Business fliegen."
     }
   ]
 }
