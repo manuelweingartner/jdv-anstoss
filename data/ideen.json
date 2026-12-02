@@ -1,127 +1,27 @@
 {
-  "datum": "2026-12-01",
-  "hinweis": "2 Ideen aussortiert und nicht ersetzt, Liste hat 8 statt 10.",
-  "fertig": true,
+  "datum": "2026-12-02",
+  "hinweis": "2 von 10 da, der Rest lädt noch.",
+  "fertig": false,
   "ideen": [
     {
-      "id": "2026-12-01-0757-01",
-      "typ": "politisch-aktuell",
-      "stichwort": "Unteroffizier wegen Trunkenheitsfahrt entlassen, gleiche Woche verschiffen Schweizer Rohstoffhändler folgenlos das Öl einer Skandalfirma",
-      "plattform": "Threads + Bluesky",
+      "id": "2026-12-02-0757-11",
+      "typ": "schnittmenge",
+      "stichwort": "Umzug wegen Geld: beim Konzern «Standortwettbewerb», beim Menschen «Wirtschaftsflüchtling»",
+      "plattform": "Instagram + Threads",
       "schaerfe": "mittel",
-      "haltbarkeit": "tagesgebunden",
-      "format": 18,
-      "text": "Ein Unteroffizier wird entlassen, weil er betrunken Auto fuhr, gleiche Woche verschiffen Schweizer Rohstoffhändler folgenlos das schmutzige Öl einer Skandalfirma. Warum nimmt der Mann keinen Tanker?",
-      "jury": {
-        "anker": true,
-        "witz": true,
-        "neu": false
-      }
+      "haltbarkeit": "evergreen",
+      "format": 1,
+      "text": "Zieht ein Konzern wegen der Steuern um, ist das «Standortwettbewerb». Zieht ein Mensch wegen des Lohns um, ist er «Wirtschaftsflüchtling»."
     },
     {
-      "id": "2026-12-01-0757-02",
+      "id": "2026-12-02-0757-12",
       "typ": "politisch-aktuell",
-      "stichwort": "Massenkarambolage A1 Winterthur mit 37 Fahrzeugen, die Autolobby fordert reflexhaft mehr Spur",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "breit",
-      "haltbarkeit": "tagesgebunden",
-      "format": "frei",
-      "text": "37 Autos krachen auf der A1 ineinander. Die Autolobby fordert sofort eine Spur mehr.",
-      "jury": {
-        "anker": true,
-        "witz": false,
-        "neu": true
-      }
-    },
-    {
-      "id": "2026-12-01-0757-04",
-      "typ": "politisch-aktuell",
-      "stichwort": "US-Militär greift in der Karibik wieder ein Boot an, sechs Tote: die Warnung, dass Drogen tödlich sind, ernst genommen",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "steil",
-      "haltbarkeit": "tagesgebunden",
-      "format": "frei",
-      "text": "Stimmt, Drogen sind tödlich. Darum erledigt das US-Militär das in der Karibik jetzt selbst, sechs Tote auf einem Boot, ganz ohne Prozess.",
-      "jury": {
-        "anker": true,
-        "witz": true,
-        "neu": false
-      }
-    },
-    {
-      "id": "2026-12-01-0757-05",
-      "typ": "politisch-aktuell",
-      "stichwort": "Nationalrat sucht in der Wintersession Geld für die Aufrüstung, naiver Vorschlag zum Umetikettieren",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "breit",
-      "haltbarkeit": "tagesgebunden",
-      "format": "frei",
-      "text": "Der Nationalrat sucht Geld für die Aufrüstung. Vielleicht sollten wir Kitas Kasernen nennen.",
-      "jury": {
-        "anker": true,
-        "witz": false,
-        "neu": true
-      }
-    },
-    {
-      "id": "2026-12-01-0757-06",
-      "typ": "politisch-aktuell",
-      "stichwort": "Polens Präsident Nawrocki stoppt die Lockerung des Abtreibungsrechts, das Argument «jedes Leben zählt» zu Ende gedacht",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "mittel",
-      "haltbarkeit": "tagesgebunden",
-      "format": "frei",
-      "text": "Klar, jedes Leben zählt, findet Polens Präsident und stoppt die Lockerung des Abtreibungsrechts. Die Frau hat ja immerhin schon eins.",
-      "jury": {
-        "anker": true,
-        "witz": true,
-        "neu": false
-      }
-    },
-    {
-      "id": "2026-12-01-0757-12",
-      "typ": "politisch-aktuell",
-      "stichwort": "Leere Liste der Vermieter*innen, die zur Besichtigung ihren Betreibungsauszug mitbringen, Schluss mit der Absage-Floskel",
+      "stichwort": "Captcha: dem Computer beweisen, kein Roboter zu sein, dem Arbeitgeber das Gegenteil",
       "plattform": "Threads + Bluesky",
       "schaerfe": "breit",
       "haltbarkeit": "evergreen",
-      "format": "frei",
-      "text": "Hier alle Vermieter*innen, die zur Besichtigung ihren eigenen Betreibungsauszug mitgebracht haben:\n-\n-\nDanke für die Bewerbung.",
-      "jury": {
-        "anker": true,
-        "witz": true,
-        "neu": false
-      }
-    },
-    {
-      "id": "2026-12-01-0757-21",
-      "typ": "politisch-aktuell",
-      "stichwort": "Solarexpress für alpine Solaranlagen stockt in mehreren Kantonen, der Express hält bei jeder Einsprache",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "breit",
-      "haltbarkeit": "tagesgebunden",
-      "format": "frei",
-      "text": "Der «Solarexpress» für Alpenstrom stockt in mehreren Kantonen. Hält auf Verlangen, bei jeder Einsprache.",
-      "jury": {
-        "anker": true,
-        "witz": false,
-        "neu": true
-      }
-    },
-    {
-      "id": "2026-12-01-0757-32",
-      "typ": "politisch-aktuell",
-      "stichwort": "Gratis-App macht dich zum Produkt, die teure Mietwohnung auch, nur mit Nebenkosten",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "breit",
-      "haltbarkeit": "evergreen",
-      "format": 17,
-      "text": "Ist eine App gratis, bist du das Produkt. Kostet die Wohnung 3400 Franken, bist du es trotzdem, einfach mit Nebenkosten.",
-      "jury": {
-        "anker": true,
-        "witz": true,
-        "neu": false
-      }
+      "format": 16,
+      "text": "Dem Computer muss man beweisen, kein Roboter zu sein. Dem Arbeitgeber das Gegenteil."
     }
   ]
 }
