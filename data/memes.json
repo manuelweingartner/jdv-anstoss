@@ -1,46 +1,46 @@
 {
-  "stand": "2026-12-01T08:01:34+01:00",
+  "stand": "2026-12-02T08:04:04+01:00",
   "vorschlaege": [
     {
       "vorlage": "schild",
       "name": "Change My Mind",
       "zeilen": [
-        "Der Betreibungsauszug ist Social Scoring"
+        "Freiwillig heisst: bevor es Pflicht wird"
       ],
-      "warum": "die Studie warnt vor etwas, das jede Wohnungsbewerbung in der Schweiz längst verlangt",
+      "warum": "die Lebensmittelbranche schränkt Kinderwerbung genau so freiwillig ein, dass der These niemand widersprechen kann",
       "bild": "vorschlag-1.jpg"
     },
     {
       "vorlage": "abzweigung",
       "name": "Left Exit 12 Off Ramp",
       "zeilen": [
-        "Budget ablehnen",
-        "Aufrüstung bezahlen",
-        "Finanzkommission Nationalrat"
+        "Mehrwertsteuer für Rüstung",
+        "Armeekritik seit 1989",
+        "SP-Fraktion"
       ],
-      "warum": "wer erst Milliarden für die Armee beschliesst und dann das Budget kippt, reisst das Steuer in letzter Sekunde herum",
+      "warum": "die Linke reisst in der Budgetdebatte im letzten Moment das Steuer Richtung Militärgeld herum",
       "bild": "vorschlag-2.jpg"
     },
     {
       "vorlage": "doge",
       "name": "Buff Doge vs. Cheems",
       "zeilen": [
-        "Exportweltmeister",
-        "Wirtschaftswunder Schweiz",
-        "BIP plus 0.2 Prozent",
-        "Schätzung immerhin bestätigt"
+        "Jensen Huang an der Keynote",
+        "Kennt jeden Transistor",
+        "Jensen Huang im Kongress",
+        "Kennt niemanden mehr"
       ],
-      "warum": "der behauptete Glanz von früher prallt auf ein Quartal, dessen einziger Erfolg die korrekte Prognose ist",
+      "warum": "derselbe Nvidia-Chef, einmal als allwissender Muskelhund auf der Bühne und einmal als Cheems mit Gedächtnislücken vor den Abgeordneten",
       "bild": "vorschlag-3.jpg"
     },
     {
       "vorlage": "winnie",
       "name": "Tuxedo Winnie The Pooh",
       "zeilen": [
-        "Stellenabbau bei Clariant",
-        "Synergien von 170 Millionen"
+        "Krypto klauen",
+        "Alternative Aussenhandelsfinanzierung"
       ],
-      "warum": "bei einer Übernahme heisst der Abbau in der vornehmen Sprache Synergie, und genau dieses Wort ist die Pointe",
+      "warum": "Nordkoreas Geldbeschaffung trotz Sanktionen ist dieselbe Sache, einmal schlicht und einmal im Smoking",
       "bild": "vorschlag-4.jpg"
     }
   ]
