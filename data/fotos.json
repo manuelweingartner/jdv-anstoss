@@ -1,61 +1,59 @@
 {
-  "stand": "2026-12-02T08:03:18+01:00",
-  "lauf": "0802",
+  "stand": "2026-12-02T17:00:41+01:00",
+  "lauf": "1700",
   "fotos": [
     {
-      "id": "0802-1",
-      "titel": "Bundesrats-Ticket fällt beim Volk durch – selbst SVPler gespalten",
-      "was": "Aeschi und Graber als offizielles SVP-Ticket vor den Medien",
-      "richtung": "Mechanik: Rollenrede aus Sicht der beiden Kandidaten. Achse: offiziell präsentierte Auswahl gegen ein Publikum, das keinen von beiden bestellt hat, nicht einmal die eigene Basis.",
+      "id": "1700-1",
+      "titel": "Hier winkt George Clooney den Zürcher Fans zu",
+      "was": "George Clooney mit Wintermütze winkt Fans in der Zürcher Altstadt",
+      "richtung": "Mechanik: Doppelmoral zwischen zwei Gruppen. Achse: Zürcher Kühle gegenüber gewöhnlichen Touristen gegen den Ausnahmezustand für einen Mann in grüner Jacke.",
       "grund": "breit",
       "raum": "schweiz",
       "quelle": "20 Minuten",
       "auch_bei": [
         "SRF"
       ],
-      "artikel": "https://www.20min.ch/story/parmelin-nachfolge-bundesrats-ticket-faellt-beim-volk-durch-selbst-svpler-gespalten-103676891",
-      "bild": "https://image.20min.ch/2026/12/01/a3124b2c-4f22-496a-b1be-5564da538e0c.jpg?s=34515fb6f1890e6376b81c1c5504f117",
-      "zeit": "2026-12-02T05:00+01:00"
+      "artikel": "https://www.20min.ch/video/hollywood-star-hier-winkt-george-clooney-den-zuercher-fans-zu-103677748",
+      "bild": "https://image.20min.ch/2026/12/02/21869426-cc41-40ec-ad5c-981d86fb4eec.jpg?s=3d9e4afa3769a57f2d2b6a8e8d17c955",
+      "zeit": "2026-12-02T16:09+01:00"
     },
     {
-      "id": "0802-2",
-      "titel": "Affäre um mutmassliche Spionin – Nvidia-Chef mit Gedächtnislücken in Kongressbefragung",
-      "was": "Jensen Huang in Lederjacke vor dem Kongressausschuss, Hand zum Schwur",
-      "richtung": "Mechanik: Grössenordnung an etwas Unpassendem messen. Achse: Chef der Firma, die der Welt das Rechnen und Speichern verkauft, gegen ein eigenes Gedächtnis ohne Speicherplatz.",
+      "id": "1700-2",
+      "titel": "Rubio schlägt Alarm: Ukraine-Krieg könnte sich ausweiten",
+      "was": "Rubio und Nato-Aussenminister beim Gruppenfoto oder am Konferenztisch in Brüssel",
+      "richtung": "Mechanik: Umetikettieren derselben Handlung. Achse: dramatische Alarmrhetorik gegen die immer gleiche Choreografie aus Händeschütteln, Aufstellen und Lächeln.",
       "grund": "breit",
-      "raum": "",
-      "quelle": "SRF",
+      "raum": "weltweit",
+      "quelle": "20 Minuten",
       "auch_bei": [
-        "NZZ",
-        "Spiegel",
-        "Tagesschau"
+        "NZZ"
       ],
-      "artikel": "https://www.srf.ch/news/international/usa/affaere-um-mutmassliche-spionin-nvidia-chef-mit-gedaechtnisluecken-in-kongressbefragung",
-      "bild": "https://www.srf.ch/static/cms/images/branded_srf_news/886ae6.jpg",
-      "zeit": "2026-12-02T07:19+01:00"
+      "artikel": "https://www.20min.ch/story/marco-rubio-warnt-vor-ausweitung-des-ukraine-kriegs-103677685",
+      "bild": "https://image.20min.ch/2026/12/02/3272a34e-6651-438a-a979-0b02da2f32f4.jpg?s=eab3daf66a0c50308cd25eb36429a500",
+      "zeit": "2026-12-02T14:26+01:00"
     },
     {
-      "id": "0802-3",
-      "titel": "KOMMENTAR - Kim ist für Xi wichtiger geworden: Der nordkoreanische Diktator ist ein Instrument im Umgang mit Trump",
-      "was": "Xi Jinping und Kim Jong Un beim Handschlag vor Flaggenreihe",
-      "richtung": "Mechanik: Umetikettieren derselben Handlung. Achse: feierlicher Staatsbesuch unter Gleichen gegen ein Verhältnis, in dem einer der einzige Kunde und der andere das Werkzeug ist.",
+      "id": "1700-3",
+      "titel": "Münchner Zoo Hellabrunn: Wie Markus Söder mit Pandas Politik macht",
+      "was": "Markus Söder posiert im Zoo oder neben einem Panda",
+      "richtung": "Mechanik: Rollenrede aus Sicht des Abgebildeten, also des Pandas. Achse: Söder inszeniert sich als Tierfreund, der Panda ist eine politische Leihgabe aus Peking mit Preisschild.",
       "grund": "memetauglich",
-      "raum": "weltweit",
-      "quelle": "NZZ",
+      "raum": "",
+      "quelle": "Spiegel",
       "auch_bei": [],
-      "artikel": "https://www.nzz.ch/meinung/kim-jong-un-bei-xi-jinping-peking-nutzt-nordkorea-als-hebel-gegen-trump-nzz-ld.10079593",
-      "bild": "https://img-msp-prod.nzz.ch/2026/12/01/85fa2957-c4f0-4795-bb73-89dc9254fe90.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=3000,3000,x838,y0",
-      "zeit": "2026-12-02T05:30+01:00"
+      "artikel": "https://www.spiegel.de/politik/deutschland/muenchner-zoo-hellabrunn-wie-markus-soeder-mit-pandas-politik-macht-a-b777af44-0567-4ef5-9a88-61a31d3ad09a#ref=rss",
+      "bild": "https://cdn.prod.www.spiegel.de/images/383c738c-e425-43da-a2e7-325b4fd22fe3_w520_r2.08_fpx53_fpy61.jpg",
+      "zeit": "2026-12-02T16:48+01:00"
     }
   ],
   "erwartet": [
     {
-      "wann": "heute tagsüber",
-      "was": "Budgetdebatte im Nationalrat, Gesten und Gesichter der unheiligen Allianz im Saal"
+      "wann": "heute laufend",
+      "was": "Nato-Aussenminister in Brüssel: Familienfoto, Handschläge, Pressekonferenz"
     },
     {
-      "wann": "heute ab Abend",
-      "was": "Auftakt der Innenministerkonferenz in Hamburg, Gruppenfoto der Ministerinnen und Minister"
+      "wann": "heute Abend",
+      "was": "Nationalratspräsidentin Katja Christ wird in Basel gefeiert: Empfang, Umzug, Ehrenposen"
     }
   ],
   "hinweis": ""
