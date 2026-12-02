@@ -1,6 +1,6 @@
 {
   "datum": "2026-12-02",
-  "hinweis": "5 von 10 da, der Rest lädt noch.",
+  "hinweis": "9 von 10 da, der Rest lädt noch.",
   "fertig": false,
   "ideen": [
     {
@@ -52,6 +52,46 @@
       "haltbarkeit": "tagesgebunden",
       "format": "frei",
       "text": "Gegen Ebola im Kongo fehlt ein zugelassener Impfstoff. Vielleicht müsste das Virus Business fliegen."
+    },
+    {
+      "id": "2026-12-02-0757-27",
+      "typ": "politisch-aktuell",
+      "stichwort": "Teilzeit der Mutter heisst Lifestyle, null Prozent des Erben heisst Privatier, rhetorische Frage",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Seit wann heisst es eigentlich «Lifestyle-Teilzeit», wenn eine Mutter sechzig Prozent arbeitet, und «Privatier», wenn ein Erbe null Prozent arbeitet?"
+    },
+    {
+      "id": "2026-12-02-0757-28",
+      "typ": "politisch-aktuell",
+      "stichwort": "Neid auf die Briefkastenfirma: so herzlich aufgenommen werden wie sie",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Einmal in der Schweiz so herzlich aufgenommen werden wie eine Briefkastenfirma im Kanton Zug."
+    },
+    {
+      "id": "2026-12-02-0757-29",
+      "typ": "politisch-aktuell",
+      "stichwort": "Putzkraft im Grossraumbüro: Name unbekannt, Stundenlohn auf den Rappen bekannt",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "evergreen",
+      "format": 16,
+      "text": "Im Grossraumbüro weiss niemand, wie die Frau heisst, die abends putzt. Ihren Stundenlohn kennt die Geschäftsleitung auf den Rappen genau."
+    },
+    {
+      "id": "2026-12-02-0757-30",
+      "typ": "politisch-aktuell",
+      "stichwort": "Flucht vor dem Krieg wird jahrelang geprüft, Flucht vor dem Fiskus bekommt Pauschaltarif und Seesicht",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "steil",
+      "haltbarkeit": "evergreen",
+      "format": 1,
+      "text": "Menschen auf der Flucht vor dem Krieg prüft die Schweiz jahrelang. Vermögen auf der Flucht vor dem Fiskus bekommen einen Pauschaltarif und Seesicht."
     }
   ]
 }
