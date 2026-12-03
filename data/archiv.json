@@ -25877,6 +25877,166 @@
         "neu": false
       },
       "datum": "2026-12-01"
+    },
+    {
+      "id": "2026-12-02-0757-01",
+      "typ": "politisch-aktuell",
+      "stichwort": "KI hackt sich in Schweizer Behörden, endlich kommt dort jemand durch",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Eine KI hackt sich in Schweizer Behörden. Kommt also doch jemand durch. Ohne Termin.",
+      "jury": {
+        "witz": true,
+        "anker": true,
+        "neu": true
+      },
+      "datum": "2026-12-02"
+    },
+    {
+      "id": "2026-12-02-0757-03",
+      "typ": "politisch-aktuell",
+      "stichwort": "Putins Rekord-Kriegsbudget von 189 Milliarden Euro gemessen am Schweizer Bundeshaushalt, Frage an die SVP",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "steil",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Putin budgetiert 189 Milliarden Euro für den Krieg, rund doppelt so viel wie der Schweizer Bundeshaushalt. Ab welchem Betrag zweifelt die SVP eigentlich an seinem Friedenswillen?",
+      "jury": {
+        "witz": true,
+        "anker": true,
+        "neu": false
+      },
+      "datum": "2026-12-02"
+    },
+    {
+      "id": "2026-12-02-0757-04",
+      "typ": "politisch-aktuell",
+      "stichwort": "Nvidia-Chef Huang beruft sich vor dem US-Kongress auf Gedächtnislücken, rhetorische Frage zum Produkt, das er verkauft",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Seh ich das richtig, Nvidias Chef verkauft künstliche Intelligenz und hat im Kongress Gedächtnislücken?",
+      "jury": {
+        "anker": true,
+        "witz": false,
+        "neu": true
+      },
+      "datum": "2026-12-02"
+    },
+    {
+      "id": "2026-12-02-0757-06",
+      "typ": "politisch-aktuell",
+      "stichwort": "Ebola-Ausbruch im Kongo ohne zugelassenen Impfstoff, das Argument «Forschung braucht halt Zeit» an Corona gemessen",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "steil",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Gegen den Ebola-Ausbruch im Kongo gibt es noch immer keinen zugelassenen Impfstoff. Stimmt, bei Corona ging das schneller, aber da hustete ja auch Europa.",
+      "jury": {
+        "witz": true,
+        "anker": true,
+        "neu": true
+      },
+      "datum": "2026-12-02"
+    },
+    {
+      "id": "2026-12-02-0757-07",
+      "typ": "politisch-aktuell",
+      "stichwort": "Milliardär spendet Spitalflügel und bekommt den Namen an die Fassade, Steuerzahlende finanzieren den Rest und bekommen eine Mahnung",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "evergreen",
+      "format": 1,
+      "text": "Ein Milliardär spendet einen Spitalflügel und bekommt dafür seinen Namen an die Fassade. Alle anderen bezahlen den Rest des Spitals und bekommen eine Mahnung.",
+      "jury": {
+        "witz": true,
+        "anker": true,
+        "neu": false
+      },
+      "datum": "2026-12-02"
+    },
+    {
+      "id": "2026-12-02-0757-10",
+      "typ": "politisch-aktuell",
+      "stichwort": "Altbau mit Regenbogenfahne ist für faire Löhne, die Putzfrau kommt trotzdem schwarz",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "steil",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Im Altbau mit der Regenbogenfahne am Balkon ist man für faire Löhne. Die Putzfrau kommt trotzdem bar auf die Hand, donnerstags, wenn niemand zu Hause ist.",
+      "jury": {
+        "witz": false,
+        "anker": true,
+        "neu": true
+      },
+      "datum": "2026-12-02"
+    },
+    {
+      "id": "2026-12-02-0757-12",
+      "typ": "politisch-aktuell",
+      "stichwort": "Captcha: dem Computer beweisen, kein Roboter zu sein, dem Arbeitgeber das Gegenteil",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "evergreen",
+      "format": 16,
+      "text": "Dem Computer muss man beweisen, kein Roboter zu sein. Dem Arbeitgeber das Gegenteil.",
+      "jury": {
+        "witz": true,
+        "anker": true,
+        "neu": true
+      },
+      "datum": "2026-12-02"
+    },
+    {
+      "id": "2026-12-02-0757-22",
+      "typ": "politisch-aktuell",
+      "stichwort": "Haftstrafe gegen Sarkozy wegen Libyen-Geld bestätigt, gespieltes Staunen, dass Korruption in Frankreich kein Standortvorteil ist",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Sarkozy muss wegen Wahlkampfgeld aus Libyen ins Gefängnis, bestätigt ein Pariser Gericht. Seh ich das richtig, in Frankreich gilt Korruption nicht als Standortvorteil?",
+      "jury": {
+        "anker": true,
+        "witz": false,
+        "neu": true
+      },
+      "datum": "2026-12-02"
+    },
+    {
+      "id": "2026-12-02-0757-23",
+      "typ": "politisch-aktuell",
+      "stichwort": "Staatsverweigerer entführt Betreibungsbeamten und steht vor Gericht, Staatsverweigerung mit Sitz in Zug bekommt den Standortförderer",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "steil",
+      "haltbarkeit": "tagesgebunden",
+      "format": 1,
+      "text": "Ein Staatsverweigerer soll einen Betreibungsbeamten entführt haben und steht vor Gericht. Wer den Staat mit einem Sitz in Zug verweigert, bekommt Besuch vom Standortförderer.",
+      "jury": {
+        "anker": true,
+        "witz": false,
+        "neu": true
+      },
+      "datum": "2026-12-02"
+    },
+    {
+      "id": "2026-12-02-0757-32",
+      "typ": "politisch-aktuell",
+      "stichwort": "Captcha: Menschen klicken gratis Ampeln an und trainieren damit Googles Roboter",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Seit wann ist es normal, dass Menschen gratis Ampeln anklicken, um zu beweisen, dass sie keine Roboter sind, und damit Googles Roboter trainieren?",
+      "jury": {
+        "anker": true,
+        "witz": false,
+        "neu": true
+      },
+      "datum": "2026-12-02"
     }
   ]
 }
