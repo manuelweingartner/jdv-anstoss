@@ -1,6 +1,6 @@
 {
   "datum": "2026-12-03",
-  "hinweis": "2 von 10 da, der Rest lädt noch.",
+  "hinweis": "5 von 10 da, der Rest lädt noch.",
   "fertig": false,
   "ideen": [
     {
@@ -22,6 +22,36 @@
       "haltbarkeit": "evergreen",
       "format": "frei",
       "text": "«Alle akzeptieren» leuchtet im Cookie-Banner knallgrün, «Ablehnen» steht hellgrau unter «Weitere Optionen». Ungefähr so verstehen Tech-Bros auch sonst ein Nein."
+    },
+    {
+      "id": "2026-12-03-0810-21",
+      "typ": "politisch-aktuell",
+      "stichwort": "Warren Buffett ist tot, Nachrufe nennen ihn Wohltäter, seine Sekretärin hatte den höheren Steuersatz",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Warren Buffett ist tot, Nachrufe so: Wohltäter. Seine Sekretärin so: hatte den höheren Steuersatz."
+    },
+    {
+      "id": "2026-12-03-0810-22",
+      "typ": "politisch-aktuell",
+      "stichwort": "Nato zögert bei russischen Drohnen über der Ukraine, gleiche Woche nennt Ex-Botschafter Ruch die Schweiz in Nahost passiv",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "tagesgebunden",
+      "format": 18,
+      "text": "Polen will russische Drohnen schon über der Ukraine abfangen, die Nato zögert. Gleiche Woche nennt ein Ex-Botschafter die Schweiz passiv: Europa holt bei der Schweizer Kernkompetenz auf."
+    },
+    {
+      "id": "2026-12-03-0810-23",
+      "typ": "politisch-aktuell",
+      "stichwort": "Junge Tat unterwandert die Junge SVP, aufgeflogen über Chat-Screenshots statt übers Parteiprogramm",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "steil",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Rechtsextreme der Jungen Tat haben laut JSVP-Präsident Fiechter Teile seiner Partei unterwandert, belegt mit Chat-Screenshots. Am Parteiprogramm wäre es niemandem aufgefallen."
     }
   ]
 }
