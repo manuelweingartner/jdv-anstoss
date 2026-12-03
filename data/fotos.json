@@ -1,59 +1,60 @@
 {
-  "stand": "2026-12-02T17:00:41+01:00",
-  "lauf": "1700",
+  "stand": "2026-12-03T08:16:35+01:00",
+  "lauf": "0815",
   "fotos": [
     {
-      "id": "1700-1",
-      "titel": "Hier winkt George Clooney den Zürcher Fans zu",
-      "was": "George Clooney mit Wintermütze winkt Fans in der Zürcher Altstadt",
-      "richtung": "Mechanik: Doppelmoral zwischen zwei Gruppen. Achse: Zürcher Kühle gegenüber gewöhnlichen Touristen gegen den Ausnahmezustand für einen Mann in grüner Jacke.",
-      "grund": "breit",
-      "raum": "schweiz",
-      "quelle": "20 Minuten",
-      "auch_bei": [
-        "SRF"
-      ],
-      "artikel": "https://www.20min.ch/video/hollywood-star-hier-winkt-george-clooney-den-zuercher-fans-zu-103677748",
-      "bild": "https://image.20min.ch/2026/12/02/21869426-cc41-40ec-ad5c-981d86fb4eec.jpg?s=3d9e4afa3769a57f2d2b6a8e8d17c955",
-      "zeit": "2026-12-02T16:09+01:00"
-    },
-    {
-      "id": "1700-2",
-      "titel": "Rubio schlägt Alarm: Ukraine-Krieg könnte sich ausweiten",
-      "was": "Rubio und Nato-Aussenminister beim Gruppenfoto oder am Konferenztisch in Brüssel",
-      "richtung": "Mechanik: Umetikettieren derselben Handlung. Achse: dramatische Alarmrhetorik gegen die immer gleiche Choreografie aus Händeschütteln, Aufstellen und Lächeln.",
+      "id": "0815-1",
+      "titel": "Abschuss russischer Raketen entzweit NATO-Staaten",
+      "was": "NATO-Aussenminister beim Gruppenfoto in Brüssel, Rubio in der Mitte",
+      "richtung": "Mechanik: wörtlich nehmen, was symbolisch gemeint ist. Achse: geschlossene Reihe auf dem Familienfoto gegen Uneinigkeit, sobald eine Rakete wirklich abgeschossen werden soll.",
       "grund": "breit",
       "raum": "weltweit",
-      "quelle": "20 Minuten",
+      "quelle": "Tagesschau",
       "auch_bei": [
-        "NZZ"
+        "20 Minuten"
       ],
-      "artikel": "https://www.20min.ch/story/marco-rubio-warnt-vor-ausweitung-des-ukraine-kriegs-103677685",
-      "bild": "https://image.20min.ch/2026/12/02/3272a34e-6651-438a-a979-0b02da2f32f4.jpg?s=eab3daf66a0c50308cd25eb36429a500",
-      "zeit": "2026-12-02T14:26+01:00"
+      "artikel": "https://www.tagesschau.de/ausland/europa/nato-aussenministertreffen-106.html",
+      "bild": "https://images.tagesschau.de/image/3768de70-c038-4c38-adbb-e4ecb491fa5a/AAABojhNEBM/AAABnSSvrFg/16x9-big/polen-uebung-koalition-willige-100.jpg?width=1280",
+      "zeit": "2026-12-02T20:44+01:00"
     },
     {
-      "id": "1700-3",
-      "titel": "Münchner Zoo Hellabrunn: Wie Markus Söder mit Pandas Politik macht",
-      "was": "Markus Söder posiert im Zoo oder neben einem Panda",
-      "richtung": "Mechanik: Rollenrede aus Sicht des Abgebildeten, also des Pandas. Achse: Söder inszeniert sich als Tierfreund, der Panda ist eine politische Leihgabe aus Peking mit Preisschild.",
-      "grund": "memetauglich",
+      "id": "0815-2",
+      "titel": "Gedächtnislücken – Nvidia-Chefjurist bringt Huang im Kongress unter Druck",
+      "was": "Jensen Huang in Lederjacke vor dem Kongressausschuss, Hand zum Schwur erhoben",
+      "richtung": "Mechanik: Rollenrede aus Sicht des Abgebildeten. Achse: Chef der Firma, die der Welt Rechenleistung und Speicher verkauft, gegen eigene Erinnerungslücken unter Eid.",
+      "grund": "breit",
       "raum": "",
-      "quelle": "Spiegel",
+      "quelle": "SRF",
+      "auch_bei": [
+        "20 Minuten",
+        "Spiegel"
+      ],
+      "artikel": "https://www.srf.ch/news/international/gedaechtnisluecken-nvidia-chefjurist-bringt-huang-im-kongress-unter-druck",
+      "bild": "https://www.srf.ch/static/cms/images/branded_srf_news/4c9def.jpg",
+      "zeit": "2026-12-03T07:58+01:00"
+    },
+    {
+      "id": "0815-3",
+      "titel": "MELDUNGEN SCHWEIZ - Fünf Jungparteien lehnen Wahl von Aeschi und Graber in den Bundesrat ab",
+      "was": "Thomas Aeschi und Graber lächelnd in der Wandelhalle des Bundeshauses",
+      "richtung": "Mechanik: Umetikettieren derselben Handlung. Achse: Kandidaten posieren schon wie Gewählte, während der Nachwuchs aus den eigenen Reihen öffentlich absagt.",
+      "grund": "memetauglich",
+      "raum": "schweiz",
+      "quelle": "NZZ",
       "auch_bei": [],
-      "artikel": "https://www.spiegel.de/politik/deutschland/muenchner-zoo-hellabrunn-wie-markus-soeder-mit-pandas-politik-macht-a-b777af44-0567-4ef5-9a88-61a31d3ad09a#ref=rss",
-      "bild": "https://cdn.prod.www.spiegel.de/images/383c738c-e425-43da-a2e7-325b4fd22fe3_w520_r2.08_fpx53_fpy61.jpg",
-      "zeit": "2026-12-02T16:48+01:00"
+      "artikel": "https://www.nzz.ch/schweiz/schweiz-die-neuesten-meldungen-ld.10054175",
+      "bild": "https://img-msp-prod.nzz.ch/2026/06/29/6281bfce-732e-44f9-8698-4682111aa167.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=3000,3000,x750,y0",
+      "zeit": "2026-12-03T07:19+01:00"
     }
   ],
   "erwartet": [
     {
-      "wann": "heute laufend",
-      "was": "Nato-Aussenminister in Brüssel: Familienfoto, Handschläge, Pressekonferenz"
+      "wann": "heute im Lauf des Tages",
+      "was": "Familienfoto und Handschläge der OSZE-Ministerkonferenz in Lugano unter Schweizer Vorsitz"
     },
     {
-      "wann": "heute Abend",
-      "was": "Nationalratspräsidentin Katja Christ wird in Basel gefeiert: Empfang, Umzug, Ehrenposen"
+      "wann": "heute während der Sessionsdebatte",
+      "was": "Nationalrat zu Budget und Armeemilliarden, Bundesrat am Rednerpult im Bundeshaus"
     }
   ],
   "hinweis": ""
