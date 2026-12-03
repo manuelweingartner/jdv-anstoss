@@ -1,8 +1,38 @@
 {
   "datum": "2026-12-03",
-  "hinweis": "5 von 10 da, der Rest lädt noch.",
+  "hinweis": "8 von 10 da, der Rest lädt noch.",
   "fertig": false,
   "ideen": [
+    {
+      "id": "2026-12-03-0810-04",
+      "typ": "politisch-aktuell",
+      "stichwort": "Russland erklärt die Häuser geflohener Ukrainer*innen für herrenlos, die Logik ernst genommen und auf die Oligarchenvillen in Gstaad angewendet",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "steil",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Russland erklärt die Häuser geflohener Ukrainer*innen für herrenlos. Stimmt, die Oligarchenvillen in Gstaad auch."
+    },
+    {
+      "id": "2026-12-03-0810-05",
+      "typ": "politisch-aktuell",
+      "stichwort": "Lebensmittelbranche schränkt Kinderwerbung freiwillig ein, damit kein Gesetz kommt, die Angst vor dem Erziehungsstaat ernst genommen",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Chips- und Colahersteller schränken ihre Kinderwerbung freiwillig ein, damit kein Gesetz kommt. Stimmt, Erziehung durch den Staat wäre furchtbar, dafür gibt es ja Kinder Bueno."
+    },
+    {
+      "id": "2026-12-03-0810-06",
+      "typ": "politisch-aktuell",
+      "stichwort": "Am selben Tag: Sofia sitzt bei Eiseskälte ohne Heizung, hier wird Beige als Trendfarbe abgesetzt, gespielte Ratlosigkeit über die Dringlichkeit",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Seh ich das richtig: In Sofia sitzen 22'500 Haushalte ohne Heizung, und hier wird am selben Tag Beige als Trendfarbe abgesetzt? Weiss nicht, was dringender ist."
+    },
     {
       "id": "2026-12-03-0810-11",
       "typ": "schnittmenge",
