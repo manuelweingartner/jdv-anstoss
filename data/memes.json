@@ -1,46 +1,46 @@
 {
-  "stand": "2026-12-02T08:04:04+01:00",
+  "stand": "2026-12-03T08:17:06+01:00",
   "vorschlaege": [
     {
       "vorlage": "schild",
       "name": "Change My Mind",
       "zeilen": [
-        "Freiwillig heisst: bevor es Pflicht wird"
+        "Bei der Armee fragt keiner, wer zahlt"
       ],
-      "warum": "die Lebensmittelbranche schränkt Kinderwerbung genau so freiwillig ein, dass der These niemand widersprechen kann",
+      "warum": "die 24 Zusatzmilliarden und die 13. AHV-Rente im selben Parlament machen die These unwiderlegbar",
       "bild": "vorschlag-1.jpg"
     },
     {
       "vorlage": "abzweigung",
       "name": "Left Exit 12 Off Ramp",
       "zeilen": [
-        "Mehrwertsteuer für Rüstung",
-        "Armeekritik seit 1989",
-        "SP-Fraktion"
+        "Drohnen über Polen beklagen",
+        "Drohnen über der Ukraine abfangen",
+        "Nato"
       ],
-      "warum": "die Linke reisst in der Budgetdebatte im letzten Moment das Steuer Richtung Militärgeld herum",
+      "warum": "der Vorstoss aus Polen liegt auf dem Tisch, und die Nato reisst kurz davor das Steuer herum, weg vom Handeln",
       "bild": "vorschlag-2.jpg"
     },
     {
       "vorlage": "doge",
       "name": "Buff Doge vs. Cheems",
       "zeilen": [
-        "Jensen Huang an der Keynote",
-        "Kennt jeden Transistor",
-        "Jensen Huang im Kongress",
-        "Kennt niemanden mehr"
+        "Fliessband erfunden",
+        "Autos für alle",
+        "2300 Jobs weg",
+        "Deutschland ab 2028 ohne"
       ],
-      "warum": "derselbe Nvidia-Chef, einmal als allwissender Muskelhund auf der Bühne und einmal als Cheems mit Gedächtnislücken vor den Abgeordneten",
+      "warum": "Ford hat die Massenproduktion erfunden und schaltet jetzt in Deutschland das Licht aus",
       "bild": "vorschlag-3.jpg"
     },
     {
       "vorlage": "winnie",
       "name": "Tuxedo Winnie The Pooh",
       "zeilen": [
-        "Krypto klauen",
-        "Alternative Aussenhandelsfinanzierung"
+        "Werbung für Kinder bleibt",
+        "Freiwillige Selbstverpflichtung der Branche"
       ],
-      "warum": "Nordkoreas Geldbeschaffung trotz Sanktionen ist dieselbe Sache, einmal schlicht und einmal im Smoking",
+      "warum": "mit dem vornehmen Wort freiwillig klingt Nichtstun wie Verantwortung",
       "bild": "vorschlag-4.jpg"
     }
   ]
