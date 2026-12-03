@@ -4,6 +4,51 @@
   "fertig": true,
   "ideen": [
     {
+      "id": "2026-12-03-0810-01",
+      "typ": "politisch-aktuell",
+      "stichwort": "Gleiche Woche: der Nato wird Angst vor russischen Drohnen vorgeworfen, der Schweiz Passivität in Gaza. Endlich ein Bündnis, das zu uns passt",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "tagesgebunden",
+      "format": 18,
+      "text": "Gleiche Woche wird der Nato Angst vor russischen Drohnen und der Schweiz Passivität in Gaza vorgeworfen. Endlich ein Bündnis, das zu uns passt. Beitritt durch Nichtstun.",
+      "jury": {
+        "neu": false,
+        "witz": true,
+        "anker": true
+      }
+    },
+    {
+      "id": "2026-12-03-0810-02",
+      "typ": "politisch-aktuell",
+      "stichwort": "Junge SVP schockiert über Unterwanderung durch die Junge Tat, Streitbild Konditor und Wespen",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Schock bei der Jungen SVP: Die rechtsextreme Junge Tat hat sie unterwandert. Seit wann wundert sich ein Konditor über Wespen? Im August. Bei offener Tür.",
+      "jury": {
+        "neu": true,
+        "witz": true,
+        "anker": true
+      }
+    },
+    {
+      "id": "2026-12-03-0810-03",
+      "typ": "politisch-aktuell",
+      "stichwort": "Epstein-Akten mit 419 zu 4 freigegeben, die Akten der vier wären spannender",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "steil",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Epstein-Akten mit 419 zu 4 Stimmen freigegeben. Spannender wären die Akten der vier.",
+      "jury": {
+        "witz": true,
+        "neu": true,
+        "anker": true
+      }
+    },
+    {
       "id": "2026-12-03-0810-04",
       "typ": "politisch-aktuell",
       "stichwort": "Russland erklärt die Häuser geflohener Ukrainer*innen für herrenlos, die Logik ernst genommen und auf die Oligarchenvillen in Gstaad angewendet",
@@ -11,7 +56,12 @@
       "schaerfe": "steil",
       "haltbarkeit": "tagesgebunden",
       "format": "frei",
-      "text": "Russland erklärt die Häuser geflohener Ukrainer*innen für herrenlos. Stimmt, die Oligarchenvillen in Gstaad auch."
+      "text": "Russland erklärt die Häuser geflohener Ukrainer*innen für herrenlos. Stimmt, die Oligarchenvillen in Gstaad auch.",
+      "jury": {
+        "witz": true,
+        "neu": true,
+        "anker": true
+      }
     },
     {
       "id": "2026-12-03-0810-05",
@@ -21,47 +71,27 @@
       "schaerfe": "breit",
       "haltbarkeit": "tagesgebunden",
       "format": "frei",
-      "text": "Chips- und Colahersteller schränken ihre Kinderwerbung freiwillig ein, damit kein Gesetz kommt. Stimmt, Erziehung durch den Staat wäre furchtbar, dafür gibt es ja Kinder Bueno."
+      "text": "Chips- und Colahersteller schränken ihre Kinderwerbung freiwillig ein, damit kein Gesetz kommt. Stimmt, Erziehung durch den Staat wäre furchtbar, dafür gibt es ja Kinder Bueno.",
+      "jury": {
+        "witz": false,
+        "neu": true,
+        "anker": true
+      }
     },
     {
-      "id": "2026-12-03-0810-06",
+      "id": "2026-12-03-0810-07",
       "typ": "politisch-aktuell",
-      "stichwort": "Am selben Tag: Sofia sitzt bei Eiseskälte ohne Heizung, hier wird Beige als Trendfarbe abgesetzt, gespielte Ratlosigkeit über die Dringlichkeit",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "mittel",
-      "haltbarkeit": "tagesgebunden",
-      "format": "frei",
-      "text": "Seh ich das richtig: In Sofia sitzen 22'500 Haushalte ohne Heizung, und hier wird am selben Tag Beige als Trendfarbe abgesetzt? Weiss nicht, was dringender ist."
-    },
-    {
-      "id": "2026-12-03-0810-11",
-      "typ": "schnittmenge",
-      "stichwort": "Mehrwertsteuer für die Armee: Aktiengewinne steuerfrei, Windeln teurer",
-      "plattform": "Threads + Bluesky + Instagram",
-      "schaerfe": "mittel",
-      "haltbarkeit": "evergreen",
-      "format": 1,
-      "text": "Aktiengewinne in der Schweiz: steuerfrei. Windeln: bald mit mehr Mehrwertsteuer, für die Armee."
-    },
-    {
-      "id": "2026-12-03-0810-12",
-      "typ": "politisch-aktuell",
-      "stichwort": "Cookie-Banner: «Ablehnen» hellgrau versteckt, so verstehen Tech-Bros ein Nein",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "steil",
-      "haltbarkeit": "evergreen",
-      "format": "frei",
-      "text": "«Alle akzeptieren» leuchtet im Cookie-Banner knallgrün, «Ablehnen» steht hellgrau unter «Weitere Optionen». Ungefähr so verstehen Tech-Bros auch sonst ein Nein."
-    },
-    {
-      "id": "2026-12-03-0810-21",
-      "typ": "politisch-aktuell",
-      "stichwort": "Warren Buffett ist tot, Nachrufe nennen ihn Wohltäter, seine Sekretärin hatte den höheren Steuersatz",
+      "stichwort": "Kinderbetreuung in der Schweiz ist nicht unterfinanziert, sondern grossmütterfinanziert",
       "plattform": "Threads + Bluesky",
       "schaerfe": "breit",
-      "haltbarkeit": "tagesgebunden",
-      "format": "frei",
-      "text": "Warren Buffett ist tot, Nachrufe so: Wohltäter. Seine Sekretärin so: hatte den höheren Steuersatz."
+      "haltbarkeit": "evergreen",
+      "format": 14,
+      "text": "Kinderbetreuung in der Schweiz ist nicht unterfinanziert, sondern grossmütterfinanziert. Zinslos, unbefristet, ohne Kündigungsrecht.",
+      "jury": {
+        "witz": false,
+        "neu": true,
+        "anker": true
+      }
     },
     {
       "id": "2026-12-03-0810-22",
@@ -71,7 +101,12 @@
       "schaerfe": "mittel",
       "haltbarkeit": "tagesgebunden",
       "format": 18,
-      "text": "Polen will russische Drohnen schon über der Ukraine abfangen, die Nato zögert. Gleiche Woche nennt ein Ex-Botschafter die Schweiz passiv: Europa holt bei der Schweizer Kernkompetenz auf."
+      "text": "Polen will russische Drohnen schon über der Ukraine abfangen, die Nato zögert. Gleiche Woche nennt ein Ex-Botschafter die Schweiz passiv: Europa holt bei der Schweizer Kernkompetenz auf.",
+      "jury": {
+        "witz": true,
+        "neu": false,
+        "anker": true
+      }
     },
     {
       "id": "2026-12-03-0810-23",
@@ -81,27 +116,42 @@
       "schaerfe": "steil",
       "haltbarkeit": "tagesgebunden",
       "format": "frei",
-      "text": "Rechtsextreme der Jungen Tat haben laut JSVP-Präsident Fiechter Teile seiner Partei unterwandert, belegt mit Chat-Screenshots. Am Parteiprogramm wäre es niemandem aufgefallen."
+      "text": "Rechtsextreme der Jungen Tat haben laut JSVP-Präsident Fiechter Teile seiner Partei unterwandert, belegt mit Chat-Screenshots. Am Parteiprogramm wäre es niemandem aufgefallen.",
+      "jury": {
+        "witz": true,
+        "neu": true,
+        "anker": true
+      }
     },
     {
-      "id": "2026-12-03-0810-27",
+      "id": "2026-12-03-0810-25",
       "typ": "politisch-aktuell",
-      "stichwort": "Neid auf die Briefkastenfirma: so wenig Steuern zahlen wie ein Briefkasten in der Karibik",
+      "stichwort": "Lebensmittelbranche schränkt Werbung für Chips und Cola an Kinder ein, die Angst vor Bevormundung ernst genommen",
       "plattform": "Threads + Bluesky",
       "schaerfe": "breit",
-      "haltbarkeit": "evergreen",
+      "haltbarkeit": "tagesgebunden",
       "format": "frei",
-      "text": "Einmal so wenig Steuern zahlen wie ein Briefkasten auf den Cayman Islands."
+      "text": "Weniger Colawerbung für Kinder. Furchtbar, wer sagt denen jetzt noch, was sie wollen?",
+      "jury": {
+        "witz": true,
+        "neu": true,
+        "anker": true
+      }
     },
     {
-      "id": "2026-12-03-0810-28",
-      "typ": "politisch-aktuell",
-      "stichwort": "Viertagewoche gilt als Untergang, die Nulltagewoche der Aktionär*innen als Rekord",
-      "plattform": "Threads + Bluesky",
+      "id": "2026-12-03-0810-31",
+      "typ": "schnittmenge",
+      "stichwort": "Mehrwertsteuer für die AHV gilt als Zeche der Jungen, Mehrwertsteuer für die Armee auch, nur dürfen die Jungen danach noch einrücken",
+      "plattform": "Threads + Bluesky + Instagram",
       "schaerfe": "mittel",
       "haltbarkeit": "evergreen",
-      "format": "frei",
-      "text": "Angestellte wollen eine Viertagewoche, Wirtschaft so: unbezahlbar, faul, Untergang des Abendlands. Aktionär*innen wollen eine Nulltagewoche, Wirtschaft so: Dividende, Rekord, Prost."
+      "format": 1,
+      "text": "Mehrwertsteuer für die AHV: «Die Jungen zahlen die Zeche!» Mehrwertsteuer für die Armee: Die Jungen zahlen die Zeche und dürfen danach noch einrücken.",
+      "jury": {
+        "neu": false,
+        "witz": true,
+        "anker": true
+      }
     }
   ]
 }
