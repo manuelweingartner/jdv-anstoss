@@ -1,6 +1,6 @@
 {
   "datum": "2026-12-03",
-  "hinweis": "8 von 10 da, der Rest lädt noch.",
+  "hinweis": "10 von 10 da, der Rest lädt noch.",
   "fertig": false,
   "ideen": [
     {
@@ -82,6 +82,26 @@
       "haltbarkeit": "tagesgebunden",
       "format": "frei",
       "text": "Rechtsextreme der Jungen Tat haben laut JSVP-Präsident Fiechter Teile seiner Partei unterwandert, belegt mit Chat-Screenshots. Am Parteiprogramm wäre es niemandem aufgefallen."
+    },
+    {
+      "id": "2026-12-03-0810-27",
+      "typ": "politisch-aktuell",
+      "stichwort": "Neid auf die Briefkastenfirma: so wenig Steuern zahlen wie ein Briefkasten in der Karibik",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Einmal so wenig Steuern zahlen wie ein Briefkasten auf den Cayman Islands."
+    },
+    {
+      "id": "2026-12-03-0810-28",
+      "typ": "politisch-aktuell",
+      "stichwort": "Viertagewoche gilt als Untergang, die Nulltagewoche der Aktionär*innen als Rekord",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Angestellte wollen eine Viertagewoche, Wirtschaft so: unbezahlbar, faul, Untergang des Abendlands. Aktionär*innen wollen eine Nulltagewoche, Wirtschaft so: Dividende, Rekord, Prost."
     }
   ]
 }
