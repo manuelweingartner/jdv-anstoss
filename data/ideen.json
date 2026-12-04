@@ -1,6 +1,6 @@
 {
   "datum": "2026-12-04",
-  "hinweis": "5 von 10 da, der Rest lädt noch.",
+  "hinweis": "8 von 10 da, der Rest lädt noch.",
   "fertig": false,
   "ideen": [
     {
@@ -22,6 +22,36 @@
       "haltbarkeit": "evergreen",
       "format": 16,
       "text": "Der Pöstler klingelt gar nicht erst, er klebt gleich den Zettel «Leider nicht angetroffen» an die Tür. Mit derselben Methode sucht die Schweiz nach Oligarchengeldern."
+    },
+    {
+      "id": "2026-12-04-0757-21",
+      "typ": "politisch-aktuell",
+      "stichwort": "Flamingo-Dieb in Las Vegas bekommt Bewährung, gleiche Woche streitet die UBS mit den USA über mögliche Nazi-Konten",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "tagesgebunden",
+      "format": 18,
+      "text": "Gleiche Woche: Für einen geklauten Flamingo gibt es in Las Vegas 19 Monate Bewährung. Für mögliche Nazi-Konten gibt es bei der UBS achtzig Jahre Bedenkzeit."
+    },
+    {
+      "id": "2026-12-04-0757-22",
+      "typ": "politisch-aktuell",
+      "stichwort": "Streit, ob Pierre Alain Schnegg als Romand gilt: ein SVP-Mann im Einbürgerungsgespräch",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "tagesgebunden",
+      "format": 13,
+      "text": "Ob Pierre Alain Schnegg Romand genug für den Bundesrat ist, wird gerade landesweit geprüft. Endlich erlebt ein SVP-Mann mal sein eigenes Einbürgerungsgespräch."
+    },
+    {
+      "id": "2026-12-04-0757-23",
+      "typ": "politisch-aktuell",
+      "stichwort": "Cassis will die OSZE trotz Krise nicht abschaffen, bei der UNRWA sah er das anders",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "steil",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Eine Krise ist kein Grund, die OSZE abzuschaffen, findet Cassis. Ausser bei der UNRWA."
     },
     {
       "id": "2026-12-04-0757-24",
