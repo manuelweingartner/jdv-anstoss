@@ -1,6 +1,6 @@
 {
   "datum": "2026-12-04",
-  "hinweis": "10 Vorschläge, Dubletten-Check läuft noch.",
+  "hinweis": "1 Idee aussortiert und nicht ersetzt, Liste hat 9 statt 10.",
   "fertig": true,
   "ideen": [
     {
@@ -64,6 +64,21 @@
       }
     },
     {
+      "id": "2026-12-04-0757-09",
+      "typ": "politisch-aktuell",
+      "stichwort": "Streitbild Aufstiegsmythos: das Kind, das als Letztes ins Monopoly einsteigt, soll halt mehr würfeln",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Wer behauptet, mit Fleiss schaffe es jeder nach oben, erklärt beim Monopoly auch dem Kind, das als Letztes einsteigt, dass es halt mehr würfeln muss. Und früher aufstehen.",
+      "jury": {
+        "anker": true,
+        "witz": false,
+        "neu": true
+      }
+    },
+    {
       "id": "2026-12-04-0757-12",
       "typ": "politisch-aktuell",
       "stichwort": "Pöstler-Zettel «Leider nicht angetroffen» als Suchmethode für Oligarchengelder",
@@ -87,36 +102,6 @@
       "haltbarkeit": "tagesgebunden",
       "format": 18,
       "text": "Gleiche Woche: Für einen geklauten Flamingo gibt es in Las Vegas 19 Monate Bewährung. Für mögliche Nazi-Konten gibt es bei der UBS achtzig Jahre Bedenkzeit.",
-      "jury": {
-        "anker": true,
-        "witz": true,
-        "neu": false
-      }
-    },
-    {
-      "id": "2026-12-04-0757-22",
-      "typ": "politisch-aktuell",
-      "stichwort": "Streit, ob Pierre Alain Schnegg als Romand gilt: ein SVP-Mann im Einbürgerungsgespräch",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "mittel",
-      "haltbarkeit": "tagesgebunden",
-      "format": 13,
-      "text": "Ob Pierre Alain Schnegg Romand genug für den Bundesrat ist, wird gerade landesweit geprüft. Endlich erlebt ein SVP-Mann mal sein eigenes Einbürgerungsgespräch.",
-      "jury": {
-        "anker": true,
-        "witz": true,
-        "neu": true
-      }
-    },
-    {
-      "id": "2026-12-04-0757-24",
-      "typ": "politisch-aktuell",
-      "stichwort": "EU verbietet Nudifier-Apps, die Angst der Tech-Bros vor Überregulierung ernst genommen",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "steil",
-      "haltbarkeit": "tagesgebunden",
-      "format": "frei",
-      "text": "Die EU verbietet KI-Apps, die Frauen ungefragt ausziehen. Habe echt Angst vor dieser Überregulierung, am Ende muss man noch fragen.",
       "jury": {
         "anker": true,
         "witz": true,
