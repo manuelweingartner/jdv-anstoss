@@ -1,61 +1,56 @@
 {
-  "stand": "2026-12-04T08:00:59+01:00",
-  "lauf": "0800",
+  "stand": "2026-12-04T17:00:34+01:00",
+  "lauf": "1700",
   "fotos": [
     {
-      "id": "0800-1",
-      "titel": "Jensen Huang vom Senat gegrillt: Das räumte der Nvidia-CEO ein",
-      "was": "Jensen Huang in Lederjacke am Zeugentisch vor dem US-Senatsausschuss",
-      "richtung": "Mechanik: Rollenrede aus Sicht des Abgebildeten. Achse: Der Chef der klügsten Chips der Welt weiss vor dem Senat plötzlich gar nichts mehr.",
-      "grund": "breit",
-      "raum": "",
-      "quelle": "20 Minuten",
-      "auch_bei": [
-        "SRF",
-        "Spiegel",
-        "Tagesschau"
-      ],
-      "artikel": "https://www.20min.ch/story/3-stunden-anhoerung-jensen-huang-vom-senat-gegrillt-das-raeumte-der-nvidia-ceo-ein-103678740",
-      "bild": "https://image.20min.ch/2026/12/03/4a8dc7ce-89eb-40a3-ad15-5d83bb5347e0.jpg?s=97c358b51a57d4d22a35ceb39c9bd51b",
-      "zeit": "2026-12-03T22:41+01:00"
-    },
-    {
-      "id": "0800-2",
-      "titel": "Pierre Alain Schnegg, der Schattenkandidat im Bundesratswahlkampf",
-      "was": "Pierre Alain Schnegg lächelnd vor dem Bundeshaus, umringt von Mikrofonen",
-      "richtung": "Mechanik: Grössenordnung an etwas Unpassendem messen. Achse: Ein Berner aus dem Jura muss beweisen, wie viel Romand in ihm steckt, damit er für die Romandie in den Bundesrat darf.",
+      "id": "1700-1",
+      "titel": "Flughafen Zürich: Eine Tonne Marihuana in Frachtsendung entdeckt",
+      "was": "Zöllner posieren am Flughafen Zürich vor aufgereihten Marihuana-Paketen",
+      "richtung": "Mechanik: Grössenordnung an etwas Unpassendem messen. Achse: stolz präsentierte Tonne als Behördenerfolg gegen den Schweizer Alltag, in dem über Legalisierung und Pilotversuche geredet wird.",
       "grund": "breit",
       "raum": "schweiz",
-      "quelle": "NZZ",
+      "quelle": "20 Minuten",
       "auch_bei": [
-        "SRF"
+        "NZZ"
       ],
-      "artikel": "https://www.nzz.ch/schweiz/pierre-alain-schnegg-der-schattenkandidat-im-bundesratswahlkampf-ld.10081998",
-      "bild": "https://img-msp-prod.nzz.ch/2026/12/03/33f81b1e-cd72-4c35-91fa-332c139cd8c8.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=5462,5462,x1724,y0",
-      "zeit": "2026-12-04T05:30+01:00"
+      "artikel": "https://www.20min.ch/story/flughafen-zuerich-zoll-macht-spektakulaeren-drogenfund-103678985",
+      "bild": "https://image.20min.ch/2026/12/04/3f6fbeca-b17b-444e-9ef3-d50330164778.jpg?s=fe8301831275ca24b3313e788b891edc",
+      "zeit": "2026-12-04T14:39+01:00"
     },
     {
-      "id": "0800-3",
-      "titel": "Nasa: Mann bietet Rad von Mond-Rover bei Facebook zum Spottpreis an",
-      "was": "Einzelnes Rad eines Mond-Rovers als Inserat auf Facebook Marketplace",
-      "richtung": "Mechanik: Umetikettieren derselben Handlung. Achse: Das Erbe der Raumfahrt wird verscherbelt wie ein altes Velo aus dem Keller.",
-      "grund": "memetauglich",
-      "raum": "weltweit",
+      "id": "1700-2",
+      "titel": "Sachsen-Anhalt: Sven Schulze kommt zu »Wetten, dass..?«",
+      "was": "Ministerpräsident Sven Schulze auf dem Sofa von Wetten, dass..?",
+      "richtung": "Mechanik: Rollenrede aus Sicht des Abgebildeten. Achse: Regierungschef sucht Rettung auf dem Unterhaltungssofa gegen den Ernst der Lage, die ihn im Land erwartet.",
+      "grund": "breit",
+      "raum": "",
       "quelle": "Spiegel",
+      "auch_bei": [
+        "Tagesschau",
+        "taz"
+      ],
+      "artikel": "https://www.spiegel.de/panorama/leute/sachsen-anhalt-sven-schulze-kommt-zu-wetten-dass-a-8ed727c9-f0eb-49d3-aca3-4e7a7a45a98f#ref=rss",
+      "bild": "https://cdn.prod.www.spiegel.de/images/aa1632da-e0b2-49bb-97b1-216ab471f28f_w520_r2.08_fpx66.67_fpy50.jpg",
+      "zeit": "2026-12-04T16:18+01:00"
+    },
+    {
+      "id": "1700-3",
+      "titel": "«Es muss weg»: M-Dieb zeigt sich auf Instagram",
+      "was": "Fassade der Migros-Betriebszentrale in Zürich mit fehlendem orangem M",
+      "richtung": "Mechanik: wörtlich nehmen, was symbolisch gemeint ist. Achse: ein Konzern, der selbst Stück für Stück Teile von sich abstösst, gegen die Aufregung über einen einzelnen fehlenden Buchstaben.",
+      "grund": "memetauglich",
+      "raum": "schweiz",
+      "quelle": "20 Minuten",
       "auch_bei": [],
-      "artikel": "https://www.spiegel.de/panorama/nasa-mann-bietet-rad-von-mond-rover-bei-facebook-zum-spottpreis-an-a-81091624-b9bb-493e-8737-00d1ce33410c#ref=rss",
-      "bild": "https://cdn.prod.www.spiegel.de/images/43c01861-6947-4612-bde8-09e6f2a43ee3_w520_r2.08_fpx66.67_fpy50.jpg",
-      "zeit": "2026-12-04T03:19+01:00"
+      "artikel": "https://www.20min.ch/story/zuerich-es-muss-weg-m-dieb-zeigt-sich-auf-instagram-103678860",
+      "bild": "https://image.20min.ch/2026/12/04/55770340-cff6-4d9c-87e9-b3d2b62359f8.png?s=84ef2ed3d3c6ecb14a0c9216ffd2f08c",
+      "zeit": "2026-12-04T12:23+01:00"
     }
   ],
   "erwartet": [
     {
       "wann": "heute Abend",
-      "was": "Handball-EM der Frauen, Auftakt Deutschland gegen Schweden, Jubel oder Verzweiflung an der Seitenlinie"
-    },
-    {
-      "wann": "heute tagsüber",
-      "was": "OSZE-Ministertreffen in Lugano, Familienfoto und Handschläge mit Cassis als Gastgeber"
+      "was": "Jubel und Verzweiflung bei den Spielen der Handball-EM der Frauen"
     }
   ],
   "hinweis": ""
