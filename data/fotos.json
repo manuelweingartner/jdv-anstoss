@@ -1,60 +1,61 @@
 {
-  "stand": "2026-12-03T17:01:24+01:00",
-  "lauf": "1700",
+  "stand": "2026-12-04T08:00:59+01:00",
+  "lauf": "0800",
   "fotos": [
     {
-      "id": "1700-1",
-      "titel": "Das Parlament sagt Ja zu den Olympischen Winterspielen 2038: Im Frühling könnte die Schweiz den Zuschlag erhalten",
-      "was": "Nationalrat bei der Abstimmung, Anzeigetafel mit Ja-Stimmen zu Olympia 2038",
-      "richtung": "Mechanik: Grössenordnung an etwas Unpassendem messen. Achse: zähe Budgetdebatte mit Sparrunden gegen 200 Millionen, die für Winterspiele in zwölf Jahren locker sitzen.",
+      "id": "0800-1",
+      "titel": "Jensen Huang vom Senat gegrillt: Das räumte der Nvidia-CEO ein",
+      "was": "Jensen Huang in Lederjacke am Zeugentisch vor dem US-Senatsausschuss",
+      "richtung": "Mechanik: Rollenrede aus Sicht des Abgebildeten. Achse: Der Chef der klügsten Chips der Welt weiss vor dem Senat plötzlich gar nichts mehr.",
+      "grund": "breit",
+      "raum": "",
+      "quelle": "20 Minuten",
+      "auch_bei": [
+        "SRF",
+        "Spiegel",
+        "Tagesschau"
+      ],
+      "artikel": "https://www.20min.ch/story/3-stunden-anhoerung-jensen-huang-vom-senat-gegrillt-das-raeumte-der-nvidia-ceo-ein-103678740",
+      "bild": "https://image.20min.ch/2026/12/03/4a8dc7ce-89eb-40a3-ad15-5d83bb5347e0.jpg?s=97c358b51a57d4d22a35ceb39c9bd51b",
+      "zeit": "2026-12-03T22:41+01:00"
+    },
+    {
+      "id": "0800-2",
+      "titel": "Pierre Alain Schnegg, der Schattenkandidat im Bundesratswahlkampf",
+      "was": "Pierre Alain Schnegg lächelnd vor dem Bundeshaus, umringt von Mikrofonen",
+      "richtung": "Mechanik: Grössenordnung an etwas Unpassendem messen. Achse: Ein Berner aus dem Jura muss beweisen, wie viel Romand in ihm steckt, damit er für die Romandie in den Bundesrat darf.",
       "grund": "breit",
       "raum": "schweiz",
       "quelle": "NZZ",
       "auch_bei": [
         "SRF"
       ],
-      "artikel": "https://www.nzz.ch/schweiz/das-parlament-sagt-ja-zu-den-olympischen-winterspielen-2038-im-fruehling-koennte-die-schweiz-den-zuschlag-erhalten-ld.10081900",
-      "bild": "https://img-msp-prod.nzz.ch/2026/12/03/d27b390b-2905-4dbb-90af-02eee5379154.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=4000,4000,x1000,y0",
-      "zeit": "2026-12-03T16:54+01:00"
+      "artikel": "https://www.nzz.ch/schweiz/pierre-alain-schnegg-der-schattenkandidat-im-bundesratswahlkampf-ld.10081998",
+      "bild": "https://img-msp-prod.nzz.ch/2026/12/03/33f81b1e-cd72-4c35-91fa-332c139cd8c8.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=5462,5462,x1724,y0",
+      "zeit": "2026-12-04T05:30+01:00"
     },
     {
-      "id": "1700-2",
-      "titel": "Nvidia-Chef stellt sich den Fragen des Kongresses: Jensen Huang räumt ein, dass KI-Chips nach China geschmuggelt worden seien",
-      "was": "Jensen Huang in Lederjacke beim Eid vor dem US-Kongress",
-      "richtung": "Mechanik: Doppelmoral zwischen zwei Gruppen. Achse: Die Angestellte geht nach einer Kiss-Cam, der Konzernchef bleibt trotz geschmuggelter Chips und Spionageaffäre.",
-      "grund": "breit",
-      "raum": "",
-      "quelle": "NZZ",
-      "auch_bei": [
-        "20 Minuten",
-        "Spiegel"
-      ],
-      "artikel": "https://www.nzz.ch/international/nvidia-chef-jensen-huang-stellt-sich-den-fragen-des-kongresses-ld.10082197",
-      "bild": "https://img-msp-prod.nzz.ch/2026/12/03/cd3c11ca-c02e-4353-997e-aa6ce8bc9b5b.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=3334,3334,x445,y0",
-      "zeit": "2026-12-03T16:53+01:00"
-    },
-    {
-      "id": "1700-3",
-      "titel": "GASTBEITRAG - Die Schweiz darf Baku in der Karabach-Frage kein Vetorecht einräumen",
-      "was": "Bundesrat Cassis mit Aussenministern beim OSZE-Gruppenfoto in Lugano",
-      "richtung": "Mechanik: Umetikettieren derselben Handlung. Achse: Die neutrale Schweiz lächelt als Gastgeberin in einer Reihe mit Staaten, die einander gerade angreifen.",
+      "id": "0800-3",
+      "titel": "Nasa: Mann bietet Rad von Mond-Rover bei Facebook zum Spottpreis an",
+      "was": "Einzelnes Rad eines Mond-Rovers als Inserat auf Facebook Marketplace",
+      "richtung": "Mechanik: Umetikettieren derselben Handlung. Achse: Das Erbe der Raumfahrt wird verscherbelt wie ein altes Velo aus dem Keller.",
       "grund": "memetauglich",
-      "raum": "schweiz",
-      "quelle": "NZZ",
+      "raum": "weltweit",
+      "quelle": "Spiegel",
       "auch_bei": [],
-      "artikel": "https://www.nzz.ch/meinung/die-schweiz-darf-baku-in-der-karabach-frage-kein-vetorecht-einraeumen-ld.10082138",
-      "bild": "https://img-msp-prod.nzz.ch/2026/12/03/0c82e4ac-c830-4199-9513-6c9b143c19b4.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=4000,4000,x1000,y0",
-      "zeit": "2026-12-03T16:00+01:00"
+      "artikel": "https://www.spiegel.de/panorama/nasa-mann-bietet-rad-von-mond-rover-bei-facebook-zum-spottpreis-an-a-81091624-b9bb-493e-8737-00d1ce33410c#ref=rss",
+      "bild": "https://cdn.prod.www.spiegel.de/images/43c01861-6947-4612-bde8-09e6f2a43ee3_w520_r2.08_fpx66.67_fpy50.jpg",
+      "zeit": "2026-12-04T03:19+01:00"
     }
   ],
   "erwartet": [
     {
-      "wann": "heute",
-      "was": "Familienfoto der OSZE-Aussenminister mit Cassis in Lugano"
+      "wann": "heute Abend",
+      "was": "Handball-EM der Frauen, Auftakt Deutschland gegen Schweden, Jubel oder Verzweiflung an der Seitenlinie"
     },
     {
-      "wann": "heute während der Session",
-      "was": "Ratsmitglieder im Bundeshaus nach dem Olympia-Entscheid und in der Budgetdebatte"
+      "wann": "heute tagsüber",
+      "was": "OSZE-Ministertreffen in Lugano, Familienfoto und Handschläge mit Cassis als Gastgeber"
     }
   ],
   "hinweis": ""
