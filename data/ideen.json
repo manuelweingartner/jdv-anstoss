@@ -1,157 +1,27 @@
 {
-  "datum": "2026-12-03",
-  "hinweis": "",
-  "fertig": true,
+  "datum": "2026-12-04",
+  "hinweis": "2 von 10 da, der Rest lädt noch.",
+  "fertig": false,
   "ideen": [
     {
-      "id": "2026-12-03-0810-01",
-      "typ": "politisch-aktuell",
-      "stichwort": "Gleiche Woche: der Nato wird Angst vor russischen Drohnen vorgeworfen, der Schweiz Passivität in Gaza. Endlich ein Bündnis, das zu uns passt",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "breit",
-      "haltbarkeit": "tagesgebunden",
-      "format": 18,
-      "text": "Gleiche Woche wird der Nato Angst vor russischen Drohnen und der Schweiz Passivität in Gaza vorgeworfen. Endlich ein Bündnis, das zu uns passt. Beitritt durch Nichtstun.",
-      "jury": {
-        "neu": false,
-        "witz": true,
-        "anker": true
-      }
-    },
-    {
-      "id": "2026-12-03-0810-02",
-      "typ": "politisch-aktuell",
-      "stichwort": "Junge SVP schockiert über Unterwanderung durch die Junge Tat, Streitbild Konditor und Wespen",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "mittel",
-      "haltbarkeit": "tagesgebunden",
-      "format": "frei",
-      "text": "Schock bei der Jungen SVP: Die rechtsextreme Junge Tat hat sie unterwandert. Seit wann wundert sich ein Konditor über Wespen? Im August. Bei offener Tür.",
-      "jury": {
-        "neu": true,
-        "witz": true,
-        "anker": true
-      }
-    },
-    {
-      "id": "2026-12-03-0810-03",
-      "typ": "politisch-aktuell",
-      "stichwort": "Epstein-Akten mit 419 zu 4 freigegeben, die Akten der vier wären spannender",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "steil",
-      "haltbarkeit": "tagesgebunden",
-      "format": "frei",
-      "text": "Epstein-Akten mit 419 zu 4 Stimmen freigegeben. Spannender wären die Akten der vier.",
-      "jury": {
-        "witz": true,
-        "neu": true,
-        "anker": true
-      }
-    },
-    {
-      "id": "2026-12-03-0810-04",
-      "typ": "politisch-aktuell",
-      "stichwort": "Russland erklärt die Häuser geflohener Ukrainer*innen für herrenlos, die Logik ernst genommen und auf die Oligarchenvillen in Gstaad angewendet",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "steil",
-      "haltbarkeit": "tagesgebunden",
-      "format": "frei",
-      "text": "Russland erklärt die Häuser geflohener Ukrainer*innen für herrenlos. Stimmt, die Oligarchenvillen in Gstaad auch.",
-      "jury": {
-        "witz": true,
-        "neu": true,
-        "anker": true
-      }
-    },
-    {
-      "id": "2026-12-03-0810-05",
-      "typ": "politisch-aktuell",
-      "stichwort": "Lebensmittelbranche schränkt Kinderwerbung freiwillig ein, damit kein Gesetz kommt, die Angst vor dem Erziehungsstaat ernst genommen",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "breit",
-      "haltbarkeit": "tagesgebunden",
-      "format": "frei",
-      "text": "Chips- und Colahersteller schränken ihre Kinderwerbung freiwillig ein, damit kein Gesetz kommt. Stimmt, Erziehung durch den Staat wäre furchtbar, dafür gibt es ja Kinder Bueno.",
-      "jury": {
-        "witz": false,
-        "neu": true,
-        "anker": true
-      }
-    },
-    {
-      "id": "2026-12-03-0810-07",
-      "typ": "politisch-aktuell",
-      "stichwort": "Kinderbetreuung in der Schweiz ist nicht unterfinanziert, sondern grossmütterfinanziert",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "breit",
-      "haltbarkeit": "evergreen",
-      "format": 14,
-      "text": "Kinderbetreuung in der Schweiz ist nicht unterfinanziert, sondern grossmütterfinanziert. Zinslos, unbefristet, ohne Kündigungsrecht.",
-      "jury": {
-        "witz": false,
-        "neu": true,
-        "anker": true
-      }
-    },
-    {
-      "id": "2026-12-03-0810-08",
-      "typ": "politisch-aktuell",
-      "stichwort": "Putzkraft zum Genfer Mindestlohn bräuchte seit Rousseaus Geburt für ein Jahresgehalt des UBS-Chefs",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "mittel",
-      "haltbarkeit": "evergreen",
-      "format": 19,
-      "text": "Hätte eine Putzkraft zum Genfer Mindestlohn seit Rousseaus Geburt Vollzeit gearbeitet, hätte sie heute rund ein Jahresgehalt von UBS-Chef Ermotti. Rousseau schrieb übrigens über Ungleichheit.",
-      "jury": {
-        "witz": false,
-        "neu": true,
-        "anker": true
-      }
-    },
-    {
-      "id": "2026-12-03-0810-09",
-      "typ": "politisch-aktuell",
-      "stichwort": "Rüstung zerstört, Bau baut wieder auf, beides im selben Fonds: Kreislaufwirtschaft",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "mittel",
-      "haltbarkeit": "evergreen",
-      "format": 3,
-      "text": "Erst verdienen Rüstungskonzerne am Zerstören, dann Baukonzerne am Wiederaufbau, oft im selben BlackRock-Fonds. In der Nachhaltigkeitsbroschüre heisst das Kreislaufwirtschaft.",
-      "jury": {
-        "witz": false,
-        "neu": true,
-        "anker": true
-      }
-    },
-    {
-      "id": "2026-12-03-0810-12",
-      "typ": "politisch-aktuell",
-      "stichwort": "Cookie-Banner: «Ablehnen» hellgrau versteckt, so verstehen Tech-Bros ein Nein",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "steil",
-      "haltbarkeit": "evergreen",
-      "format": "frei",
-      "text": "«Alle akzeptieren» leuchtet im Cookie-Banner knallgrün, «Ablehnen» steht hellgrau unter «Weitere Optionen». Ungefähr so verstehen Tech-Bros auch sonst ein Nein.",
-      "jury": {
-        "witz": false,
-        "neu": true,
-        "anker": true
-      }
-    },
-    {
-      "id": "2026-12-03-0810-31",
+      "id": "2026-12-04-0757-11",
       "typ": "schnittmenge",
-      "stichwort": "Mehrwertsteuer für die AHV gilt als Zeche der Jungen, Mehrwertsteuer für die Armee auch, nur dürfen die Jungen danach noch einrücken",
+      "stichwort": "Homeoffice-Kontrolle gegen Briefkastenfirma in Zug",
       "plattform": "Threads + Bluesky + Instagram",
-      "schaerfe": "mittel",
+      "schaerfe": "breit",
       "haltbarkeit": "evergreen",
       "format": 1,
-      "text": "Mehrwertsteuer für die AHV: «Die Jungen zahlen die Zeche!» Mehrwertsteuer für die Armee: Die Jungen zahlen die Zeche und dürfen danach noch einrücken.",
-      "jury": {
-        "neu": false,
-        "witz": true,
-        "anker": true
-      }
+      "text": "Im Homeoffice will die Firma Arbeitsnachweise. Für ihren Sitz in Zug reicht ein Briefkasten."
+    },
+    {
+      "id": "2026-12-04-0757-12",
+      "typ": "politisch-aktuell",
+      "stichwort": "Pöstler-Zettel «Leider nicht angetroffen» als Suchmethode für Oligarchengelder",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "evergreen",
+      "format": 16,
+      "text": "Der Pöstler klingelt gar nicht erst, er klebt gleich den Zettel «Leider nicht angetroffen» an die Tür. Mit derselben Methode sucht die Schweiz nach Oligarchengeldern."
     }
   ]
 }
