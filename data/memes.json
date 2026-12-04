@@ -1,46 +1,46 @@
 {
-  "stand": "2026-12-03T08:17:06+01:00",
+  "stand": "2026-12-04T08:01:26+01:00",
   "vorschlaege": [
     {
       "vorlage": "schild",
       "name": "Change My Mind",
       "zeilen": [
-        "Bei der Armee fragt keiner, wer zahlt"
+        "Romand ist, wer Stimmen bringt"
       ],
-      "warum": "die 24 Zusatzmilliarden und die 13. AHV-Rente im selben Parlament machen die These unwiderlegbar",
+      "warum": "die Herkunftsdebatte um Schnegg tut so, als ginge es um Identität, und die These stimmt so offensichtlich, dass niemand widersprechen kann",
       "bild": "vorschlag-1.jpg"
     },
     {
       "vorlage": "abzweigung",
       "name": "Left Exit 12 Off Ramp",
       "zeilen": [
-        "Drohnen über Polen beklagen",
-        "Drohnen über der Ukraine abfangen",
-        "Nato"
+        "Daran erinnere ich mich nicht",
+        "Unter Eid antworten",
+        "Jensen Huang"
       ],
-      "warum": "der Vorstoss aus Polen liegt auf dem Tisch, und die Nato reisst kurz davor das Steuer herum, weg vom Handeln",
+      "warum": "Huang reisst vor dem Senatsausschuss das Steuer im letzten Moment in die Gedächtnislücke",
       "bild": "vorschlag-2.jpg"
     },
     {
       "vorlage": "doge",
       "name": "Buff Doge vs. Cheems",
       "zeilen": [
-        "Fliessband erfunden",
-        "Autos für alle",
-        "2300 Jobs weg",
-        "Deutschland ab 2028 ohne"
+        "Helsinki 1975",
+        "Schlussakte für ganz Europa",
+        "Lugano 2026",
+        "Sperrzone, leere Läden"
       ],
-      "warum": "Ford hat die Massenproduktion erfunden und schaltet jetzt in Deutschland das Licht aus",
+      "warum": "die OSZE von früher gegen ihren Schweizer Vorsitz heute ist genau der Abstieg vom starken Früher zum kläglichen Heute",
       "bild": "vorschlag-3.jpg"
     },
     {
       "vorlage": "winnie",
       "name": "Tuxedo Winnie The Pooh",
       "zeilen": [
-        "Werbung für Kinder bleibt",
+        "Weiter Kinderwerbung für Chips",
         "Freiwillige Selbstverpflichtung der Branche"
       ],
-      "warum": "mit dem vornehmen Wort freiwillig klingt Nichtstun wie Verantwortung",
+      "warum": "die Lebensmittelbranche verpackt Nichtstun vornehm, und genau dieser Euphemismus ist die Pointe",
       "bild": "vorschlag-4.jpg"
     }
   ]
