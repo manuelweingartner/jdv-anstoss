@@ -1,6 +1,6 @@
 {
   "datum": "2026-12-04",
-  "hinweis": "8 von 10 da, der Rest lädt noch.",
+  "hinweis": "10 von 10 da, der Rest lädt noch.",
   "fertig": false,
   "ideen": [
     {
@@ -82,6 +82,26 @@
       "haltbarkeit": "tagesgebunden",
       "format": "frei",
       "text": "Vielleicht sollte man das Bundesbudget einfach ganz streichen. Oh, hat der Nationalrat gerade gemacht."
+    },
+    {
+      "id": "2026-12-04-0757-27",
+      "typ": "politisch-aktuell",
+      "stichwort": "Neid auf den Golfplatz: so gepflegt werden wie ein Rasen im Hitzesommer, ohne Minutentakt",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Einmal so gepflegt werden wie ein Golfplatz im Hitzesommer. Täglich, gewässert, ohne Minutentakt."
+    },
+    {
+      "id": "2026-12-04-0757-28",
+      "typ": "politisch-aktuell",
+      "stichwort": "Lifestyle-Teilzeit: Mutter wegen Kita-Kosten in Teilzeit gegen Erbe, der nie arbeitet, Arbeitgeberverband so",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Mutter arbeitet Teilzeit, weil die Kita mehr kostet als ihr Lohn, Arbeitgeberverband so: Lifestyle-Teilzeit! Sohn erbt die Firma und arbeitet nie, Arbeitgeberverband so: Nachfolgeregelung."
     }
   ]
 }
