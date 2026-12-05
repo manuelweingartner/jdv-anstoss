@@ -1,6 +1,6 @@
 {
   "datum": "2026-12-05",
-  "hinweis": "2 von 10 da, der Rest lädt noch.",
+  "hinweis": "5 von 10 da, der Rest lädt noch.",
   "fertig": false,
   "ideen": [
     {
@@ -22,6 +22,36 @@
       "haltbarkeit": "evergreen",
       "format": "frei",
       "text": "Warum fragt das Kartenterminal die Kundschaft nach Trinkgeld und nie den Chef nach Lohn?"
+    },
+    {
+      "id": "2026-12-05-0757-21",
+      "typ": "politisch-aktuell",
+      "stichwort": "WEF erwartet 89 Millionen neue Jobs bis 2032, rhetorische Frage zur Miete",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Das WEF erwartet bis 2032 weltweit 89 Millionen neue Jobs. Sind das die drei, die man dann pro Person braucht, um die Miete zu zahlen?"
+    },
+    {
+      "id": "2026-12-05-0757-22",
+      "typ": "politisch-aktuell",
+      "stichwort": "Estland schliesst die Grenze zu Russland, Schweiz so: Paradeplatz bleibt offen",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Estland schliesst die Grenze zu Russland. Schweiz so: Unsere bleibt offen, Paradeplatz, werktags, diskret."
+    },
+    {
+      "id": "2026-12-05-0757-23",
+      "typ": "politisch-aktuell",
+      "stichwort": "Basler Thunfisch sieht frischer aus, als er ist, gleiche Woche Junge SVP und Junge Tat",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "steil",
+      "haltbarkeit": "tagesgebunden",
+      "format": 18,
+      "text": "In Basel sieht verkaufter Thunfisch frischer aus, als er ist. Gleiche Woche zeigt sich die Junge SVP schockiert, von der Jungen Tat unterwandert zu sein."
     }
   ]
 }
