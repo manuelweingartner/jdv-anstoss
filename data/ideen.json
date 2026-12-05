@@ -1,6 +1,6 @@
 {
   "datum": "2026-12-05",
-  "hinweis": "5 von 10 da, der Rest lädt noch.",
+  "hinweis": "8 von 10 da, der Rest lädt noch.",
   "fertig": false,
   "ideen": [
     {
@@ -52,6 +52,36 @@
       "haltbarkeit": "tagesgebunden",
       "format": 18,
       "text": "In Basel sieht verkaufter Thunfisch frischer aus, als er ist. Gleiche Woche zeigt sich die Junge SVP schockiert, von der Jungen Tat unterwandert zu sein."
+    },
+    {
+      "id": "2026-12-05-0757-24",
+      "typ": "politisch-aktuell",
+      "stichwort": "Angst, dass KI das E-Banking knackt, ernst genommen: dann sieht jemand, was nach der Miete übrig bleibt",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Habe Angst, dass KI bald mein E-Banking knackt. Dann sieht jemand, was nach der Miete übrig bleibt."
+    },
+    {
+      "id": "2026-12-05-0757-25",
+      "typ": "politisch-aktuell",
+      "stichwort": "Dunkelflaute treibt Strompreise, gleiche Woche Kampfjet-Absturz bei Hormus: dem Argument «auf Wind ist kein Verlass» zugestimmt",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Gleiche Woche: Dunkelflaute treibt Europas Strompreise hoch, bei der Strasse von Hormus stürzt ein US-Kampfjet ab. Stimmt, auf Wind ist kein Verlass, auf Öl schon."
+    },
+    {
+      "id": "2026-12-05-0757-26",
+      "typ": "politisch-aktuell",
+      "stichwort": "KI könnte Krypto knacken, die Sorge der Krypto-Anleger vor unregulierter Technologie ernst genommen",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "KI könnte Krypto knacken. Wer schützt Anleger jetzt vor unregulierter Technologie, die niemand versteht?"
     }
   ]
 }
