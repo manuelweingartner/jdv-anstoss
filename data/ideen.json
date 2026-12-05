@@ -4,6 +4,51 @@
   "fertig": true,
   "ideen": [
     {
+      "id": "2026-12-05-0757-01",
+      "typ": "politisch-aktuell",
+      "stichwort": "WEF verspricht 89 Millionen neue Jobs bis 2032, rhetorische Frage nach dem Zweitjob für die Miete",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Das WEF verspricht bis 2032 weltweit 89 Millionen neue Jobs. Sind das zusätzliche, oder ist das der Zweitjob, den man für die Miete braucht?",
+      "jury": {
+        "witz": true,
+        "anker": true,
+        "neu": true
+      }
+    },
+    {
+      "id": "2026-12-05-0757-05",
+      "typ": "politisch-aktuell",
+      "stichwort": "Putin warnt Armenien vor Doppelmitgliedschaft in EU und Eurasischer Wirtschaftsunion, Zustimmung mit Schweizer Neutralität als Ausnahme",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Putin warnt Armenien: EU und russischer Wirtschaftsbund gleichzeitig, das gehe nicht. Stimmt, an beiden Seiten verdienen darf nur die Schweiz.",
+      "jury": {
+        "anker": true,
+        "witz": true,
+        "neu": false
+      }
+    },
+    {
+      "id": "2026-12-05-0757-06",
+      "typ": "politisch-aktuell",
+      "stichwort": "Tempo 30 als Bevormundung: das Argument der Gegner*innen ernst genommen, die Kinder sollen sich anpassen",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "steil",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Tempo 30 ist Bevormundung. Vielleicht sollten Kinder einfach schneller über die Strasse rennen.",
+      "jury": {
+        "anker": true,
+        "witz": true,
+        "neu": false
+      }
+    },
+    {
       "id": "2026-12-05-0757-07",
       "typ": "politisch-aktuell",
       "stichwort": "Neid auf das Nummernkonto: auf dem Sozialamt so diskret behandelt werden wie Vermögen bei Julius Bär",
@@ -11,17 +56,12 @@
       "schaerfe": "breit",
       "haltbarkeit": "evergreen",
       "format": "frei",
-      "text": "Einmal auf dem Sozialamt so diskret behandelt werden wie ein Nummernkonto bei Julius Bär."
-    },
-    {
-      "id": "2026-12-05-0757-08",
-      "typ": "politisch-aktuell",
-      "stichwort": "Teilzeit plus Pflege der Mutter gilt als faul, Erben als Leistung, rhetorische Frage an den Arbeitgeberverband",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "mittel",
-      "haltbarkeit": "evergreen",
-      "format": "frei",
-      "text": "Seit wann gilt eigentlich als faul, wer Teilzeit arbeitet und daneben die Mutter pflegt, und als Leistungsträger, wer geerbt hat? Frage für den Arbeitgeberverband."
+      "text": "Einmal auf dem Sozialamt so diskret behandelt werden wie ein Nummernkonto bei Julius Bär.",
+      "jury": {
+        "witz": true,
+        "anker": true,
+        "neu": true
+      }
     },
     {
       "id": "2026-12-05-0757-09",
@@ -31,17 +71,12 @@
       "schaerfe": "mittel",
       "haltbarkeit": "evergreen",
       "format": 16,
-      "text": "Im Coop piepst die Kasse, sobald ein Sandwich nicht gescannt ist. Für Steuerhinterziehung gibt es in der Schweiz die straflose Selbstanzeige, einmal im Leben, wie die Firmung."
-    },
-    {
-      "id": "2026-12-05-0757-10",
-      "typ": "politisch-aktuell",
-      "stichwort": "Leeres Haus besetzen ist Hausfriedensbruch, leer stehen lassen bis der Preis stimmt ist Vermögensverwaltung",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "steil",
-      "haltbarkeit": "evergreen",
-      "format": 1,
-      "text": "Wer ein leeres Haus besetzt, begeht «Hausfriedensbruch». Wer es leer stehen lässt, bis der Preis stimmt, betreibt «Vermögensverwaltung»."
+      "text": "Im Coop piepst die Kasse, sobald ein Sandwich nicht gescannt ist. Für Steuerhinterziehung gibt es in der Schweiz die straflose Selbstanzeige, einmal im Leben, wie die Firmung.",
+      "jury": {
+        "witz": true,
+        "anker": true,
+        "neu": false
+      }
     },
     {
       "id": "2026-12-05-0757-11",
@@ -51,17 +86,12 @@
       "schaerfe": "mittel",
       "haltbarkeit": "tagesgebunden",
       "format": 1,
-      "text": "John Bolton bekommt für geheime Dokumente zu Hause sechs Monate Haft. Donald Trump bekam dafür vier Jahre Weisses Haus."
-    },
-    {
-      "id": "2026-12-05-0757-12",
-      "typ": "politisch-aktuell",
-      "stichwort": "Kartenterminal fragt die Kundschaft nach Trinkgeld, den Chef fragt niemand nach Lohn",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "breit",
-      "haltbarkeit": "evergreen",
-      "format": "frei",
-      "text": "Warum fragt das Kartenterminal die Kundschaft nach Trinkgeld und nie den Chef nach Lohn?"
+      "text": "John Bolton bekommt für geheime Dokumente zu Hause sechs Monate Haft. Donald Trump bekam dafür vier Jahre Weisses Haus.",
+      "jury": {
+        "anker": true,
+        "witz": true,
+        "neu": false
+      }
     },
     {
       "id": "2026-12-05-0757-21",
@@ -71,37 +101,57 @@
       "schaerfe": "breit",
       "haltbarkeit": "tagesgebunden",
       "format": "frei",
-      "text": "Das WEF erwartet bis 2032 weltweit 89 Millionen neue Jobs. Sind das die drei, die man dann pro Person braucht, um die Miete zu zahlen?"
+      "text": "Das WEF erwartet bis 2032 weltweit 89 Millionen neue Jobs. Sind das die drei, die man dann pro Person braucht, um die Miete zu zahlen?",
+      "jury": {
+        "anker": false,
+        "witz": true,
+        "neu": true
+      }
     },
     {
-      "id": "2026-12-05-0757-22",
+      "id": "2026-12-05-0757-26",
       "typ": "politisch-aktuell",
-      "stichwort": "Estland schliesst die Grenze zu Russland, Schweiz so: Paradeplatz bleibt offen",
+      "stichwort": "KI könnte Krypto knacken, die Sorge der Krypto-Anleger vor unregulierter Technologie ernst genommen",
       "plattform": "Threads + Bluesky",
       "schaerfe": "mittel",
       "haltbarkeit": "tagesgebunden",
       "format": "frei",
-      "text": "Estland schliesst die Grenze zu Russland. Schweiz so: Unsere bleibt offen, Paradeplatz, werktags, diskret."
+      "text": "KI könnte Krypto knacken. Wer schützt Anleger jetzt vor unregulierter Technologie, die niemand versteht?",
+      "jury": {
+        "anker": false,
+        "witz": true,
+        "neu": true
+      }
     },
     {
-      "id": "2026-12-05-0757-23",
+      "id": "2026-12-05-0757-29",
       "typ": "politisch-aktuell",
-      "stichwort": "Basler Thunfisch sieht frischer aus, als er ist, gleiche Woche Junge SVP und Junge Tat",
+      "stichwort": "Teilzeit-Vorwurf aus dem Verwaltungsrat, dessen nächste Sitzung im Frühling ist",
       "plattform": "Threads + Bluesky",
-      "schaerfe": "steil",
-      "haltbarkeit": "tagesgebunden",
-      "format": 18,
-      "text": "In Basel sieht verkaufter Thunfisch frischer aus, als er ist. Gleiche Woche zeigt sich die Junge SVP schockiert, von der Jungen Tat unterwandert zu sein."
+      "schaerfe": "mittel",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Teilzeit schadet der Wirtschaft, mahnt der Verwaltungsrat an seiner Sitzung. Die nächste ist im Frühling.",
+      "jury": {
+        "anker": true,
+        "witz": true,
+        "neu": true
+      }
     },
     {
-      "id": "2026-12-05-0757-24",
+      "id": "2026-12-05-0757-32",
       "typ": "politisch-aktuell",
-      "stichwort": "Angst, dass KI das E-Banking knackt, ernst genommen: dann sieht jemand, was nach der Miete übrig bleibt",
+      "stichwort": "Trinkgeld-Auswahl am Kartenterminal im Café als ausgelagerte Lohnverhandlung, rhetorische Frage",
       "plattform": "Threads + Bluesky",
       "schaerfe": "breit",
-      "haltbarkeit": "tagesgebunden",
+      "haltbarkeit": "evergreen",
       "format": "frei",
-      "text": "Habe Angst, dass KI bald mein E-Banking knackt. Dann sieht jemand, was nach der Miete übrig bleibt."
+      "text": "Warum fragt das Kartenterminal im Café eigentlich die Kundschaft nach zwanzig Prozent Trinkgeld und nie den Chef nach zwanzig Prozent Lohn?",
+      "jury": {
+        "witz": true,
+        "anker": true,
+        "neu": true
+      }
     }
   ]
 }
