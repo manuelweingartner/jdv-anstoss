@@ -1,61 +1,59 @@
 {
-  "stand": "2026-12-05T08:00:28+01:00",
-  "lauf": "0800",
+  "stand": "2026-12-05T17:00:31+01:00",
+  "lauf": "1700",
   "fotos": [
     {
-      "id": "0800-1",
-      "titel": "Ehemaliger Sicherheitsberater – Mike Waltz wird Trumps neuer Pressesprecher",
-      "was": "Mike Waltz am Rednerpult im Presseraum des Weissen Hauses",
-      "richtung": "Mechanik: Umetikettieren derselben Handlung. Achse: Diplomat, der vor der Welt für ein Land spricht, gegen Sprecher, der vor der Presse für einen einzigen Mann spricht.",
+      "id": "1700-1",
+      "titel": "Kryptowährungen – Sicherheitsbedenken erschüttern Kryptomarkt – auch Trump triffts",
+      "was": "Trump am Rednerpult oder bei Krypto-Auftritt, im Hintergrund Kurstafeln",
+      "richtung": "Mechanik: Grössenordnung an etwas Unpassendem messen. Achse: Das als unknackbar verkaufte Geld der Zukunft gegen ein Vermögen, das an einer einzigen Rechenaufgabe hängt.",
       "grund": "breit",
       "raum": "weltweit",
       "quelle": "SRF",
       "auch_bei": [
-        "NZZ",
-        "Spiegel",
-        "Tagesschau"
+        "NZZ"
       ],
-      "artikel": "https://www.srf.ch/news/international/usa/ehemaliger-sicherheitsberater-mike-waltz-wird-trumps-neuer-pressesprecher",
-      "bild": "https://www.srf.ch/static/cms/images/branded_srf_news/f322ede.jpg",
-      "zeit": "2026-12-05T06:18+01:00"
+      "artikel": "https://www.srf.ch/news/wirtschaft/kryptowaehrungen-sicherheitsbedenken-erschuettern-kryptomarkt-auch-trump-triffts",
+      "bild": "https://www.srf.ch/static/cms/images/branded_srf_news/35fdbb2.jpg",
+      "zeit": "2026-12-04T21:45+01:00"
     },
     {
-      "id": "0800-2",
-      "titel": "Neue Spitze fürs WEF – Christine Lagarde wird neue Präsidentin des WEF",
-      "was": "Christine Lagarde lächelnd vor WEF-Logo, Händedruck mit Forumsspitze",
-      "richtung": "Mechanik: Rollenrede aus Sicht der Abgebildeten. Achse: jahrelang Mässigung und Preisstabilität predigen gegen den Wechsel an die Spitze des teuersten Treffens der Alpen.",
+      "id": "1700-2",
+      "titel": "Sachsen-Anhalt: Sepp Müller neuer CDU-Landeschef",
+      "was": "Sepp Müller mit Blumenstrauss und Applaus auf dem CDU-Landesparteitag",
+      "richtung": "Mechanik: Umetikettieren derselben Handlung. Achse: Siegerpose mit Blumen und Jubel gegen den Anlass, eine verlorene Landtagswahl.",
       "grund": "breit",
+      "raum": "",
+      "quelle": "Tagesschau",
+      "auch_bei": [
+        "Spiegel"
+      ],
+      "artikel": "https://www.tagesschau.de/inland/innenpolitik/cdu-sachsen-anhalt-vorsitz-mueller-100.html",
+      "bild": "https://images.tagesschau.de/image/5129803c-ff6c-4688-8e3b-819fa352ddfa/AAABokZjuWc/AAABnSSvrFg/16x9-big/mueller-576.jpg?width=1280",
+      "zeit": "2026-12-05T15:08+01:00"
+    },
+    {
+      "id": "1700-3",
+      "titel": "Kronfavorit unter Druck – Die Charmeoffensive von Bundesratskandidat Thomas Aeschi",
+      "was": "Thomas Aeschi lächelnd und händeschüttelnd im Bundeshaus vor der Wahl",
+      "richtung": "Mechanik: Rollenrede aus Sicht des Abgebildeten. Achse: Jahre als Scharfmacher gegen vier Tage als Diplomat bis zur Wahl.",
+      "grund": "memetauglich",
       "raum": "schweiz",
       "quelle": "SRF",
-      "auch_bei": [
-        "Tagesschau"
-      ],
-      "artikel": "https://www.srf.ch/news/wirtschaft/neue-spitze-fuers-wef-christine-lagarde-wird-neue-praesidentin-des-wef",
-      "bild": "https://www.srf.ch/static/cms/images/branded_srf_news/50c6b9.jpg",
-      "zeit": "2026-12-04T21:16+01:00"
-    },
-    {
-      "id": "0800-3",
-      "titel": "ISS: Nasa-Astronaut Anil Menon läuft Marathon im All",
-      "was": "Astronaut festgeschnallt auf Laufband in der Raumstation, schwebende Ausrüstung",
-      "richtung": "Mechanik: Grössenordnung an etwas Unpassendem messen. Achse: maximaler Aufwand und Hightech gegen ein Rennen, bei dem man keinen Meter vom Fleck kommt.",
-      "grund": "memetauglich",
-      "raum": "weltweit",
-      "quelle": "Spiegel",
       "auch_bei": [],
-      "artikel": "https://www.spiegel.de/panorama/iss-nasa-astronaut-anil-menon-laeuft-marathon-im-all-a-516f50eb-fdae-4507-a2b6-1e56414d58cd#ref=rss",
-      "bild": "https://cdn.prod.www.spiegel.de/images/aefe84a6-7950-4370-9677-1a1b48e2d813_w520_r2.08_fpx31.27_fpy52.85.jpg",
-      "zeit": "2026-12-04T21:51+01:00"
+      "artikel": "https://www.srf.ch/news/schweiz/bundesratswahl/kronfavorit-unter-druck-die-charmeoffensive-von-bundesratskandidat-thomas-aeschi",
+      "bild": "https://www.srf.ch/static/cms/images/branded_srf_news/b4c211.jpg",
+      "zeit": "2026-12-05T11:30+01:00"
     }
   ],
   "erwartet": [
     {
-      "wann": "heute im Lauf des Tages",
-      "was": "Grünen-Parteitag in Berlin: neu gewählte Parteispitze mit Blumen und Jubelpose auf der Bühne"
+      "wann": "heute Abend",
+      "was": "Bill und Tom Kaulitz in Showgarderobe auf der Bühne von Wetten, dass..?"
     },
     {
       "wann": "heute im Lauf des Tages",
-      "was": "CDU Sachsen-Anhalt: neuer Landeschef nach der Wahl im Applaus der Delegierten"
+      "was": "Abstimmungsbilder und Jubelposen der Parteispitze am Bundesparteitag der Grünen"
     }
   ],
   "hinweis": ""
