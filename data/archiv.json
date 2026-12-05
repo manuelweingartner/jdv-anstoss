@@ -26197,6 +26197,150 @@
         "anker": true
       },
       "datum": "2026-12-03"
+    },
+    {
+      "id": "2026-12-04-0757-02",
+      "typ": "politisch-aktuell",
+      "stichwort": "Streit, ob Schnegg als Romand zählt, gegen die Hausverwaltung, die bei Burak mit einem Blick entscheidet, wer dazugehört",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "tagesgebunden",
+      "format": 1,
+      "text": "Das Bundeshaus streitet, ob Pierre Alain Schnegg als Romand dazugehört. Bei einem Burak klärt jede Zürcher Hausverwaltung diese Frage mit einem Blick aufs Formular. Ohne Debatte.",
+      "jury": {
+        "anker": true,
+        "witz": true,
+        "neu": true
+      },
+      "datum": "2026-12-04"
+    },
+    {
+      "id": "2026-12-04-0757-03",
+      "typ": "politisch-aktuell",
+      "stichwort": "Roche offenbar von Hackern bestohlen, rhetorische Frage aus Sicht der Prämienzahler*innen",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "steil",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Roche wurde offenbar von Hackern bestohlen. Wie fühlt sich das an? Fragen die Prämienzahler*innen.",
+      "jury": {
+        "anker": true,
+        "witz": false,
+        "neu": true
+      },
+      "datum": "2026-12-04"
+    },
+    {
+      "id": "2026-12-04-0757-04",
+      "typ": "politisch-aktuell",
+      "stichwort": "Warren Buffett ist tot, Trickle-down ernst genommen: jetzt müsste es ja langsam heruntersickern",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Warren Buffett ist tot. Jetzt sickert es dann ja bald zu mir herunter.",
+      "jury": {
+        "anker": true,
+        "neu": true,
+        "witz": true
+      },
+      "datum": "2026-12-04"
+    },
+    {
+      "id": "2026-12-04-0757-06",
+      "typ": "politisch-aktuell",
+      "stichwort": "OSZE-Konferenz leert die Läden in Lugano, das Gewerbe-Argument gegen Klimademos ernst genommen",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Stimmt, Klimademos ruinieren das Gewerbe. In Lugano sind die Läden leer, weil die OSZE tagt, weiss jetzt auch nicht, wen man da wegtragen soll.",
+      "jury": {
+        "anker": true,
+        "witz": true,
+        "neu": false
+      },
+      "datum": "2026-12-04"
+    },
+    {
+      "id": "2026-12-04-0757-09",
+      "typ": "politisch-aktuell",
+      "stichwort": "Streitbild Aufstiegsmythos: das Kind, das als Letztes ins Monopoly einsteigt, soll halt mehr würfeln",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Wer behauptet, mit Fleiss schaffe es jeder nach oben, erklärt beim Monopoly auch dem Kind, das als Letztes einsteigt, dass es halt mehr würfeln muss. Und früher aufstehen.",
+      "jury": {
+        "anker": true,
+        "witz": false,
+        "neu": true
+      },
+      "datum": "2026-12-04"
+    },
+    {
+      "id": "2026-12-04-0757-12",
+      "typ": "politisch-aktuell",
+      "stichwort": "Pöstler-Zettel «Leider nicht angetroffen» als Suchmethode für Oligarchengelder",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "evergreen",
+      "format": 16,
+      "text": "Der Pöstler klingelt gar nicht erst, er klebt gleich den Zettel «Leider nicht angetroffen» an die Tür. Mit derselben Methode sucht die Schweiz nach Oligarchengeldern.",
+      "jury": {
+        "anker": true,
+        "witz": true,
+        "neu": true
+      },
+      "datum": "2026-12-04"
+    },
+    {
+      "id": "2026-12-04-0757-21",
+      "typ": "politisch-aktuell",
+      "stichwort": "Flamingo-Dieb in Las Vegas bekommt Bewährung, gleiche Woche streitet die UBS mit den USA über mögliche Nazi-Konten",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "tagesgebunden",
+      "format": 18,
+      "text": "Gleiche Woche: Für einen geklauten Flamingo gibt es in Las Vegas 19 Monate Bewährung. Für mögliche Nazi-Konten gibt es bei der UBS achtzig Jahre Bedenkzeit.",
+      "jury": {
+        "anker": true,
+        "witz": true,
+        "neu": false
+      },
+      "datum": "2026-12-04"
+    },
+    {
+      "id": "2026-12-04-0757-29",
+      "typ": "politisch-aktuell",
+      "stichwort": "Briefkastenfirma in Zug: wie klein darf ein Briefkasten sein, damit ein Konzern darin wohnt, Frage für WG-Zimmer-Suchende",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Wie klein darf ein Briefkasten eigentlich sein, damit in Zug ein ganzer Konzern darin wohnen kann? Frage für alle, die in Zürich ein WG-Zimmer suchen.",
+      "jury": {
+        "anker": true,
+        "neu": true,
+        "witz": true
+      },
+      "datum": "2026-12-04"
+    },
+    {
+      "id": "2026-12-04-0757-30",
+      "typ": "politisch-aktuell",
+      "stichwort": "Superreiche sind nicht das Problem, steht in der Zeitung, über dem Impressum mit dem Namen des Besitzers",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "steil",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Superreiche sind nicht das Problem, steht in der Zeitung. Gleich über dem Impressum mit dem Namen des Besitzers.",
+      "jury": {
+        "anker": true,
+        "neu": true,
+        "witz": true
+      },
+      "datum": "2026-12-04"
     }
   ]
 }
