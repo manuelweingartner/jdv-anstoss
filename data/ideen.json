@@ -1,6 +1,6 @@
 {
   "datum": "2026-12-05",
-  "hinweis": "10 Vorschläge, Dubletten-Check läuft noch.",
+  "hinweis": "1 Idee aussortiert und nicht ersetzt, Liste hat 9 statt 10.",
   "fertig": true,
   "ideen": [
     {
@@ -49,21 +49,6 @@
       }
     },
     {
-      "id": "2026-12-05-0757-07",
-      "typ": "politisch-aktuell",
-      "stichwort": "Neid auf das Nummernkonto: auf dem Sozialamt so diskret behandelt werden wie Vermögen bei Julius Bär",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "breit",
-      "haltbarkeit": "evergreen",
-      "format": "frei",
-      "text": "Einmal auf dem Sozialamt so diskret behandelt werden wie ein Nummernkonto bei Julius Bär.",
-      "jury": {
-        "witz": true,
-        "anker": true,
-        "neu": true
-      }
-    },
-    {
       "id": "2026-12-05-0757-09",
       "typ": "politisch-aktuell",
       "stichwort": "Selbstscan-Kasse piepst beim Sandwich, Steuerhinterziehung hat die straflose Selbstanzeige",
@@ -94,17 +79,17 @@
       }
     },
     {
-      "id": "2026-12-05-0757-21",
+      "id": "2026-12-05-0757-22",
       "typ": "politisch-aktuell",
-      "stichwort": "WEF erwartet 89 Millionen neue Jobs bis 2032, rhetorische Frage zur Miete",
+      "stichwort": "Estland schliesst die Grenze zu Russland, Schweiz so: Paradeplatz bleibt offen",
       "plattform": "Threads + Bluesky",
-      "schaerfe": "breit",
+      "schaerfe": "mittel",
       "haltbarkeit": "tagesgebunden",
       "format": "frei",
-      "text": "Das WEF erwartet bis 2032 weltweit 89 Millionen neue Jobs. Sind das die drei, die man dann pro Person braucht, um die Miete zu zahlen?",
+      "text": "Estland schliesst die Grenze zu Russland. Schweiz so: Unsere bleibt offen, Paradeplatz, werktags, diskret.",
       "jury": {
-        "anker": false,
-        "witz": true,
+        "anker": true,
+        "witz": false,
         "neu": true
       }
     },
@@ -124,18 +109,18 @@
       }
     },
     {
-      "id": "2026-12-05-0757-29",
+      "id": "2026-12-05-0757-30",
       "typ": "politisch-aktuell",
-      "stichwort": "Teilzeit-Vorwurf aus dem Verwaltungsrat, dessen nächste Sitzung im Frühling ist",
+      "stichwort": "Steuerflucht beim Wort genommen: noch nie wurde ein Vermögen an der Grenze abgefangen, Frage für Frontex",
       "plattform": "Threads + Bluesky",
-      "schaerfe": "mittel",
+      "schaerfe": "steil",
       "haltbarkeit": "evergreen",
       "format": "frei",
-      "text": "Teilzeit schadet der Wirtschaft, mahnt der Verwaltungsrat an seiner Sitzung. Die nächste ist im Frühling.",
+      "text": "Warum heisst es eigentlich Steuerflucht, wenn noch nie ein Vermögen an der Grenze abgefangen und zurückgeschafft wurde? Frage für Frontex.",
       "jury": {
         "anker": true,
         "witz": true,
-        "neu": true
+        "neu": false
       }
     },
     {
