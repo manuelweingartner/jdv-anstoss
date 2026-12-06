@@ -1,46 +1,46 @@
 {
-  "stand": "2026-12-05T08:01:06+01:00",
+  "stand": "2026-12-06T08:00:35+01:00",
   "vorschlaege": [
     {
       "vorlage": "schild",
       "name": "Change My Mind",
       "zeilen": [
-        "Wild heisst die Wahl nur beim Verlierer"
+        "Die 13. AHV-Rente geht an die Krankenkasse"
       ],
-      "warum": "die These zur möglichen Schnegg-Wahl lässt sich im Bundeshaus von niemandem bestreiten, ohne sich selbst zu meinen",
+      "warum": "eine These zum unverhofften Geldsegen, der niemand widersprechen kann, weil die Prämienrechnung schon im Briefkasten liegt",
       "bild": "vorschlag-1.jpg"
     },
     {
       "vorlage": "abzweigung",
       "name": "Left Exit 12 Off Ramp",
       "zeilen": [
-        "Pressesprecher von Trump",
-        "UNO-Botschafter bleiben",
-        "Mike Waltz"
+        "Gedächtnislücken",
+        "Dem Senat antworten",
+        "Jensen Huang"
       ],
-      "warum": "Waltz reisst das Steuer vom ruhigen Diplomatenposten weg auf den Job mit der kürzesten Halbwertszeit in Washington",
+      "warum": "der Nvidia-Chef reisst im Hearing in letzter Sekunde das Steuer herum, weg von der geraden Antwort",
       "bild": "vorschlag-2.jpg"
     },
     {
       "vorlage": "doge",
       "name": "Buff Doge vs. Cheems",
       "zeilen": [
-        "OSZE 1975",
-        "Schlussakte von Helsinki",
-        "OSZE 2026",
-        "Positive Bilanz trotz Schmierereien"
+        "Schmutzli 1950",
+        "Steckt Kinder in den Sack",
+        "Schmutzli 2026",
+        "Verteilt Mandarinen, bittet um Feedback"
       ],
-      "warum": "die Figur misst die einstige Sicherheitsordnung an dem, was in Lugano noch als Erfolg gemeldet wird",
+      "warum": "der gezähmte Schmutzli ist wörtlich das starke Früher gegen das jämmerliche Heute",
       "bild": "vorschlag-3.jpg"
     },
     {
       "vorlage": "winnie",
       "name": "Tuxedo Winnie The Pooh",
       "zeilen": [
-        "Strom ist teuer",
-        "Situation Dunkelflaute"
+        "Vier Tage lang nett sein",
+        "Charmeoffensive von Thomas Aeschi"
       ],
-      "warum": "dieselbe Rechnung, einmal als Preis und einmal als Fachbegriff, der nach Wetterbericht klingt",
+      "warum": "dieselbe Sache zweimal, und der vornehme Begriff für das befristete Nettsein vor der Bundesratswahl ist die Pointe",
       "bild": "vorschlag-4.jpg"
     }
   ]
