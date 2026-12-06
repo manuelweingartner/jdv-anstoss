@@ -1,6 +1,6 @@
 {
   "datum": "2026-12-06",
-  "hinweis": "10 Vorschläge, Dubletten-Check läuft noch.",
+  "hinweis": "2 Ideen aussortiert und nicht ersetzt, Liste hat 8 statt 10.",
   "fertig": true,
   "ideen": [
     {
@@ -64,6 +64,21 @@
       }
     },
     {
+      "id": "2026-12-06-0757-05",
+      "typ": "politisch-aktuell",
+      "stichwort": "Aeschis Charmeoffensive vor der Bundesratswahl, naiver Vorschlag: wöchentlich wählen",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Vielleicht sollten wir wöchentlich Bundesräte wählen. Thomas Aeschi entschuldigt sich gerade für alles.",
+      "jury": {
+        "anker": true,
+        "witz": false,
+        "neu": true
+      }
+    },
+    {
       "id": "2026-12-06-0757-12",
       "typ": "politisch-aktuell",
       "stichwort": "Handyabo kündigen nur per Einschreiben, Pariser Klimaabkommen per Filzstift",
@@ -76,21 +91,6 @@
         "anker": true,
         "witz": true,
         "neu": false
-      }
-    },
-    {
-      "id": "2026-12-06-0757-21",
-      "typ": "politisch-aktuell",
-      "stichwort": "Solothurner Start-up packt die Zahnarztpraxis in den Rollkoffer, bisher reiste der Rollkoffer zum Zahnarzt nach Ungarn",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "breit",
-      "haltbarkeit": "tagesgebunden",
-      "format": "frei",
-      "text": "Aus Solothurn kommt jetzt die Zahnarztpraxis im Rollkoffer. Bisher nahm die Schweiz den Rollkoffer zum Zahnarzt mit, nach Ungarn.",
-      "jury": {
-        "anker": true,
-        "witz": true,
-        "neu": true
       }
     },
     {
@@ -109,21 +109,6 @@
       }
     },
     {
-      "id": "2026-12-06-0757-24",
-      "typ": "politisch-aktuell",
-      "stichwort": "Aeschi entschuldigt sich kurz vor der Bundesratswahl für alles, naiver Vorschlag, öfter zu wählen",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "breit",
-      "haltbarkeit": "tagesgebunden",
-      "format": "frei",
-      "text": "Thomas Aeschi entschuldigt sich kurz vor der Bundesratswahl für alles. Vielleicht sollten wir öfter wählen, der Mann wird ja richtig nett.",
-      "jury": {
-        "witz": true,
-        "anker": true,
-        "neu": true
-      }
-    },
-    {
       "id": "2026-12-06-0757-29",
       "typ": "politisch-aktuell",
       "stichwort": "Wegzugsdrohung der Reichen bei jeder Steuer als Geiselverhandlung",
@@ -136,21 +121,6 @@
         "witz": true,
         "anker": false,
         "neu": true
-      }
-    },
-    {
-      "id": "2026-12-06-0757-32",
-      "typ": "politisch-aktuell",
-      "stichwort": "Abo kündigen ist schwerer als der Kirchenaustritt, rhetorische Frage an die Telekomanbieter",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "breit",
-      "haltbarkeit": "evergreen",
-      "format": "frei",
-      "text": "Wieso kommt man in der Schweiz eigentlich leichter aus der Kirche als aus einem Handyabo? Frage für Sunrise, Salt und den lieben Gott.",
-      "jury": {
-        "anker": true,
-        "witz": true,
-        "neu": false
       }
     }
   ]
