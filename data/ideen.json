@@ -1,8 +1,38 @@
 {
   "datum": "2026-12-06",
-  "hinweis": "2 von 10 da, der Rest lädt noch.",
+  "hinweis": "5 von 10 da, der Rest lädt noch.",
   "fertig": false,
   "ideen": [
+    {
+      "id": "2026-12-06-0757-21",
+      "typ": "politisch-aktuell",
+      "stichwort": "Solothurner Start-up packt die Zahnarztpraxis in den Rollkoffer, bisher reiste der Rollkoffer zum Zahnarzt nach Ungarn",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Aus Solothurn kommt jetzt die Zahnarztpraxis im Rollkoffer. Bisher nahm die Schweiz den Rollkoffer zum Zahnarzt mit, nach Ungarn."
+    },
+    {
+      "id": "2026-12-06-0757-22",
+      "typ": "politisch-aktuell",
+      "stichwort": "CIA-Chef: Putin erst im Frühjahr offen für Diplomatie, rhetorische Frage nach der Saison für Frieden",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Putin ist laut CIA erst im Frühjahr offen für Diplomatie. Hat Frieden Saison wie Spargel?"
+    },
+    {
+      "id": "2026-12-06-0757-23",
+      "typ": "politisch-aktuell",
+      "stichwort": "Schmutzli ist nur noch Dekoration, das Wegtragen im Sack hat das Migrationsamt übernommen",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "steil",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Der Schmutzli ist laut SRF heute nur noch Dekoration. Unartige in den Sack stecken und fortbringen macht in der Schweiz inzwischen das Migrationsamt."
+    },
     {
       "id": "2026-12-06-0757-31",
       "typ": "schnittmenge",
