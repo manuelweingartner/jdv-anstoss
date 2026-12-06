@@ -1,6 +1,6 @@
 {
   "datum": "2026-12-06",
-  "hinweis": "8 von 10 da, der Rest lädt noch.",
+  "hinweis": "10 von 10 da, der Rest lädt noch.",
   "fertig": false,
   "ideen": [
     {
@@ -34,6 +34,46 @@
       "text": "Brüssel einigt sich auf den digitalen Fahrzeugschein, die USA führen in derselben Woche das Erschiessungskommando wieder ein. Weiss jetzt auch nicht, wer rückständiger ist."
     },
     {
+      "id": "2026-12-06-0757-07",
+      "typ": "politisch-aktuell",
+      "stichwort": "Mietkaution: Mieter*innen hinterlegen drei Monatsmieten, eine Bank hinterlegt nichts",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "evergreen",
+      "format": 1,
+      "text": "Wer eine Wohnung mietet, hinterlegt drei Monatsmieten Kaution. Wer eine Bank führt, hinterlegt nichts."
+    },
+    {
+      "id": "2026-12-06-0757-08",
+      "typ": "politisch-aktuell",
+      "stichwort": "Teilzeit-Vorwurf gegen Care-Arbeit nach Feierabend, rhetorische Frage für den Arbeitgeberverband",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Seit wann ist es eigentlich Teilzeit, wenn jemand nach dem Büro noch Kinder, Schwiegermutter und Haushalt macht? Frage für den Arbeitgeberverband."
+    },
+    {
+      "id": "2026-12-06-0757-09",
+      "typ": "politisch-aktuell",
+      "stichwort": "Leere Liste der Milliardär*innen, die ihr Vermögen mit einem Stundenlohn zusammengespart haben",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Hier alle Milliardär*innen, die ihr Vermögen mit einem Stundenlohn zusammengespart haben:\n-\n-\nDas wärs."
+    },
+    {
+      "id": "2026-12-06-0757-10",
+      "typ": "politisch-aktuell",
+      "stichwort": "Kriegsgewinne: es sterben die ohne Rüstungsaktien, die anderen haben ein starkes Quartal",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "steil",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Im Krieg sterben zuverlässig die, die keine Aktien daran halten. Alle anderen sprechen von einem starken Quartal."
+    },
+    {
       "id": "2026-12-06-0757-21",
       "typ": "politisch-aktuell",
       "stichwort": "Solothurner Start-up packt die Zahnarztpraxis in den Rollkoffer, bisher reiste der Rollkoffer zum Zahnarzt nach Ungarn",
@@ -62,26 +102,6 @@
       "haltbarkeit": "tagesgebunden",
       "format": "frei",
       "text": "Der Schmutzli ist laut SRF heute nur noch Dekoration. Unartige in den Sack stecken und fortbringen macht in der Schweiz inzwischen das Migrationsamt."
-    },
-    {
-      "id": "2026-12-06-0757-31",
-      "typ": "schnittmenge",
-      "stichwort": "Windrad steht still gleich Energiewende gescheitert, AKW steht still gleich Revision",
-      "plattform": "Instagram + Threads",
-      "schaerfe": "mittel",
-      "haltbarkeit": "evergreen",
-      "format": 1,
-      "text": "Steht ein Windrad still, ist die Energiewende gescheitert. Steht ein AKW still, ist «Revision»."
-    },
-    {
-      "id": "2026-12-06-0757-32",
-      "typ": "politisch-aktuell",
-      "stichwort": "Abo kündigen ist schwerer als der Kirchenaustritt, rhetorische Frage an die Telekomanbieter",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "breit",
-      "haltbarkeit": "evergreen",
-      "format": "frei",
-      "text": "Wieso kommt man in der Schweiz eigentlich leichter aus der Kirche als aus einem Handyabo? Frage für Sunrise, Salt und den lieben Gott."
     }
   ]
 }
