@@ -1,142 +1,27 @@
 {
-  "datum": "2026-12-05",
-  "hinweis": "1 Idee aussortiert und nicht ersetzt, Liste hat 9 statt 10.",
-  "fertig": true,
+  "datum": "2026-12-06",
+  "hinweis": "2 von 10 da, der Rest lädt noch.",
+  "fertig": false,
   "ideen": [
     {
-      "id": "2026-12-05-0757-01",
-      "typ": "politisch-aktuell",
-      "stichwort": "WEF verspricht 89 Millionen neue Jobs bis 2032, rhetorische Frage nach dem Zweitjob für die Miete",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "breit",
-      "haltbarkeit": "tagesgebunden",
-      "format": "frei",
-      "text": "Das WEF verspricht bis 2032 weltweit 89 Millionen neue Jobs. Sind das zusätzliche, oder ist das der Zweitjob, den man für die Miete braucht?",
-      "jury": {
-        "witz": true,
-        "anker": true,
-        "neu": true
-      }
-    },
-    {
-      "id": "2026-12-05-0757-05",
-      "typ": "politisch-aktuell",
-      "stichwort": "Putin warnt Armenien vor Doppelmitgliedschaft in EU und Eurasischer Wirtschaftsunion, Zustimmung mit Schweizer Neutralität als Ausnahme",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "mittel",
-      "haltbarkeit": "tagesgebunden",
-      "format": "frei",
-      "text": "Putin warnt Armenien: EU und russischer Wirtschaftsbund gleichzeitig, das gehe nicht. Stimmt, an beiden Seiten verdienen darf nur die Schweiz.",
-      "jury": {
-        "anker": true,
-        "witz": true,
-        "neu": false
-      }
-    },
-    {
-      "id": "2026-12-05-0757-06",
-      "typ": "politisch-aktuell",
-      "stichwort": "Tempo 30 als Bevormundung: das Argument der Gegner*innen ernst genommen, die Kinder sollen sich anpassen",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "steil",
-      "haltbarkeit": "evergreen",
-      "format": "frei",
-      "text": "Tempo 30 ist Bevormundung. Vielleicht sollten Kinder einfach schneller über die Strasse rennen.",
-      "jury": {
-        "anker": true,
-        "witz": true,
-        "neu": false
-      }
-    },
-    {
-      "id": "2026-12-05-0757-09",
-      "typ": "politisch-aktuell",
-      "stichwort": "Selbstscan-Kasse piepst beim Sandwich, Steuerhinterziehung hat die straflose Selbstanzeige",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "mittel",
-      "haltbarkeit": "evergreen",
-      "format": 16,
-      "text": "Im Coop piepst die Kasse, sobald ein Sandwich nicht gescannt ist. Für Steuerhinterziehung gibt es in der Schweiz die straflose Selbstanzeige, einmal im Leben, wie die Firmung.",
-      "jury": {
-        "witz": true,
-        "anker": true,
-        "neu": false
-      }
-    },
-    {
-      "id": "2026-12-05-0757-11",
+      "id": "2026-12-06-0757-31",
       "typ": "schnittmenge",
-      "stichwort": "Bolton bekommt für geheime Dokumente Haft, Trump bekam dafür das Weisse Haus",
+      "stichwort": "Windrad steht still gleich Energiewende gescheitert, AKW steht still gleich Revision",
       "plattform": "Instagram + Threads",
       "schaerfe": "mittel",
-      "haltbarkeit": "tagesgebunden",
-      "format": 1,
-      "text": "John Bolton bekommt für geheime Dokumente zu Hause sechs Monate Haft. Donald Trump bekam dafür vier Jahre Weisses Haus.",
-      "jury": {
-        "anker": true,
-        "witz": true,
-        "neu": false
-      }
-    },
-    {
-      "id": "2026-12-05-0757-22",
-      "typ": "politisch-aktuell",
-      "stichwort": "Estland schliesst die Grenze zu Russland, Schweiz so: Paradeplatz bleibt offen",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "mittel",
-      "haltbarkeit": "tagesgebunden",
-      "format": "frei",
-      "text": "Estland schliesst die Grenze zu Russland. Schweiz so: Unsere bleibt offen, Paradeplatz, werktags, diskret.",
-      "jury": {
-        "anker": true,
-        "witz": false,
-        "neu": true
-      }
-    },
-    {
-      "id": "2026-12-05-0757-26",
-      "typ": "politisch-aktuell",
-      "stichwort": "KI könnte Krypto knacken, die Sorge der Krypto-Anleger vor unregulierter Technologie ernst genommen",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "mittel",
-      "haltbarkeit": "tagesgebunden",
-      "format": "frei",
-      "text": "KI könnte Krypto knacken. Wer schützt Anleger jetzt vor unregulierter Technologie, die niemand versteht?",
-      "jury": {
-        "anker": false,
-        "witz": true,
-        "neu": true
-      }
-    },
-    {
-      "id": "2026-12-05-0757-30",
-      "typ": "politisch-aktuell",
-      "stichwort": "Steuerflucht beim Wort genommen: noch nie wurde ein Vermögen an der Grenze abgefangen, Frage für Frontex",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "steil",
       "haltbarkeit": "evergreen",
-      "format": "frei",
-      "text": "Warum heisst es eigentlich Steuerflucht, wenn noch nie ein Vermögen an der Grenze abgefangen und zurückgeschafft wurde? Frage für Frontex.",
-      "jury": {
-        "anker": true,
-        "witz": true,
-        "neu": false
-      }
+      "format": 1,
+      "text": "Steht ein Windrad still, ist die Energiewende gescheitert. Steht ein AKW still, ist «Revision»."
     },
     {
-      "id": "2026-12-05-0757-32",
+      "id": "2026-12-06-0757-32",
       "typ": "politisch-aktuell",
-      "stichwort": "Trinkgeld-Auswahl am Kartenterminal im Café als ausgelagerte Lohnverhandlung, rhetorische Frage",
+      "stichwort": "Abo kündigen ist schwerer als der Kirchenaustritt, rhetorische Frage an die Telekomanbieter",
       "plattform": "Threads + Bluesky",
       "schaerfe": "breit",
       "haltbarkeit": "evergreen",
       "format": "frei",
-      "text": "Warum fragt das Kartenterminal im Café eigentlich die Kundschaft nach zwanzig Prozent Trinkgeld und nie den Chef nach zwanzig Prozent Lohn?",
-      "jury": {
-        "witz": true,
-        "anker": true,
-        "neu": true
-      }
+      "text": "Wieso kommt man in der Schweiz eigentlich leichter aus der Kirche als aus einem Handyabo? Frage für Sunrise, Salt und den lieben Gott."
     }
   ]
 }
