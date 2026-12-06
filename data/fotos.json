@@ -1,59 +1,57 @@
 {
-  "stand": "2026-12-05T17:00:31+01:00",
-  "lauf": "1700",
+  "stand": "2026-12-06T08:00:10+01:00",
+  "lauf": "0759",
   "fotos": [
     {
-      "id": "1700-1",
-      "titel": "Kryptowährungen – Sicherheitsbedenken erschüttern Kryptomarkt – auch Trump triffts",
-      "was": "Trump am Rednerpult oder bei Krypto-Auftritt, im Hintergrund Kurstafeln",
-      "richtung": "Mechanik: Grössenordnung an etwas Unpassendem messen. Achse: Das als unknackbar verkaufte Geld der Zukunft gegen ein Vermögen, das an einer einzigen Rechenaufgabe hängt.",
+      "id": "0759-1",
+      "titel": "Schweizer gewinnt «Wetten, dass..?» mit Bagger",
+      "was": "Schweizer Wettkandidat im Bagger auf der Showbühne, daneben die Kaulitz-Brüder",
+      "richtung": "Mechanik: Grössenordnung an etwas Unpassendem messen. Achse: Millimeterarbeit mit schwerem Gerät im Samstagabendstudio gegen das Tempo, das man von Schweizer Baustellen kennt.",
       "grund": "breit",
-      "raum": "weltweit",
-      "quelle": "SRF",
+      "raum": "schweiz",
+      "quelle": "20 Minuten",
       "auch_bei": [
-        "NZZ"
+        "SRF",
+        "Spiegel"
       ],
-      "artikel": "https://www.srf.ch/news/wirtschaft/kryptowaehrungen-sicherheitsbedenken-erschuettern-kryptomarkt-auch-trump-triffts",
-      "bild": "https://www.srf.ch/static/cms/images/branded_srf_news/35fdbb2.jpg",
-      "zeit": "2026-12-04T21:45+01:00"
+      "artikel": "https://www.20min.ch/story/kaulitz-premiere-schweizer-gewinnt-wetten-dass-mit-bagger-wette-103679875",
+      "bild": "https://image.20min.ch/2026/12/06/8c0be138-90cb-4f17-8272-71514383bae1.jpg?s=482667198ecee068eec528be132fd315",
+      "zeit": "2026-12-06T02:30+01:00"
     },
     {
-      "id": "1700-2",
-      "titel": "Sachsen-Anhalt: Sepp Müller neuer CDU-Landeschef",
+      "id": "0759-2",
+      "titel": "Sepp Müller ist neuer CDU-Landesvorsitzender in Sachsen-Anhalt",
       "was": "Sepp Müller mit Blumenstrauss und Applaus auf dem CDU-Landesparteitag",
-      "richtung": "Mechanik: Umetikettieren derselben Handlung. Achse: Siegerpose mit Blumen und Jubel gegen den Anlass, eine verlorene Landtagswahl.",
+      "richtung": "Mechanik: Umetikettieren derselben Handlung. Achse: Jubelpose und Neuanfang auf der Bühne gegen das Wahldebakel, das den Anlass erst geschaffen hat.",
       "grund": "breit",
       "raum": "",
       "quelle": "Tagesschau",
       "auch_bei": [
-        "Spiegel"
+        "Spiegel",
+        "taz"
       ],
-      "artikel": "https://www.tagesschau.de/inland/innenpolitik/cdu-sachsen-anhalt-vorsitz-mueller-100.html",
-      "bild": "https://images.tagesschau.de/image/5129803c-ff6c-4688-8e3b-819fa352ddfa/AAABokZjuWc/AAABnSSvrFg/16x9-big/mueller-576.jpg?width=1280",
-      "zeit": "2026-12-05T15:08+01:00"
+      "artikel": "https://www.tagesschau.de/tagesthemen/video-1695972.html",
+      "bild": "https://images.tagesschau.de/image/0d47a2cc-3cc0-44ea-94fd-f7aa36eee9d7/AAABokhhp0g/AAABnSSvrFg/16x9-big/sendungsbild-1838500.jpg?width=1280",
+      "zeit": "2026-12-05T23:44+01:00"
     },
     {
-      "id": "1700-3",
-      "titel": "Kronfavorit unter Druck – Die Charmeoffensive von Bundesratskandidat Thomas Aeschi",
-      "was": "Thomas Aeschi lächelnd und händeschüttelnd im Bundeshaus vor der Wahl",
-      "richtung": "Mechanik: Rollenrede aus Sicht des Abgebildeten. Achse: Jahre als Scharfmacher gegen vier Tage als Diplomat bis zur Wahl.",
+      "id": "0759-3",
+      "titel": "Beim Slalomtraining schlittert plötzlich ein Rind über die Piste",
+      "was": "Rind rutscht zwischen Slalomstangen über die Trainingspiste eines Skiclubs",
+      "richtung": "Mechanik: Rollenrede aus Sicht des Abgebildeten. Achse: ein Tier ohne Lizenz und Förderung auf der Piste gegen den durchorganisierten Schweizer Skibetrieb.",
       "grund": "memetauglich",
       "raum": "schweiz",
-      "quelle": "SRF",
+      "quelle": "20 Minuten",
       "auch_bei": [],
-      "artikel": "https://www.srf.ch/news/schweiz/bundesratswahl/kronfavorit-unter-druck-die-charmeoffensive-von-bundesratskandidat-thomas-aeschi",
-      "bild": "https://www.srf.ch/static/cms/images/branded_srf_news/b4c211.jpg",
-      "zeit": "2026-12-05T11:30+01:00"
+      "artikel": "https://www.20min.ch/video/norditalien-beim-slalomtraining-schlittert-ploetzlich-ein-rind-ueber-die-piste-103679433",
+      "bild": "https://image.20min.ch/2026/12/05/504bb3e3-0a42-46cd-9d03-0d7592071aca.jpg?s=7d7a287ee2c7a5afa42fa5fe55c7341e",
+      "zeit": "2026-12-06T04:47+01:00"
     }
   ],
   "erwartet": [
     {
-      "wann": "heute Abend",
-      "was": "Bill und Tom Kaulitz in Showgarderobe auf der Bühne von Wetten, dass..?"
-    },
-    {
-      "wann": "heute im Lauf des Tages",
-      "was": "Abstimmungsbilder und Jubelposen der Parteispitze am Bundesparteitag der Grünen"
+      "wann": "heute am späten Nachmittag und Abend",
+      "was": "Samichlaus und Schmutzli bei Auftritten und Umzügen am Samichlaus-Tag"
     }
   ],
   "hinweis": ""
