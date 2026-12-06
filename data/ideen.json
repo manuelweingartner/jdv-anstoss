@@ -1,8 +1,38 @@
 {
   "datum": "2026-12-06",
-  "hinweis": "5 von 10 da, der Rest lädt noch.",
+  "hinweis": "8 von 10 da, der Rest lädt noch.",
   "fertig": false,
   "ideen": [
+    {
+      "id": "2026-12-06-0757-04",
+      "typ": "politisch-aktuell",
+      "stichwort": "UBS streitet mit den USA über mögliche Nazi-Konten, der Bank zugestimmt: nach achtzig Jahren schwer zu finden, das überzogene Lohnkonto findet sie in zwei Tagen",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Stimmt, nach achtzig Jahren sind Nazi-Konten für die UBS schwer zu finden. Ein überzogenes Lohnkonto findet sie in zwei Tagen."
+    },
+    {
+      "id": "2026-12-06-0757-05",
+      "typ": "politisch-aktuell",
+      "stichwort": "Aeschis Charmeoffensive vor der Bundesratswahl, naiver Vorschlag: wöchentlich wählen",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Vielleicht sollten wir wöchentlich Bundesräte wählen. Thomas Aeschi entschuldigt sich gerade für alles."
+    },
+    {
+      "id": "2026-12-06-0757-06",
+      "typ": "politisch-aktuell",
+      "stichwort": "Gleiche Woche: EU einigt sich auf digitalen Fahrzeugschein, USA richten wieder per Erschiessungskommando hin, gespielte Ratlosigkeit, wer rückständiger ist",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "steil",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Brüssel einigt sich auf den digitalen Fahrzeugschein, die USA führen in derselben Woche das Erschiessungskommando wieder ein. Weiss jetzt auch nicht, wer rückständiger ist."
+    },
     {
       "id": "2026-12-06-0757-21",
       "typ": "politisch-aktuell",
