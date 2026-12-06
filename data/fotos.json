@@ -1,58 +1,51 @@
 {
-  "stand": "2026-12-06T08:00:10+01:00",
-  "lauf": "0759",
+  "stand": "2026-12-06T17:00:32+01:00",
+  "lauf": "1700",
   "fotos": [
     {
-      "id": "0759-1",
-      "titel": "Schweizer gewinnt «Wetten, dass..?» mit Bagger",
-      "was": "Schweizer Wettkandidat im Bagger auf der Showbühne, daneben die Kaulitz-Brüder",
-      "richtung": "Mechanik: Grössenordnung an etwas Unpassendem messen. Achse: Millimeterarbeit mit schwerem Gerät im Samstagabendstudio gegen das Tempo, das man von Schweizer Baustellen kennt.",
+      "id": "1700-1",
+      "titel": "Nach Graber-Rückzug – «Bundesratswahl entwickelt sich für SVP zum Fiasko»",
+      "was": "SVP-Spitze vor den Medien nach Grabers Rückzug aus dem Bundesratsrennen",
+      "richtung": "Mechanik: Umetikettieren derselben Handlung. Achse: Die Partei, die bei anderen stets strenge Auslese fordert, gegen die eigene Kandidatensuche drei Tage vor der Wahl.",
       "grund": "breit",
       "raum": "schweiz",
-      "quelle": "20 Minuten",
+      "quelle": "SRF",
       "auch_bei": [
-        "SRF",
-        "Spiegel"
+        "NZZ"
       ],
-      "artikel": "https://www.20min.ch/story/kaulitz-premiere-schweizer-gewinnt-wetten-dass-mit-bagger-wette-103679875",
-      "bild": "https://image.20min.ch/2026/12/06/8c0be138-90cb-4f17-8272-71514383bae1.jpg?s=482667198ecee068eec528be132fd315",
-      "zeit": "2026-12-06T02:30+01:00"
+      "artikel": "https://www.srf.ch/news/schweiz/nach-graber-rueckzug-bundesratswahl-entwickelt-sich-fuer-svp-zum-fiasko",
+      "bild": "https://www.srf.ch/static/cms/images/branded_srf_news/19b651.jpg",
+      "zeit": "2026-12-06T14:41+01:00"
     },
     {
-      "id": "0759-2",
-      "titel": "Sepp Müller ist neuer CDU-Landesvorsitzender in Sachsen-Anhalt",
-      "was": "Sepp Müller mit Blumenstrauss und Applaus auf dem CDU-Landesparteitag",
-      "richtung": "Mechanik: Umetikettieren derselben Handlung. Achse: Jubelpose und Neuanfang auf der Bühne gegen das Wahldebakel, das den Anlass erst geschaffen hat.",
+      "id": "1700-2",
+      "titel": "Künstliche Intelligenz – Motorisierte Möbel als Hilfsmittel der Zukunft",
+      "was": "Forschende der ETH Lausanne neben einem selbstfahrenden Möbelstück im Labor",
+      "richtung": "Mechanik: Grössenordnung an etwas Unpassendem messen. Achse: Spitzenforschung mit künstlicher Intelligenz gegen den banalen Alltagsnutzen eines Stuhls, der von selbst kommt.",
       "grund": "breit",
-      "raum": "",
-      "quelle": "Tagesschau",
+      "raum": "schweiz",
+      "quelle": "SRF",
       "auch_bei": [
-        "Spiegel",
         "taz"
       ],
-      "artikel": "https://www.tagesschau.de/tagesthemen/video-1695972.html",
-      "bild": "https://images.tagesschau.de/image/0d47a2cc-3cc0-44ea-94fd-f7aa36eee9d7/AAABokhhp0g/AAABnSSvrFg/16x9-big/sendungsbild-1838500.jpg?width=1280",
-      "zeit": "2026-12-05T23:44+01:00"
+      "artikel": "https://www.srf.ch/news/dialog/kuenstliche-intelligenz-motorisierte-moebel-als-hilfsmittel-der-zukunft",
+      "bild": "https://www.srf.ch/static/cms/images/branded_srf_news/d2436a.jpg",
+      "zeit": "2026-12-06T16:16+01:00"
     },
     {
-      "id": "0759-3",
-      "titel": "Beim Slalomtraining schlittert plötzlich ein Rind über die Piste",
-      "was": "Rind rutscht zwischen Slalomstangen über die Trainingspiste eines Skiclubs",
-      "richtung": "Mechanik: Rollenrede aus Sicht des Abgebildeten. Achse: ein Tier ohne Lizenz und Förderung auf der Piste gegen den durchorganisierten Schweizer Skibetrieb.",
+      "id": "1700-3",
+      "titel": "Kardashian mischt Boxengasse auf – und landet im Hamilton-Cockpit",
+      "was": "Kim Kardashian sitzt in der Boxengasse im Ferrari von Lewis Hamilton",
+      "richtung": "Mechanik: Rollenrede aus Sicht der Abgebildeten. Achse: Prominenz, die überall Zutritt bekommt, gegen einen Arbeitsplatz, für den andere ein Leben lang trainieren.",
       "grund": "memetauglich",
-      "raum": "schweiz",
+      "raum": "",
       "quelle": "20 Minuten",
       "auch_bei": [],
-      "artikel": "https://www.20min.ch/video/norditalien-beim-slalomtraining-schlittert-ploetzlich-ein-rind-ueber-die-piste-103679433",
-      "bild": "https://image.20min.ch/2026/12/05/504bb3e3-0a42-46cd-9d03-0d7592071aca.jpg?s=7d7a287ee2c7a5afa42fa5fe55c7341e",
-      "zeit": "2026-12-06T04:47+01:00"
+      "artikel": "https://www.20min.ch/story/gp-abu-dhabi-kardashian-mischt-boxengasse-auf-und-landet-im-hamilton-cockpit-103680188",
+      "bild": "https://image.20min.ch/2026/12/06/b16712c9-2460-4260-a216-dae508101a7d.jpg?s=353739441cada91de65a10d033b97f73",
+      "zeit": "2026-12-06T16:45+01:00"
     }
   ],
-  "erwartet": [
-    {
-      "wann": "heute am späten Nachmittag und Abend",
-      "was": "Samichlaus und Schmutzli bei Auftritten und Umzügen am Samichlaus-Tag"
-    }
-  ],
+  "erwartet": [],
   "hinweis": ""
 }
