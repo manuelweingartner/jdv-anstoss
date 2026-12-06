@@ -4,6 +4,51 @@
   "fertig": true,
   "ideen": [
     {
+      "id": "2026-12-06-0757-01",
+      "typ": "politisch-aktuell",
+      "stichwort": "Start-up packt die Zahnarztpraxis in den Rollkoffer, bisher flog die Schweiz mit dem Rollkoffer zum Zahnarzt nach Budapest",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "tagesgebunden",
+      "format": 16,
+      "text": "Ein Solothurner Start-up packt die Zahnarztpraxis in den Rollkoffer. Bisher packte die Schweiz den Rollkoffer und flog zur Zahnarztpraxis nach Budapest.",
+      "jury": {
+        "anker": true,
+        "witz": true,
+        "neu": true
+      }
+    },
+    {
+      "id": "2026-12-06-0757-02",
+      "typ": "politisch-aktuell",
+      "stichwort": "CIA-Chef: Putin erst im Frühjahr offen für Diplomatie, Frieden als Saisonware",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Laut CIA ist Putin erst im Frühjahr offen für Diplomatie. Frieden: Saisonware, wie Spargel.",
+      "jury": {
+        "anker": true,
+        "witz": true,
+        "neu": true
+      }
+    },
+    {
+      "id": "2026-12-06-0757-03",
+      "typ": "politisch-aktuell",
+      "stichwort": "Schmutzli gezähmt, weil er Kindern Angst machte, rhetorische Frage zur Bundesratswahl mit Aeschi",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "steil",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Seh ich das richtig, den Schmutzli hat die Schweiz gezähmt, weil er Kindern Angst machte, aber Thomas Aeschi darf am Mittwoch in den Bundesrat?",
+      "jury": {
+        "witz": true,
+        "anker": true,
+        "neu": false
+      }
+    },
+    {
       "id": "2026-12-06-0757-04",
       "typ": "politisch-aktuell",
       "stichwort": "UBS streitet mit den USA über mögliche Nazi-Konten, der Bank zugestimmt: nach achtzig Jahren schwer zu finden, das überzogene Lohnkonto findet sie in zwei Tagen",
@@ -11,67 +56,27 @@
       "schaerfe": "mittel",
       "haltbarkeit": "tagesgebunden",
       "format": "frei",
-      "text": "Stimmt, nach achtzig Jahren sind Nazi-Konten für die UBS schwer zu finden. Ein überzogenes Lohnkonto findet sie in zwei Tagen."
+      "text": "Stimmt, nach achtzig Jahren sind Nazi-Konten für die UBS schwer zu finden. Ein überzogenes Lohnkonto findet sie in zwei Tagen.",
+      "jury": {
+        "anker": true,
+        "witz": true,
+        "neu": false
+      }
     },
     {
-      "id": "2026-12-06-0757-05",
+      "id": "2026-12-06-0757-12",
       "typ": "politisch-aktuell",
-      "stichwort": "Aeschis Charmeoffensive vor der Bundesratswahl, naiver Vorschlag: wöchentlich wählen",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "breit",
-      "haltbarkeit": "tagesgebunden",
-      "format": "frei",
-      "text": "Vielleicht sollten wir wöchentlich Bundesräte wählen. Thomas Aeschi entschuldigt sich gerade für alles."
-    },
-    {
-      "id": "2026-12-06-0757-06",
-      "typ": "politisch-aktuell",
-      "stichwort": "Gleiche Woche: EU einigt sich auf digitalen Fahrzeugschein, USA richten wieder per Erschiessungskommando hin, gespielte Ratlosigkeit, wer rückständiger ist",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "steil",
-      "haltbarkeit": "tagesgebunden",
-      "format": "frei",
-      "text": "Brüssel einigt sich auf den digitalen Fahrzeugschein, die USA führen in derselben Woche das Erschiessungskommando wieder ein. Weiss jetzt auch nicht, wer rückständiger ist."
-    },
-    {
-      "id": "2026-12-06-0757-07",
-      "typ": "politisch-aktuell",
-      "stichwort": "Mietkaution: Mieter*innen hinterlegen drei Monatsmieten, eine Bank hinterlegt nichts",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "mittel",
-      "haltbarkeit": "evergreen",
-      "format": 1,
-      "text": "Wer eine Wohnung mietet, hinterlegt drei Monatsmieten Kaution. Wer eine Bank führt, hinterlegt nichts."
-    },
-    {
-      "id": "2026-12-06-0757-08",
-      "typ": "politisch-aktuell",
-      "stichwort": "Teilzeit-Vorwurf gegen Care-Arbeit nach Feierabend, rhetorische Frage für den Arbeitgeberverband",
+      "stichwort": "Handyabo kündigen nur per Einschreiben, Pariser Klimaabkommen per Filzstift",
       "plattform": "Threads + Bluesky",
       "schaerfe": "mittel",
       "haltbarkeit": "evergreen",
       "format": "frei",
-      "text": "Seit wann ist es eigentlich Teilzeit, wenn jemand nach dem Büro noch Kinder, Schwiegermutter und Haushalt macht? Frage für den Arbeitgeberverband."
-    },
-    {
-      "id": "2026-12-06-0757-09",
-      "typ": "politisch-aktuell",
-      "stichwort": "Leere Liste der Milliardär*innen, die ihr Vermögen mit einem Stundenlohn zusammengespart haben",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "breit",
-      "haltbarkeit": "evergreen",
-      "format": "frei",
-      "text": "Hier alle Milliardär*innen, die ihr Vermögen mit einem Stundenlohn zusammengespart haben:\n-\n-\nDas wärs."
-    },
-    {
-      "id": "2026-12-06-0757-10",
-      "typ": "politisch-aktuell",
-      "stichwort": "Kriegsgewinne: es sterben die ohne Rüstungsaktien, die anderen haben ein starkes Quartal",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "steil",
-      "haltbarkeit": "evergreen",
-      "format": "frei",
-      "text": "Im Krieg sterben zuverlässig die, die keine Aktien daran halten. Alle anderen sprechen von einem starken Quartal."
+      "text": "Wieso lässt sich ein Handyabo nur per Einschreiben auf Ende Jahr kündigen, das Pariser Klimaabkommen aber mit einem Filzstift? Frage für Sunrise.",
+      "jury": {
+        "anker": true,
+        "witz": true,
+        "neu": false
+      }
     },
     {
       "id": "2026-12-06-0757-21",
@@ -81,17 +86,12 @@
       "schaerfe": "breit",
       "haltbarkeit": "tagesgebunden",
       "format": "frei",
-      "text": "Aus Solothurn kommt jetzt die Zahnarztpraxis im Rollkoffer. Bisher nahm die Schweiz den Rollkoffer zum Zahnarzt mit, nach Ungarn."
-    },
-    {
-      "id": "2026-12-06-0757-22",
-      "typ": "politisch-aktuell",
-      "stichwort": "CIA-Chef: Putin erst im Frühjahr offen für Diplomatie, rhetorische Frage nach der Saison für Frieden",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "mittel",
-      "haltbarkeit": "tagesgebunden",
-      "format": "frei",
-      "text": "Putin ist laut CIA erst im Frühjahr offen für Diplomatie. Hat Frieden Saison wie Spargel?"
+      "text": "Aus Solothurn kommt jetzt die Zahnarztpraxis im Rollkoffer. Bisher nahm die Schweiz den Rollkoffer zum Zahnarzt mit, nach Ungarn.",
+      "jury": {
+        "anker": true,
+        "witz": true,
+        "neu": true
+      }
     },
     {
       "id": "2026-12-06-0757-23",
@@ -101,7 +101,57 @@
       "schaerfe": "steil",
       "haltbarkeit": "tagesgebunden",
       "format": "frei",
-      "text": "Der Schmutzli ist laut SRF heute nur noch Dekoration. Unartige in den Sack stecken und fortbringen macht in der Schweiz inzwischen das Migrationsamt."
+      "text": "Der Schmutzli ist laut SRF heute nur noch Dekoration. Unartige in den Sack stecken und fortbringen macht in der Schweiz inzwischen das Migrationsamt.",
+      "jury": {
+        "anker": true,
+        "witz": true,
+        "neu": true
+      }
+    },
+    {
+      "id": "2026-12-06-0757-24",
+      "typ": "politisch-aktuell",
+      "stichwort": "Aeschi entschuldigt sich kurz vor der Bundesratswahl für alles, naiver Vorschlag, öfter zu wählen",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Thomas Aeschi entschuldigt sich kurz vor der Bundesratswahl für alles. Vielleicht sollten wir öfter wählen, der Mann wird ja richtig nett.",
+      "jury": {
+        "witz": true,
+        "anker": true,
+        "neu": true
+      }
+    },
+    {
+      "id": "2026-12-06-0757-29",
+      "typ": "politisch-aktuell",
+      "stichwort": "Wegzugsdrohung der Reichen bei jeder Steuer als Geiselverhandlung",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "steil",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Reiche drohen bei jeder Steuer mit Wegzug. So verhandelt sonst nur, wer Geiseln hat.",
+      "jury": {
+        "witz": true,
+        "anker": false,
+        "neu": true
+      }
+    },
+    {
+      "id": "2026-12-06-0757-32",
+      "typ": "politisch-aktuell",
+      "stichwort": "Abo kündigen ist schwerer als der Kirchenaustritt, rhetorische Frage an die Telekomanbieter",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Wieso kommt man in der Schweiz eigentlich leichter aus der Kirche als aus einem Handyabo? Frage für Sunrise, Salt und den lieben Gott.",
+      "jury": {
+        "anker": true,
+        "witz": true,
+        "neu": false
+      }
     }
   ]
 }
