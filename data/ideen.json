@@ -1,6 +1,6 @@
 {
   "datum": "2026-12-07",
-  "hinweis": "9 von 10 da, der Rest lädt noch.",
+  "hinweis": "10 von 10 da, der Rest lädt noch.",
   "fertig": false,
   "ideen": [
     {
@@ -64,6 +64,36 @@
       "text": "Jedes Paket, jede Hotline und jedes Flughafen-WC bittet danach um eine Bewertung. Die Hausverwaltung hat nach der Mieterhöhung noch nie gefragt, wie es war."
     },
     {
+      "id": "2026-12-07-0757-21",
+      "typ": "politisch-aktuell",
+      "stichwort": "US-Militär räumt ein, am Absturz des eigenen Kampfjets über der Strasse von Hormus selbst schuld zu sein: Gegner auf Augenhöhe",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Die USA geben zu, für den Absturz ihres Kampfjets über der Strasse von Hormus selbst verantwortlich zu sein. Endlich ein Gegner auf Augenhöhe."
+    },
+    {
+      "id": "2026-12-07-0757-22",
+      "typ": "politisch-aktuell",
+      "stichwort": "SVP sucht nach Graber-Rückzug Ersatz fürs Bundesratsticket, rhetorische Frage zum Fachkräftemangel ohne Zuwanderung",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Wie soll die SVP nach Grabers Rückzug bis Mittwoch eine Fachkraft für den Bundesrat finden, ganz ohne Zuwanderung?"
+    },
+    {
+      "id": "2026-12-07-0757-23",
+      "typ": "politisch-aktuell",
+      "stichwort": "Europas Konservative blockieren das Ethikgremium im EU-Parlament, beim Arbeiten zuschauen",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "steil",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Europas Konservative blockieren im EU-Parlament das Ethikgremium. Wer lässt sich schon beim Arbeiten zuschauen?"
+    },
+    {
       "id": "2026-12-07-0757-24",
       "typ": "politisch-aktuell",
       "stichwort": "Ungarn streitet über Schiefergas, das es dort nicht gibt, gespielte Frage, ob das Burkaverbot die Vorlage war",
@@ -72,26 +102,6 @@
       "haltbarkeit": "tagesgebunden",
       "format": "frei",
       "text": "Ungarn streitet über ein Moratorium für Schiefergas, das es dort gar nicht gibt. Seh ich das richtig, die haben uns das Burkaverbot abgeschaut?"
-    },
-    {
-      "id": "2026-12-07-0757-25",
-      "typ": "politisch-aktuell",
-      "stichwort": "Musk will Texas kaufen, der Angst vor Einwanderern zugestimmt",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "steil",
-      "haltbarkeit": "tagesgebunden",
-      "format": "frei",
-      "text": "Elon Musk will Texas kaufen. Stimmt, diese Einwanderer aus Afrika nehmen sich einfach alles."
-    },
-    {
-      "id": "2026-12-07-0757-26",
-      "typ": "politisch-aktuell",
-      "stichwort": "Huang und die chinesische Geliebte vor dem US-Senat, gleiche Woche US-Kontrolle über Europas Chipexporte, gespielte Ratlosigkeit beim Sicherheitsrisiko",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "breit",
-      "haltbarkeit": "tagesgebunden",
-      "format": "frei",
-      "text": "Nvidia-Chef Huang schwört im US-Senat, seiner chinesischen Geliebten nichts verraten zu haben. Gleiche Woche will Washington Europas Chipexporte kontrollieren, weiss auch nicht, wer das Risiko ist."
     }
   ]
 }
