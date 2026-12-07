@@ -1,46 +1,46 @@
 {
-  "stand": "2026-12-06T08:00:35+01:00",
+  "stand": "2026-12-07T08:03:19+01:00",
   "vorschlaege": [
     {
       "vorlage": "schild",
       "name": "Change My Mind",
       "zeilen": [
-        "Die 13. AHV-Rente geht an die Krankenkasse"
+        "Strom ist immer dann teuer, wenn man ihn braucht"
       ],
-      "warum": "eine These zum unverhofften Geldsegen, der niemand widersprechen kann, weil die Prämienrechnung schon im Briefkasten liegt",
+      "warum": "die Dunkelflaute als These, der niemand widersprechen kann, weil die Rechnung sie bestätigt",
       "bild": "vorschlag-1.jpg"
     },
     {
       "vorlage": "abzweigung",
       "name": "Left Exit 12 Off Ramp",
       "zeilen": [
-        "Gedächtnislücken",
-        "Dem Senat antworten",
-        "Jensen Huang"
+        "Texas kaufen",
+        "Steuern zahlen",
+        "Elon Musk"
       ],
-      "warum": "der Nvidia-Chef reisst im Hearing in letzter Sekunde das Steuer herum, weg von der geraden Antwort",
+      "warum": "der Milliardär reisst das Steuer herum, sobald der gewöhnliche Weg in Sicht kommt",
       "bild": "vorschlag-2.jpg"
     },
     {
       "vorlage": "doge",
       "name": "Buff Doge vs. Cheems",
       "zeilen": [
-        "Schmutzli 1950",
-        "Steckt Kinder in den Sack",
-        "Schmutzli 2026",
-        "Verteilt Mandarinen, bittet um Feedback"
+        "Krypto 2021",
+        "Banken sind überflüssig",
+        "Krypto 2026",
+        "Hilfe, die KI kann rechnen"
       ],
-      "warum": "der gezähmte Schmutzli ist wörtlich das starke Früher gegen das jämmerliche Heute",
+      "warum": "das behauptete Früher der unknackbaren Zukunft gegen das zitternde Heute",
       "bild": "vorschlag-3.jpg"
     },
     {
       "vorlage": "winnie",
       "name": "Tuxedo Winnie The Pooh",
       "zeilen": [
-        "Vier Tage lang nett sein",
-        "Charmeoffensive von Thomas Aeschi"
+        "Kandidat schmeisst hin",
+        "SVP ergänzt ihr Zweierticket"
       ],
-      "warum": "dieselbe Sache zweimal, und der vornehme Begriff für das befristete Nettsein vor der Bundesratswahl ist die Pointe",
+      "warum": "derselbe Graber-Rückzug, einmal schlicht und einmal in Parteisprache",
       "bild": "vorschlag-4.jpg"
     }
   ]
