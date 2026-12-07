@@ -1,51 +1,61 @@
 {
-  "stand": "2026-12-06T17:00:32+01:00",
-  "lauf": "1700",
+  "stand": "2026-12-07T08:02:26+01:00",
+  "lauf": "0802",
   "fotos": [
     {
-      "id": "1700-1",
-      "titel": "Nach Graber-Rückzug – «Bundesratswahl entwickelt sich für SVP zum Fiasko»",
-      "was": "SVP-Spitze vor den Medien nach Grabers Rückzug aus dem Bundesratsrennen",
-      "richtung": "Mechanik: Umetikettieren derselben Handlung. Achse: Die Partei, die bei anderen stets strenge Auslese fordert, gegen die eigene Kandidatensuche drei Tage vor der Wahl.",
+      "id": "0802-1",
+      "titel": "Dieses Video beendet Michael Grabers Bundesrats-Kandidatur",
+      "was": "Michael Graber vor Mikrofonen im Bundeshaus beim Rückzug seiner Kandidatur",
+      "richtung": "Mechanik: Umetikettieren derselben Handlung. Achse: Durchsetzungskraft als Wahlargument im Bundeshaus gegen Durchsetzungskraft am Familienfest als Karriereende.",
       "grund": "breit",
       "raum": "schweiz",
-      "quelle": "SRF",
+      "quelle": "20 Minuten",
       "auch_bei": [
-        "NZZ"
+        "SRF"
       ],
-      "artikel": "https://www.srf.ch/news/schweiz/nach-graber-rueckzug-bundesratswahl-entwickelt-sich-fuer-svp-zum-fiasko",
-      "bild": "https://www.srf.ch/static/cms/images/branded_srf_news/19b651.jpg",
-      "zeit": "2026-12-06T14:41+01:00"
+      "artikel": "https://www.20min.ch/video/streit-mit-schwager-dieses-video-beendete-michael-grabers-bundesrats-kandidatur-103679998",
+      "bild": "https://image.20min.ch/2026/12/06/9d9e5d27-bdcd-42d2-b02b-803d709fc9ee.jpg?s=12f988795c9e837c1c6d7ea673b39571",
+      "zeit": "2026-12-06T13:42+01:00"
     },
     {
-      "id": "1700-2",
-      "titel": "Künstliche Intelligenz – Motorisierte Möbel als Hilfsmittel der Zukunft",
-      "was": "Forschende der ETH Lausanne neben einem selbstfahrenden Möbelstück im Labor",
-      "richtung": "Mechanik: Grössenordnung an etwas Unpassendem messen. Achse: Spitzenforschung mit künstlicher Intelligenz gegen den banalen Alltagsnutzen eines Stuhls, der von selbst kommt.",
+      "id": "0802-2",
+      "titel": "Krieg in der Ukraine – Russland-Reise von Ex-Nationalratspräsident abgesagt",
+      "was": "Ex-Nationalratspräsident Page im Anzug, staatsmännisch posierend vor Schweizer Fahne",
+      "richtung": "Mechanik: Rollenrede aus Sicht des Abgebildeten. Achse: Neutralität als Reisegrund gegen eine Einladung, die von einer Kriegspartei kommt.",
       "grund": "breit",
       "raum": "schweiz",
       "quelle": "SRF",
       "auch_bei": [
+        "NZZ",
         "taz"
       ],
-      "artikel": "https://www.srf.ch/news/dialog/kuenstliche-intelligenz-motorisierte-moebel-als-hilfsmittel-der-zukunft",
-      "bild": "https://www.srf.ch/static/cms/images/branded_srf_news/d2436a.jpg",
-      "zeit": "2026-12-06T16:16+01:00"
+      "artikel": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-russland-reise-von-ex-nationalratspraesident-abgesagt",
+      "bild": "https://www.srf.ch/static/cms/images/branded_srf_news/0d94b6.jpg",
+      "zeit": "2026-12-07T06:08+01:00"
     },
     {
-      "id": "1700-3",
-      "titel": "Kardashian mischt Boxengasse auf – und landet im Hamilton-Cockpit",
-      "was": "Kim Kardashian sitzt in der Boxengasse im Ferrari von Lewis Hamilton",
-      "richtung": "Mechanik: Rollenrede aus Sicht der Abgebildeten. Achse: Prominenz, die überall Zutritt bekommt, gegen einen Arbeitsplatz, für den andere ein Leben lang trainieren.",
+      "id": "0802-3",
+      "titel": "Wetter in Versliform – Der Samichlaus zu Besuch auf dem Meteo-Dach",
+      "was": "Samichlaus mit Bart und Stab auf dem SRF-Meteo-Dach",
+      "richtung": "Mechanik: Grössenordnung an etwas Unpassendem messen. Achse: gereimte Prognose eines Mannes im Kostüm gegen die Treffsicherheit ernst gemeinter Prognosen aus Bundesbern.",
       "grund": "memetauglich",
       "raum": "",
-      "quelle": "20 Minuten",
+      "quelle": "SRF",
       "auch_bei": [],
-      "artikel": "https://www.20min.ch/story/gp-abu-dhabi-kardashian-mischt-boxengasse-auf-und-landet-im-hamilton-cockpit-103680188",
-      "bild": "https://image.20min.ch/2026/12/06/b16712c9-2460-4260-a216-dae508101a7d.jpg?s=353739441cada91de65a10d033b97f73",
-      "zeit": "2026-12-06T16:45+01:00"
+      "artikel": "https://www.srf.ch/meteo/meteo-stories/wetter-in-versliform-der-samichlaus-zu-besuch-auf-dem-meteo-dach",
+      "bild": "https://www.srf.ch/static/cms/images/branded_srf_meteo/f1358f.jpg",
+      "zeit": "2026-12-06T20:49+01:00"
     }
   ],
-  "erwartet": [],
+  "erwartet": [
+    {
+      "wann": "heute ab 11:15",
+      "was": "SVP-Fraktion tritt nach der Sitzung zum ergänzten Bundesratsticket vor die Kameras"
+    },
+    {
+      "wann": "heute im Lauf des Tages",
+      "was": "Nationalratssaal während der Monsterdebatte zu den Bilateralen III, müde Gesichter und Rednerpult"
+    }
+  ],
   "hinweis": ""
 }
