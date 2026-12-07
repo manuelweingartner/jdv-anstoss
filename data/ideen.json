@@ -4,6 +4,51 @@
   "fertig": true,
   "ideen": [
     {
+      "id": "2026-12-07-0757-01",
+      "typ": "politisch-aktuell",
+      "stichwort": "US-Militär ist am Absturz des eigenen Kampfjets über der Strasse von Hormus selbst schuld, Gegner auf Augenhöhe",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Am Absturz ihres Kampfjets über der Strasse von Hormus sind die USA selbst schuld, sagt das US-Militär. Endlich ein Gegner auf Augenhöhe.",
+      "jury": {
+        "anker": true,
+        "neu": true,
+        "witz": true
+      }
+    },
+    {
+      "id": "2026-12-07-0757-05",
+      "typ": "politisch-aktuell",
+      "stichwort": "Kanton Zürich entschädigt ehemalige Verdingkinder, das lange Warten des Staates als vernünftige Sparsamkeit ernst genommen",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "steil",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Zürich entschädigt jetzt ehemalige Verdingkinder, die noch leben. Verständlich, dass man so lange gewartet hat, früher wären es ja viel mehr gewesen.",
+      "jury": {
+        "anker": true,
+        "neu": true,
+        "witz": true
+      }
+    },
+    {
+      "id": "2026-12-07-0757-06",
+      "typ": "politisch-aktuell",
+      "stichwort": "Elon Musk will Texas kaufen, die bürgerliche Angst vor Enteignung ernst genommen",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Habe Angst vor Enteignungen. Zum Glück will Elon Musk Texas nur kaufen.",
+      "jury": {
+        "anker": true,
+        "neu": true,
+        "witz": false
+      }
+    },
+    {
       "id": "2026-12-07-0757-07",
       "typ": "politisch-aktuell",
       "stichwort": "Neid auf den Picasso im Genfer Zollfreilager: klimatisiert, bewacht, steuerfrei",
@@ -11,7 +56,12 @@
       "schaerfe": "mittel",
       "haltbarkeit": "evergreen",
       "format": "frei",
-      "text": "Einmal so wohnen wie ein Picasso im Genfer Zollfreilager: klimatisiert, bewacht, steuerfrei."
+      "text": "Einmal so wohnen wie ein Picasso im Genfer Zollfreilager: klimatisiert, bewacht, steuerfrei.",
+      "jury": {
+        "witz": true,
+        "anker": true,
+        "neu": true
+      }
     },
     {
       "id": "2026-12-07-0757-08",
@@ -21,47 +71,12 @@
       "schaerfe": "mittel",
       "haltbarkeit": "evergreen",
       "format": "frei",
-      "text": "Wieso heisst es eigentlich Teilzeit, wenn nach dem Büro die zweite Schicht mit Kochen, Waschen und Hausaufgaben beginnt? Frage für den Arbeitgeberverband."
-    },
-    {
-      "id": "2026-12-07-0757-09",
-      "typ": "politisch-aktuell",
-      "stichwort": "Rüstungsaktien gelten als nachhaltige Anlage, Krieg ist erneuerbar",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "steil",
-      "haltbarkeit": "evergreen",
-      "format": 3,
-      "text": "Rüstungsaktien gelten bei Banken neuerdings als nachhaltige Anlage. Stimmt schon, Krieg ist erneuerbar."
-    },
-    {
-      "id": "2026-12-07-0757-10",
-      "typ": "politisch-aktuell",
-      "stichwort": "Mietkaution: Mieter*innen hinterlegen für das Parkett, Vermieter*innen nichts für die Heizung",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "breit",
-      "haltbarkeit": "evergreen",
-      "format": 1,
-      "text": "Mieter*innen hinterlegen drei Monatsmieten Kaution, falls ein Parkett verkratzt. Vermieter*innen hinterlegen nichts, falls die Heizung im Januar ausfällt."
-    },
-    {
-      "id": "2026-12-07-0757-11",
-      "typ": "schnittmenge",
-      "stichwort": "Gesetzesbruch: Mensch wird bestraft, beim Konzern wird das Gesetz angepasst",
-      "plattform": "Instagram + Threads",
-      "schaerfe": "mittel",
-      "haltbarkeit": "evergreen",
-      "format": 1,
-      "text": "Bricht ein Mensch Gesetze, wird er bestraft. Bricht sie ein Konzern, werden sie angepasst."
-    },
-    {
-      "id": "2026-12-07-0757-12",
-      "typ": "politisch-aktuell",
-      "stichwort": "Bewertungsanfragen nach jedem Paket und Flughafen-WC, nur die Hausverwaltung fragt nach der Mieterhöhung nie",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "breit",
-      "haltbarkeit": "evergreen",
-      "format": 16,
-      "text": "Jedes Paket, jede Hotline und jedes Flughafen-WC bittet danach um eine Bewertung. Die Hausverwaltung hat nach der Mieterhöhung noch nie gefragt, wie es war."
+      "text": "Wieso heisst es eigentlich Teilzeit, wenn nach dem Büro die zweite Schicht mit Kochen, Waschen und Hausaufgaben beginnt? Frage für den Arbeitgeberverband.",
+      "jury": {
+        "witz": false,
+        "anker": true,
+        "neu": true
+      }
     },
     {
       "id": "2026-12-07-0757-21",
@@ -71,7 +86,12 @@
       "schaerfe": "breit",
       "haltbarkeit": "tagesgebunden",
       "format": "frei",
-      "text": "Die USA geben zu, für den Absturz ihres Kampfjets über der Strasse von Hormus selbst verantwortlich zu sein. Endlich ein Gegner auf Augenhöhe."
+      "text": "Die USA geben zu, für den Absturz ihres Kampfjets über der Strasse von Hormus selbst verantwortlich zu sein. Endlich ein Gegner auf Augenhöhe.",
+      "jury": {
+        "anker": true,
+        "witz": true,
+        "neu": true
+      }
     },
     {
       "id": "2026-12-07-0757-22",
@@ -81,17 +101,12 @@
       "schaerfe": "mittel",
       "haltbarkeit": "tagesgebunden",
       "format": "frei",
-      "text": "Wie soll die SVP nach Grabers Rückzug bis Mittwoch eine Fachkraft für den Bundesrat finden, ganz ohne Zuwanderung?"
-    },
-    {
-      "id": "2026-12-07-0757-23",
-      "typ": "politisch-aktuell",
-      "stichwort": "Europas Konservative blockieren das Ethikgremium im EU-Parlament, beim Arbeiten zuschauen",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "steil",
-      "haltbarkeit": "tagesgebunden",
-      "format": "frei",
-      "text": "Europas Konservative blockieren im EU-Parlament das Ethikgremium. Wer lässt sich schon beim Arbeiten zuschauen?"
+      "text": "Wie soll die SVP nach Grabers Rückzug bis Mittwoch eine Fachkraft für den Bundesrat finden, ganz ohne Zuwanderung?",
+      "jury": {
+        "anker": true,
+        "witz": true,
+        "neu": false
+      }
     },
     {
       "id": "2026-12-07-0757-24",
@@ -101,7 +116,42 @@
       "schaerfe": "mittel",
       "haltbarkeit": "tagesgebunden",
       "format": "frei",
-      "text": "Ungarn streitet über ein Moratorium für Schiefergas, das es dort gar nicht gibt. Seh ich das richtig, die haben uns das Burkaverbot abgeschaut?"
+      "text": "Ungarn streitet über ein Moratorium für Schiefergas, das es dort gar nicht gibt. Seh ich das richtig, die haben uns das Burkaverbot abgeschaut?",
+      "jury": {
+        "witz": true,
+        "anker": true,
+        "neu": true
+      }
+    },
+    {
+      "id": "2026-12-07-0757-25",
+      "typ": "politisch-aktuell",
+      "stichwort": "Musk will Texas kaufen, der Angst vor Einwanderern zugestimmt",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "steil",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Elon Musk will Texas kaufen. Stimmt, diese Einwanderer aus Afrika nehmen sich einfach alles.",
+      "jury": {
+        "witz": true,
+        "anker": true,
+        "neu": true
+      }
+    },
+    {
+      "id": "2026-12-07-0757-30",
+      "typ": "politisch-aktuell",
+      "stichwort": "Blutspenden gibt ein Sandwich, Blutvergiessen eine Dividende",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "steil",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Fürs Blutspenden gibt es in der Schweiz ein Sandwich und einen Sirup, fürs Blutvergiessen eine Dividende. Quartalsweise.",
+      "jury": {
+        "anker": true,
+        "neu": false,
+        "witz": true
+      }
     }
   ]
 }
