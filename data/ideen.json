@@ -1,127 +1,27 @@
 {
-  "datum": "2026-12-06",
-  "hinweis": "2 Ideen aussortiert und nicht ersetzt, Liste hat 8 statt 10.",
-  "fertig": true,
+  "datum": "2026-12-07",
+  "hinweis": "2 von 10 da, der Rest lädt noch.",
+  "fertig": false,
   "ideen": [
     {
-      "id": "2026-12-06-0757-01",
+      "id": "2026-12-07-0757-11",
+      "typ": "schnittmenge",
+      "stichwort": "Gesetzesbruch: Mensch wird bestraft, beim Konzern wird das Gesetz angepasst",
+      "plattform": "Instagram + Threads",
+      "schaerfe": "mittel",
+      "haltbarkeit": "evergreen",
+      "format": 1,
+      "text": "Bricht ein Mensch Gesetze, wird er bestraft. Bricht sie ein Konzern, werden sie angepasst."
+    },
+    {
+      "id": "2026-12-07-0757-12",
       "typ": "politisch-aktuell",
-      "stichwort": "Start-up packt die Zahnarztpraxis in den Rollkoffer, bisher flog die Schweiz mit dem Rollkoffer zum Zahnarzt nach Budapest",
+      "stichwort": "Bewertungsanfragen nach jedem Paket und Flughafen-WC, nur die Hausverwaltung fragt nach der Mieterhöhung nie",
       "plattform": "Threads + Bluesky",
       "schaerfe": "breit",
-      "haltbarkeit": "tagesgebunden",
+      "haltbarkeit": "evergreen",
       "format": 16,
-      "text": "Ein Solothurner Start-up packt die Zahnarztpraxis in den Rollkoffer. Bisher packte die Schweiz den Rollkoffer und flog zur Zahnarztpraxis nach Budapest.",
-      "jury": {
-        "anker": true,
-        "witz": true,
-        "neu": true
-      }
-    },
-    {
-      "id": "2026-12-06-0757-02",
-      "typ": "politisch-aktuell",
-      "stichwort": "CIA-Chef: Putin erst im Frühjahr offen für Diplomatie, Frieden als Saisonware",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "mittel",
-      "haltbarkeit": "tagesgebunden",
-      "format": "frei",
-      "text": "Laut CIA ist Putin erst im Frühjahr offen für Diplomatie. Frieden: Saisonware, wie Spargel.",
-      "jury": {
-        "anker": true,
-        "witz": true,
-        "neu": true
-      }
-    },
-    {
-      "id": "2026-12-06-0757-03",
-      "typ": "politisch-aktuell",
-      "stichwort": "Schmutzli gezähmt, weil er Kindern Angst machte, rhetorische Frage zur Bundesratswahl mit Aeschi",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "steil",
-      "haltbarkeit": "tagesgebunden",
-      "format": "frei",
-      "text": "Seh ich das richtig, den Schmutzli hat die Schweiz gezähmt, weil er Kindern Angst machte, aber Thomas Aeschi darf am Mittwoch in den Bundesrat?",
-      "jury": {
-        "witz": true,
-        "anker": true,
-        "neu": false
-      }
-    },
-    {
-      "id": "2026-12-06-0757-04",
-      "typ": "politisch-aktuell",
-      "stichwort": "UBS streitet mit den USA über mögliche Nazi-Konten, der Bank zugestimmt: nach achtzig Jahren schwer zu finden, das überzogene Lohnkonto findet sie in zwei Tagen",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "mittel",
-      "haltbarkeit": "tagesgebunden",
-      "format": "frei",
-      "text": "Stimmt, nach achtzig Jahren sind Nazi-Konten für die UBS schwer zu finden. Ein überzogenes Lohnkonto findet sie in zwei Tagen.",
-      "jury": {
-        "anker": true,
-        "witz": true,
-        "neu": false
-      }
-    },
-    {
-      "id": "2026-12-06-0757-05",
-      "typ": "politisch-aktuell",
-      "stichwort": "Aeschis Charmeoffensive vor der Bundesratswahl, naiver Vorschlag: wöchentlich wählen",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "breit",
-      "haltbarkeit": "tagesgebunden",
-      "format": "frei",
-      "text": "Vielleicht sollten wir wöchentlich Bundesräte wählen. Thomas Aeschi entschuldigt sich gerade für alles.",
-      "jury": {
-        "anker": true,
-        "witz": false,
-        "neu": true
-      }
-    },
-    {
-      "id": "2026-12-06-0757-12",
-      "typ": "politisch-aktuell",
-      "stichwort": "Handyabo kündigen nur per Einschreiben, Pariser Klimaabkommen per Filzstift",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "mittel",
-      "haltbarkeit": "evergreen",
-      "format": "frei",
-      "text": "Wieso lässt sich ein Handyabo nur per Einschreiben auf Ende Jahr kündigen, das Pariser Klimaabkommen aber mit einem Filzstift? Frage für Sunrise.",
-      "jury": {
-        "anker": true,
-        "witz": true,
-        "neu": false
-      }
-    },
-    {
-      "id": "2026-12-06-0757-23",
-      "typ": "politisch-aktuell",
-      "stichwort": "Schmutzli ist nur noch Dekoration, das Wegtragen im Sack hat das Migrationsamt übernommen",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "steil",
-      "haltbarkeit": "tagesgebunden",
-      "format": "frei",
-      "text": "Der Schmutzli ist laut SRF heute nur noch Dekoration. Unartige in den Sack stecken und fortbringen macht in der Schweiz inzwischen das Migrationsamt.",
-      "jury": {
-        "anker": true,
-        "witz": true,
-        "neu": true
-      }
-    },
-    {
-      "id": "2026-12-06-0757-29",
-      "typ": "politisch-aktuell",
-      "stichwort": "Wegzugsdrohung der Reichen bei jeder Steuer als Geiselverhandlung",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "steil",
-      "haltbarkeit": "evergreen",
-      "format": "frei",
-      "text": "Reiche drohen bei jeder Steuer mit Wegzug. So verhandelt sonst nur, wer Geiseln hat.",
-      "jury": {
-        "witz": true,
-        "anker": false,
-        "neu": true
-      }
+      "text": "Jedes Paket, jede Hotline und jedes Flughafen-WC bittet danach um eine Bewertung. Die Hausverwaltung hat nach der Mieterhöhung noch nie gefragt, wie es war."
     }
   ]
 }
