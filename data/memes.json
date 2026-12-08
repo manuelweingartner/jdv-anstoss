@@ -1,46 +1,46 @@
 {
-  "stand": "2026-12-07T08:03:19+01:00",
+  "stand": "2026-12-08T08:01:42+01:00",
   "vorschlaege": [
     {
       "vorlage": "schild",
       "name": "Change My Mind",
       "zeilen": [
-        "Strom ist immer dann teuer, wenn man ihn braucht"
+        "23 Stunden Börse braucht niemand"
       ],
-      "warum": "die Dunkelflaute als These, der niemand widersprechen kann, weil die Rechnung sie bestätigt",
+      "warum": "die Wall Street erklärt eine These zum Fortschritt, der niemand ernsthaft widersprechen kann",
       "bild": "vorschlag-1.jpg"
     },
     {
       "vorlage": "abzweigung",
       "name": "Left Exit 12 Off Ramp",
       "zeilen": [
-        "Texas kaufen",
-        "Steuern zahlen",
-        "Elon Musk"
+        "Marco Chiesa nachnominieren",
+        "Ticket mit Michael Graber",
+        "SVP-Fraktion"
       ],
-      "warum": "der Milliardär reisst das Steuer herum, sobald der gewöhnliche Weg in Sicht kommt",
+      "warum": "die SVP reisst das Steuer kurz vor der Wahl herum, und das ist genau der Kurswechsel in letzter Sekunde",
       "bild": "vorschlag-2.jpg"
     },
     {
       "vorlage": "doge",
       "name": "Buff Doge vs. Cheems",
       "zeilen": [
-        "Krypto 2021",
-        "Banken sind überflüssig",
-        "Krypto 2026",
-        "Hilfe, die KI kann rechnen"
+        "Ponte San Michele 1889",
+        "trägt Züge und Autos",
+        "Italien 2026",
+        "zu viel Brücke für uns"
       ],
-      "warum": "das behauptete Früher der unknackbaren Zukunft gegen das zitternde Heute",
+      "warum": "eine 137-jährige Brücke wirkt stärker als der Staat, der sie aufgeben will",
       "bild": "vorschlag-3.jpg"
     },
     {
       "vorlage": "winnie",
       "name": "Tuxedo Winnie The Pooh",
       "zeilen": [
-        "Kandidat schmeisst hin",
-        "SVP ergänzt ihr Zweierticket"
+        "Europa erpressen",
+        "Shutdown-Verhandlungen"
       ],
-      "warum": "derselbe Graber-Rückzug, einmal schlicht und einmal in Parteisprache",
+      "warum": "Trump verkauft eine Erpressung als Haushaltspolitik, und genau dieser Euphemismus ist die Pointe",
       "bild": "vorschlag-4.jpg"
     }
   ]
