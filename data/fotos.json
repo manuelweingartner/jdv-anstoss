@@ -1,61 +1,55 @@
 {
-  "stand": "2026-12-07T17:00:28+01:00",
-  "lauf": "1700",
+  "stand": "2026-12-08T08:01:08+01:00",
+  "lauf": "0800",
   "fotos": [
     {
-      "id": "1700-1",
-      "titel": "Kaum nominiert – da muss Marco Chiesa schon zum ersten Hearing",
-      "was": "Marco Chiesa lächelnd im Bundeshaus, umringt von Mikrofonen und Kameras",
-      "richtung": "Mechanik: Umetikettieren derselben Handlung. Achse: dasselbe Hardliner-Programm, nur mit Tessiner Sonnenlächeln als Kompromiss und Schadensbegrenzung verkauft.",
+      "id": "0800-1",
+      "titel": "Bundesratswahl – Tessiner Chiesa auf dem SVP-Ticket – Romandie bleibt skeptisch",
+      "was": "Marco Chiesa lächelnd vor SVP-Fraktion, Blumenstrauss oder Händeschütteln im Bundeshaus",
+      "richtung": "Mechanik: Umetikettieren derselben Handlung. Achse: Ein Tessiner wird als Geschenk an die Lateinische Schweiz verkauft, während die Romandie gerade leer ausgegangen ist.",
       "grund": "breit",
       "raum": "schweiz",
-      "quelle": "20 Minuten",
+      "quelle": "SRF",
       "auch_bei": [
-        "NZZ",
-        "SRF"
+        "20 Minuten"
       ],
-      "artikel": "https://www.20min.ch/video/keine-zeit-fuer-interviews-kaum-nominiert-muss-marco-chiesa-schon-zum-ersten-hearing-eilen-103680946",
-      "bild": "https://image.20min.ch/2026/12/07/784286be-5ab9-4f99-83a3-1d4fbb18d0d5.jpg?s=980529c254364b8820927dc1d91e9780",
-      "zeit": "2026-12-07T14:15+01:00"
+      "artikel": "https://www.srf.ch/news/schweiz/bundesratswahl/bundesratswahl-tessiner-chiesa-auf-dem-svp-ticket-romandie-bleibt-skeptisch",
+      "bild": "https://www.srf.ch/static/cms/images/branded_srf_news/85d0ab4.jpg",
+      "zeit": "2026-12-08T05:47+01:00"
     },
     {
-      "id": "1700-2",
-      "titel": "Musks Pläne sind gescheitert: Tesla bricht die Fusionsgespräche mit SpaceX ab",
-      "was": "Elon Musk gestikulierend auf einer Bühne, Tesla- und SpaceX-Logo im Hintergrund",
-      "richtung": "Mechanik: Rollenrede aus Sicht des Abgebildeten. Achse: der Mann, der Mars und Weltpolitik neu ordnen will, findet nicht einmal mit sich selbst eine Einigung.",
+      "id": "0800-2",
+      "titel": "Streit um US-Haushalt – Trump droht bei Shutdown mit Truppenabzug aus Europa",
+      "was": "Trump am Rednerpult, erhobener Zeigefinger, ernste Miene, Flaggen im Hintergrund",
+      "richtung": "Mechanik: Grössenordnung an etwas Unpassendem messen. Achse: Die Sicherheit eines ganzen Kontinents wird zum Pfand in einem innenpolitischen Budgetstreit.",
       "grund": "breit",
       "raum": "weltweit",
-      "quelle": "NZZ",
+      "quelle": "SRF",
       "auch_bei": [
-        "SRF",
-        "taz"
+        "Tagesschau"
       ],
-      "artikel": "https://www.nzz.ch/wirtschaft/musks-plaene-sind-gescheitert-tesla-bricht-die-fusionsgespraeche-mit-spacex-ab-ld.10085451",
-      "bild": "https://img-msp-prod.nzz.ch/2026/11/24/5bbd2fde-97ae-4d9e-bd4a-12cfd5608f34.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=3731,3731,x1019,y0",
-      "zeit": "2026-12-07T15:43+01:00"
+      "artikel": "https://www.srf.ch/news/international/usa/streit-um-us-haushalt-trump-droht-bei-shutdown-mit-truppenabzug-aus-europa",
+      "bild": "https://www.srf.ch/static/cms/images/branded_srf_news/f46fbd4.jpg",
+      "zeit": "2026-12-08T05:14+01:00"
     },
     {
-      "id": "1700-3",
-      "titel": "358 Samichläuse trotzen eiskalter Limmat – für guten Zweck",
-      "was": "Hunderte verkleidete Samichläuse mit Bart steigen in die eiskalte Limmat",
-      "richtung": "Mechanik: wörtlich nehmen, was symbolisch gemeint ist. Achse: das Bundeshaus redet davon, bei den Bilateralen III ins kalte Wasser zu springen, die Samichläuse tun es wirklich.",
+      "id": "0800-3",
+      "titel": "Geklautes Migros-M: Greenpeace-Aktivisten outen sich",
+      "was": "Greenpeace-Aktivisten posieren mit dem riesigen orangen Migros-M",
+      "richtung": "Mechanik: wörtlich nehmen, was symbolisch gemeint ist. Achse: Konzernkritik als Protest gedacht, am Ende ein Trophäenfoto wie aus dem Ferienlager.",
       "grund": "memetauglich",
       "raum": "schweiz",
       "quelle": "20 Minuten",
       "auch_bei": [],
-      "artikel": "https://www.20min.ch/story/zuerich-358-samichlaeuse-trotzen-eiskalter-limmat-fuer-guten-zweck-103680734",
-      "bild": "https://image.20min.ch/2026/12/07/7ad4762a-6b8e-4528-8a3e-426e6d4fc3c4.jpg?s=da869d9b419d6897bdbc30d64b96a21b",
-      "zeit": "2026-12-07T16:30+01:00"
+      "artikel": "https://www.20min.ch/story/zuerich-geklautes-migros-m-greenpeace-aktivisten-outen-sich-103681229",
+      "bild": "https://image.20min.ch/2026/12/08/4850a372-72ad-4de1-a969-61c52275110b.jpg?s=b9f7db2dd4bc973c14d150491d27c035",
+      "zeit": "2026-12-08T07:50+01:00"
     }
   ],
   "erwartet": [
     {
-      "wann": "heute Abend",
-      "was": "Nachtsitzung des Nationalrats zu den Bilateralen III, müde Gesichter im vollen Saal"
-    },
-    {
-      "wann": "heute",
-      "was": "Marco Chiesa auf dem Weg zum ersten Fraktionshearing im Bundeshaus"
+      "wann": "heute im Lauf des Tages",
+      "was": "Ministerpräsidentenwahl im Landtag Magdeburg: Gratulationen oder versteinerte Gesichter nach den Wahlgängen, dazu Protes"
     }
   ],
   "hinweis": ""
