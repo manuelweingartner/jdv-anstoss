@@ -4,14 +4,34 @@
   "fertig": true,
   "ideen": [
     {
-      "id": "2026-12-08-0757-07",
+      "id": "2026-12-08-0757-02",
       "typ": "politisch-aktuell",
-      "stichwort": "Unbezahlte Praktika als Chancengleichheit gefeiert, bezahlen müssen die Eltern",
+      "stichwort": "Trump droht mit Truppenabzug aus Europa, falls der Kongress kein Budget beschliesst: Europa als Scheidungskind, das die Alimente selbst zahlt",
       "plattform": "Threads + Bluesky",
-      "schaerfe": "breit",
-      "haltbarkeit": "evergreen",
-      "format": 13,
-      "text": "Unbezahlte Praktika sind gelebte Chancengleichheit. Bewerben darf jede*r, zahlen muss Papa."
+      "schaerfe": "mittel",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Trump droht mit Truppenabzug aus Europa, falls der US-Kongress kein Budget hinkriegt. Europa ist jetzt das Scheidungskind, das die Alimente selbst bezahlt. In Kampfjets.",
+      "jury": {
+        "anker": true,
+        "witz": false,
+        "neu": true
+      }
+    },
+    {
+      "id": "2026-12-08-0757-06",
+      "typ": "politisch-aktuell",
+      "stichwort": "Parmelin unterzeichnet in London das Freihandelsabkommen mit Grossbritannien, die SVP-Angst vor fremden Richtern ernst genommen",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Parmelin unterzeichnet in London ein Freihandelsabkommen mit Grossbritannien. Darf man das, mit einem Land voller fremder Richter mit Perücke?",
+      "jury": {
+        "anker": true,
+        "witz": true,
+        "neu": true
+      }
     },
     {
       "id": "2026-12-08-0757-08",
@@ -21,57 +41,12 @@
       "schaerfe": "mittel",
       "haltbarkeit": "evergreen",
       "format": "frei",
-      "text": "Hier alle Konzernchefs, die nach einem Stellenabbau auf ihren Bonus verzichtet haben:\n-\n-\nDafür gab es im Townhall Gipfeli."
-    },
-    {
-      "id": "2026-12-08-0757-09",
-      "typ": "politisch-aktuell",
-      "stichwort": "Vier-Tage-Woche gilt als unbezahlbar, wer von Dividenden lebt, hat die Null-Tage-Woche geerbt",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "mittel",
-      "haltbarkeit": "evergreen",
-      "format": "frei",
-      "text": "Seh ich das richtig, die Vier-Tage-Woche können wir uns nicht leisten, aber wer von Dividenden lebt, hat seit drei Generationen die Null-Tage-Woche?"
-    },
-    {
-      "id": "2026-12-08-0757-10",
-      "typ": "politisch-aktuell",
-      "stichwort": "Tochter pflegt die Eltern und bekommt eine Lücke in der Pensionskasse, Sohn erbt das Haus und die FDP lobt die Leistung",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "steil",
-      "haltbarkeit": "evergreen",
-      "format": "frei",
-      "text": "Tochter pflegt jahrelang die Eltern, Pensionskasse so: Lücke. Sohn erbt das Haus, FDP so: Leistung muss sich wieder lohnen."
-    },
-    {
-      "id": "2026-12-08-0757-11",
-      "typ": "schnittmenge",
-      "stichwort": "Parlament verschärft Strafe für Velodiebstahl, Bankmanager, die eine Grossbank versenkt haben, dürfen ihren Bonus behalten",
-      "plattform": "Instagram + Threads + Bluesky",
-      "schaerfe": "mittel",
-      "haltbarkeit": "evergreen",
-      "format": 1,
-      "text": "Wer ein E-Bike klaut, wird härter bestraft. Wer eine Grossbank versenkt, behält den Bonus."
-    },
-    {
-      "id": "2026-12-08-0757-21",
-      "typ": "politisch-aktuell",
-      "stichwort": "Musk will Texas kaufen, gleiche Woche scheitert die Fusion von Tesla und SpaceX, weil er sich mit sich selbst nicht einigt",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "breit",
-      "haltbarkeit": "tagesgebunden",
-      "format": 18,
-      "text": "Elon Musk will Texas kaufen. Gleiche Woche einigt er sich nicht mit sich selbst über die Fusion von Tesla und SpaceX. Viel Glück, Texas."
-    },
-    {
-      "id": "2026-12-08-0757-22",
-      "typ": "politisch-aktuell",
-      "stichwort": "Grossbritannien verbietet Jugendlichen Social Media, leere Liste der Erwachsenen, die aus demselben Grund vom Netz müssen",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "steil",
-      "haltbarkeit": "tagesgebunden",
-      "format": "frei",
-      "text": "Grossbritannien verbietet Jugendlichen Social Media, zu ihrem Schutz. Hier alle Erwachsenen, die man aus demselben Grund vom Netz nimmt:\n-\n-\nNicht mal die, die damit Wahlen gewinnen."
+      "text": "Hier alle Konzernchefs, die nach einem Stellenabbau auf ihren Bonus verzichtet haben:\n-\n-\nDafür gab es im Townhall Gipfeli.",
+      "jury": {
+        "witz": true,
+        "anker": true,
+        "neu": true
+      }
     },
     {
       "id": "2026-12-08-0757-23",
@@ -81,7 +56,12 @@
       "schaerfe": "mittel",
       "haltbarkeit": "tagesgebunden",
       "format": "frei",
-      "text": "Trump droht bei einem Shutdown mit Truppenabzug aus Europa. Die Nato hat jetzt Ladenöffnungszeiten."
+      "text": "Trump droht bei einem Shutdown mit Truppenabzug aus Europa. Die Nato hat jetzt Ladenöffnungszeiten.",
+      "jury": {
+        "witz": true,
+        "anker": true,
+        "neu": false
+      }
     },
     {
       "id": "2026-12-08-0757-24",
@@ -91,7 +71,12 @@
       "schaerfe": "breit",
       "haltbarkeit": "tagesgebunden",
       "format": "frei",
-      "text": "Velodiebstahl wird härter bestraft, endlich nimmt das Parlament die Angst der Mieter*innen ernst. Gegen die Hausverwaltung hilft ja kein Abus-Schloss."
+      "text": "Velodiebstahl wird härter bestraft, endlich nimmt das Parlament die Angst der Mieter*innen ernst. Gegen die Hausverwaltung hilft ja kein Abus-Schloss.",
+      "jury": {
+        "witz": true,
+        "anker": true,
+        "neu": false
+      }
     },
     {
       "id": "2026-12-08-0757-25",
@@ -101,7 +86,72 @@
       "schaerfe": "mittel",
       "haltbarkeit": "tagesgebunden",
       "format": "frei",
-      "text": "Stimmt, Windkraft ist unzuverlässig, eine Woche Flaute und Europas Strompreise explodieren. Russland dagegen sabotiert in derselben Woche wieder Ostseekabel, auf den ist wenigstens Verlass."
+      "text": "Stimmt, Windkraft ist unzuverlässig, eine Woche Flaute und Europas Strompreise explodieren. Russland dagegen sabotiert in derselben Woche wieder Ostseekabel, auf den ist wenigstens Verlass.",
+      "jury": {
+        "witz": true,
+        "anker": true,
+        "neu": false
+      }
+    },
+    {
+      "id": "2026-12-08-0757-27",
+      "typ": "politisch-aktuell",
+      "stichwort": "Leere Liste der CEOs, die das Homeoffice abschaffen und danach selbst jeden Morgen im Grossraumbüro sitzen",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Hier alle CEOs, die das Homeoffice abgeschafft haben und seither selbst jeden Morgen im Grossraumbüro sitzen:\n-\n-",
+      "jury": {
+        "witz": false,
+        "anker": true,
+        "neu": true
+      }
+    },
+    {
+      "id": "2026-12-08-0757-28",
+      "typ": "politisch-aktuell",
+      "stichwort": "Wohnungsnot im Engadin, die Lehrerin pendelt aus dem Veltlin, die Chalets stehen mit Frostschutzheizung leer",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Engadin so: Wohnungsnot, die Lehrerin pendelt aus dem Veltlin. Die Chalets so: Rollläden unten, Heizung auf Frostschutz, bis Februar.",
+      "jury": {
+        "witz": false,
+        "anker": true,
+        "neu": true
+      }
+    },
+    {
+      "id": "2026-12-08-0757-30",
+      "typ": "politisch-aktuell",
+      "stichwort": "Frieden als humanitäre Katastrophe für die Portfolios am Paradeplatz",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "steil",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Frieden wäre für manche Portfolios am Paradeplatz eine humanitäre Katastrophe. Mit Gewinnwarnung.",
+      "jury": {
+        "anker": true,
+        "witz": true,
+        "neu": false
+      }
+    },
+    {
+      "id": "2026-12-08-0757-32",
+      "typ": "politisch-aktuell",
+      "stichwort": "Rückkehr ins Büro verordnet, leere Liste der Chefs, die selbst im Grossraumbüro sitzen",
+      "plattform": "Threads + Bluesky + Instagram",
+      "schaerfe": "breit",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Hier alle Chefs, die das Homeoffice gestrichen haben und selbst im Grossraumbüro sitzen:\n-\n-",
+      "jury": {
+        "witz": false,
+        "anker": true,
+        "neu": true
+      }
     }
   ]
 }
