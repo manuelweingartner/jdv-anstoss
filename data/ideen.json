@@ -1,8 +1,48 @@
 {
   "datum": "2026-12-08",
-  "hinweis": "1 von 10 da, der Rest lädt noch.",
+  "hinweis": "5 von 10 da, der Rest lädt noch.",
   "fertig": false,
   "ideen": [
+    {
+      "id": "2026-12-08-0757-07",
+      "typ": "politisch-aktuell",
+      "stichwort": "Unbezahlte Praktika als Chancengleichheit gefeiert, bezahlen müssen die Eltern",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "evergreen",
+      "format": 13,
+      "text": "Unbezahlte Praktika sind gelebte Chancengleichheit. Bewerben darf jede*r, zahlen muss Papa."
+    },
+    {
+      "id": "2026-12-08-0757-08",
+      "typ": "politisch-aktuell",
+      "stichwort": "Leere Liste der Konzernchefs, die nach einem Stellenabbau auf den Bonus verzichtet haben",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Hier alle Konzernchefs, die nach einem Stellenabbau auf ihren Bonus verzichtet haben:\n-\n-\nDafür gab es im Townhall Gipfeli."
+    },
+    {
+      "id": "2026-12-08-0757-09",
+      "typ": "politisch-aktuell",
+      "stichwort": "Vier-Tage-Woche gilt als unbezahlbar, wer von Dividenden lebt, hat die Null-Tage-Woche geerbt",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Seh ich das richtig, die Vier-Tage-Woche können wir uns nicht leisten, aber wer von Dividenden lebt, hat seit drei Generationen die Null-Tage-Woche?"
+    },
+    {
+      "id": "2026-12-08-0757-10",
+      "typ": "politisch-aktuell",
+      "stichwort": "Tochter pflegt die Eltern und bekommt eine Lücke in der Pensionskasse, Sohn erbt das Haus und die FDP lobt die Leistung",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "steil",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Tochter pflegt jahrelang die Eltern, Pensionskasse so: Lücke. Sohn erbt das Haus, FDP so: Leistung muss sich wieder lohnen."
+    },
     {
       "id": "2026-12-08-0757-11",
       "typ": "schnittmenge",
