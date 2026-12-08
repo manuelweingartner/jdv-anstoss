@@ -1,55 +1,59 @@
 {
-  "stand": "2026-12-08T08:01:08+01:00",
-  "lauf": "0800",
+  "stand": "2026-12-08T17:00:22+01:00",
+  "lauf": "1700",
   "fotos": [
     {
-      "id": "0800-1",
-      "titel": "Bundesratswahl – Tessiner Chiesa auf dem SVP-Ticket – Romandie bleibt skeptisch",
-      "was": "Marco Chiesa lächelnd vor SVP-Fraktion, Blumenstrauss oder Händeschütteln im Bundeshaus",
-      "richtung": "Mechanik: Umetikettieren derselben Handlung. Achse: Ein Tessiner wird als Geschenk an die Lateinische Schweiz verkauft, während die Romandie gerade leer ausgegangen ist.",
+      "id": "1700-1",
+      "titel": "Bundesratsersatzwahl – Nach Hearing-Marathon: Die Fraktionen nehmen Stellung",
+      "was": "Marco Chiesa lächelnd im Bundeshaus nach dem Hearing vor Mikrofonen",
+      "richtung": "Mechanik: Umetikettieren derselben Handlung. Achse: Ein Hearing gilt als strenge Prüfung, dabei hat die Partei nur in letzter Minute eine Lücke auf dem Ticket gestopft.",
       "grund": "breit",
       "raum": "schweiz",
       "quelle": "SRF",
       "auch_bei": [
-        "20 Minuten"
+        "NZZ"
       ],
-      "artikel": "https://www.srf.ch/news/schweiz/bundesratswahl/bundesratswahl-tessiner-chiesa-auf-dem-svp-ticket-romandie-bleibt-skeptisch",
-      "bild": "https://www.srf.ch/static/cms/images/branded_srf_news/85d0ab4.jpg",
-      "zeit": "2026-12-08T05:47+01:00"
+      "artikel": "https://www.srf.ch/news/schweiz/bundesratsersatzwahl-nach-hearing-marathon-die-fraktionen-nehmen-stellung",
+      "bild": "https://www.srf.ch/static/cms/images/branded_srf_news/72da3c.jpg",
+      "zeit": "2026-12-08T16:56+01:00"
     },
     {
-      "id": "0800-2",
-      "titel": "Streit um US-Haushalt – Trump droht bei Shutdown mit Truppenabzug aus Europa",
-      "was": "Trump am Rednerpult, erhobener Zeigefinger, ernste Miene, Flaggen im Hintergrund",
-      "richtung": "Mechanik: Grössenordnung an etwas Unpassendem messen. Achse: Die Sicherheit eines ganzen Kontinents wird zum Pfand in einem innenpolitischen Budgetstreit.",
+      "id": "1700-2",
+      "titel": "Sachsen-Anhalt: Turbulente Wahl von Ulrich Siegmund – das waren die chaotischsten Szenen im Landtag",
+      "was": "Siegmund beim Amtseid im Landtag, Tumult auf der Zuschauertribüne",
+      "richtung": "Mechanik: wörtlich nehmen, was symbolisch gemeint ist. Achse: Ein feierlicher Eid auf die Verfassung, abgelegt von jemandem, den der Verfassungsschutz beobachtet.",
       "grund": "breit",
-      "raum": "weltweit",
-      "quelle": "SRF",
+      "raum": "",
+      "quelle": "Spiegel",
       "auch_bei": [
-        "Tagesschau"
+        "20 Minuten",
+        "NZZ",
+        "SRF",
+        "Tagesschau",
+        "taz"
       ],
-      "artikel": "https://www.srf.ch/news/international/usa/streit-um-us-haushalt-trump-droht-bei-shutdown-mit-truppenabzug-aus-europa",
-      "bild": "https://www.srf.ch/static/cms/images/branded_srf_news/f46fbd4.jpg",
-      "zeit": "2026-12-08T05:14+01:00"
+      "artikel": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-turbulente-wahl-von-ulrich-siegmund-das-waren-die-chaotischsten-szenen-im-landtag-a-f54b8dbe-2478-45d2-8d90-83bbef07025b#ref=rss",
+      "bild": "https://cdn.prod.www.spiegel.de/images/6cff3331-9059-4b72-9dd2-d92a5daa0b32_w520_r2.08_fpx64.01_fpy49.98.jpg",
+      "zeit": "2026-12-08T16:03+01:00"
     },
     {
-      "id": "0800-3",
-      "titel": "Geklautes Migros-M: Greenpeace-Aktivisten outen sich",
-      "was": "Greenpeace-Aktivisten posieren mit dem riesigen orangen Migros-M",
-      "richtung": "Mechanik: wörtlich nehmen, was symbolisch gemeint ist. Achse: Konzernkritik als Protest gedacht, am Ende ein Trophäenfoto wie aus dem Ferienlager.",
+      "id": "1700-3",
+      "titel": "Kometenhafte Karriere – Der Schweizer Raumfahrt-Pionier Thomas Zurbuchen zieht weiter",
+      "was": "Thomas Zurbuchen vor einer Blue-Origin-Rakete oder im Raumfahrtkontrollraum",
+      "richtung": "Mechanik: Grössenordnung an etwas Unpassendem messen. Achse: Öffentlich finanzierte Forschung von NASA und ETH landet am Ende im Raketenhobby eines Milliardärs.",
       "grund": "memetauglich",
       "raum": "schweiz",
-      "quelle": "20 Minuten",
+      "quelle": "SRF",
       "auch_bei": [],
-      "artikel": "https://www.20min.ch/story/zuerich-geklautes-migros-m-greenpeace-aktivisten-outen-sich-103681229",
-      "bild": "https://image.20min.ch/2026/12/08/4850a372-72ad-4de1-a969-61c52275110b.jpg?s=b9f7db2dd4bc973c14d150491d27c035",
-      "zeit": "2026-12-08T07:50+01:00"
+      "artikel": "https://www.srf.ch/wissen/weltraum/kometenhafte-karriere-der-schweizer-raumfahrt-pionier-thomas-zurbuchen-zieht-weiter",
+      "bild": "https://www.srf.ch/static/cms/images/branded_srf/ad4de9.jpg",
+      "zeit": "2026-12-08T12:37+01:00"
     }
   ],
   "erwartet": [
     {
-      "wann": "heute im Lauf des Tages",
-      "was": "Ministerpräsidentenwahl im Landtag Magdeburg: Gratulationen oder versteinerte Gesichter nach den Wahlgängen, dazu Protes"
+      "wann": "heute Abend",
+      "was": "Fraktionen verkünden nach den Hearings ihre Haltung zum SVP-Ticket"
     }
   ],
   "hinweis": ""
