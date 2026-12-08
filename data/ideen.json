@@ -1,6 +1,6 @@
 {
   "datum": "2026-12-08",
-  "hinweis": "5 von 10 da, der Rest lädt noch.",
+  "hinweis": "8 von 10 da, der Rest lädt noch.",
   "fertig": false,
   "ideen": [
     {
@@ -52,6 +52,36 @@
       "haltbarkeit": "evergreen",
       "format": 1,
       "text": "Wer ein E-Bike klaut, wird härter bestraft. Wer eine Grossbank versenkt, behält den Bonus."
+    },
+    {
+      "id": "2026-12-08-0757-24",
+      "typ": "politisch-aktuell",
+      "stichwort": "Parlament verschärft die Strafe für Velodiebstahl, die Angst der Mieter*innen vor Diebstahl ernst genommen, bis das Abus-Schloss bei der Hausverwaltung versagt",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Velodiebstahl wird härter bestraft, endlich nimmt das Parlament die Angst der Mieter*innen ernst. Gegen die Hausverwaltung hilft ja kein Abus-Schloss."
+    },
+    {
+      "id": "2026-12-08-0757-25",
+      "typ": "politisch-aktuell",
+      "stichwort": "Dunkelflaute treibt Europas Strompreise, gleiche Woche sabotiert Russland Ostseekabel: dem Stammtisch zugestimmt, dass Windkraft unzuverlässig ist und Russland verlässlich",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Stimmt, Windkraft ist unzuverlässig, eine Woche Flaute und Europas Strompreise explodieren. Russland dagegen sabotiert in derselben Woche wieder Ostseekabel, auf den ist wenigstens Verlass."
+    },
+    {
+      "id": "2026-12-08-0757-26",
+      "typ": "politisch-aktuell",
+      "stichwort": "Parmelin unterzeichnet in London ein Freihandelsabkommen, gespielte Ratlosigkeit, warum dasselbe mit Brüssel Unterwerfung hiesse",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "steil",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Freihandel mit London unterschrieben. Seh ich das richtig, mit Brüssel hiesse dasselbe Unterwerfung?"
     }
   ]
 }
