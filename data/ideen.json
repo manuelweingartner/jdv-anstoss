@@ -1,8 +1,23 @@
 {
   "datum": "2026-12-08",
-  "hinweis": "10 Vorschläge, Dubletten-Check läuft noch.",
+  "hinweis": "1 Idee aussortiert und nicht ersetzt, Liste hat 9 statt 10.",
   "fertig": true,
   "ideen": [
+    {
+      "id": "2026-12-08-0757-01",
+      "typ": "politisch-aktuell",
+      "stichwort": "Fusion von Tesla und SpaceX geplatzt, gleiche Woche will Musk Texas kaufen: er wird sich mit sich selbst nicht einig, aber ein Bundesstaat liegt drin",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "tagesgebunden",
+      "format": 18,
+      "text": "Elon Musk kann Tesla und SpaceX nicht fusionieren, weil er sich mit sich selbst nicht einig wird. Gleiche Woche will er Texas kaufen. Am Stück.",
+      "jury": {
+        "anker": true,
+        "witz": false,
+        "neu": false
+      }
+    },
     {
       "id": "2026-12-08-0757-02",
       "typ": "politisch-aktuell",
@@ -19,6 +34,21 @@
       }
     },
     {
+      "id": "2026-12-08-0757-03",
+      "typ": "politisch-aktuell",
+      "stichwort": "Grossbritannien sperrt Social Media für Jugendliche, rhetorische Frage nach dem Verbot für Andreas Glarner",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "steil",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Grossbritannien sperrt Social Media für Jugendliche. Wann endlich für Andreas Glarner?",
+      "jury": {
+        "anker": true,
+        "witz": false,
+        "neu": false
+      }
+    },
+    {
       "id": "2026-12-08-0757-06",
       "typ": "politisch-aktuell",
       "stichwort": "Parmelin unterzeichnet in London das Freihandelsabkommen mit Grossbritannien, die SVP-Angst vor fremden Richtern ernst genommen",
@@ -31,36 +61,6 @@
         "anker": true,
         "witz": true,
         "neu": true
-      }
-    },
-    {
-      "id": "2026-12-08-0757-08",
-      "typ": "politisch-aktuell",
-      "stichwort": "Leere Liste der Konzernchefs, die nach einem Stellenabbau auf den Bonus verzichtet haben",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "mittel",
-      "haltbarkeit": "evergreen",
-      "format": "frei",
-      "text": "Hier alle Konzernchefs, die nach einem Stellenabbau auf ihren Bonus verzichtet haben:\n-\n-\nDafür gab es im Townhall Gipfeli.",
-      "jury": {
-        "witz": true,
-        "anker": true,
-        "neu": true
-      }
-    },
-    {
-      "id": "2026-12-08-0757-23",
-      "typ": "politisch-aktuell",
-      "stichwort": "Trump droht bei einem Shutdown mit Truppenabzug aus Europa, die Nato mit Ladenöffnungszeiten",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "mittel",
-      "haltbarkeit": "tagesgebunden",
-      "format": "frei",
-      "text": "Trump droht bei einem Shutdown mit Truppenabzug aus Europa. Die Nato hat jetzt Ladenöffnungszeiten.",
-      "jury": {
-        "witz": true,
-        "anker": true,
-        "neu": false
       }
     },
     {
@@ -136,21 +136,6 @@
         "anker": true,
         "witz": true,
         "neu": false
-      }
-    },
-    {
-      "id": "2026-12-08-0757-32",
-      "typ": "politisch-aktuell",
-      "stichwort": "Rückkehr ins Büro verordnet, leere Liste der Chefs, die selbst im Grossraumbüro sitzen",
-      "plattform": "Threads + Bluesky + Instagram",
-      "schaerfe": "breit",
-      "haltbarkeit": "evergreen",
-      "format": "frei",
-      "text": "Hier alle Chefs, die das Homeoffice gestrichen haben und selbst im Grossraumbüro sitzen:\n-\n-",
-      "jury": {
-        "witz": false,
-        "anker": true,
-        "neu": true
       }
     }
   ]
