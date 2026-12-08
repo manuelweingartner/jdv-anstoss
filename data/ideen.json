@@ -1,6 +1,6 @@
 {
   "datum": "2026-12-08",
-  "hinweis": "8 von 10 da, der Rest lädt noch.",
+  "hinweis": "10 von 10 da, der Rest lädt noch.",
   "fertig": false,
   "ideen": [
     {
@@ -54,6 +54,36 @@
       "text": "Wer ein E-Bike klaut, wird härter bestraft. Wer eine Grossbank versenkt, behält den Bonus."
     },
     {
+      "id": "2026-12-08-0757-21",
+      "typ": "politisch-aktuell",
+      "stichwort": "Musk will Texas kaufen, gleiche Woche scheitert die Fusion von Tesla und SpaceX, weil er sich mit sich selbst nicht einigt",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "tagesgebunden",
+      "format": 18,
+      "text": "Elon Musk will Texas kaufen. Gleiche Woche einigt er sich nicht mit sich selbst über die Fusion von Tesla und SpaceX. Viel Glück, Texas."
+    },
+    {
+      "id": "2026-12-08-0757-22",
+      "typ": "politisch-aktuell",
+      "stichwort": "Grossbritannien verbietet Jugendlichen Social Media, leere Liste der Erwachsenen, die aus demselben Grund vom Netz müssen",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "steil",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Grossbritannien verbietet Jugendlichen Social Media, zu ihrem Schutz. Hier alle Erwachsenen, die man aus demselben Grund vom Netz nimmt:\n-\n-\nNicht mal die, die damit Wahlen gewinnen."
+    },
+    {
+      "id": "2026-12-08-0757-23",
+      "typ": "politisch-aktuell",
+      "stichwort": "Trump droht bei einem Shutdown mit Truppenabzug aus Europa, die Nato mit Ladenöffnungszeiten",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Trump droht bei einem Shutdown mit Truppenabzug aus Europa. Die Nato hat jetzt Ladenöffnungszeiten."
+    },
+    {
       "id": "2026-12-08-0757-24",
       "typ": "politisch-aktuell",
       "stichwort": "Parlament verschärft die Strafe für Velodiebstahl, die Angst der Mieter*innen vor Diebstahl ernst genommen, bis das Abus-Schloss bei der Hausverwaltung versagt",
@@ -72,16 +102,6 @@
       "haltbarkeit": "tagesgebunden",
       "format": "frei",
       "text": "Stimmt, Windkraft ist unzuverlässig, eine Woche Flaute und Europas Strompreise explodieren. Russland dagegen sabotiert in derselben Woche wieder Ostseekabel, auf den ist wenigstens Verlass."
-    },
-    {
-      "id": "2026-12-08-0757-26",
-      "typ": "politisch-aktuell",
-      "stichwort": "Parmelin unterzeichnet in London ein Freihandelsabkommen, gespielte Ratlosigkeit, warum dasselbe mit Brüssel Unterwerfung hiesse",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "steil",
-      "haltbarkeit": "tagesgebunden",
-      "format": "frei",
-      "text": "Freihandel mit London unterschrieben. Seh ich das richtig, mit Brüssel hiesse dasselbe Unterwerfung?"
     }
   ]
 }
