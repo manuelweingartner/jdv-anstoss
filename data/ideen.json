@@ -1,157 +1,17 @@
 {
-  "datum": "2026-12-07",
-  "hinweis": "",
-  "fertig": true,
+  "datum": "2026-12-08",
+  "hinweis": "1 von 10 da, der Rest lädt noch.",
+  "fertig": false,
   "ideen": [
     {
-      "id": "2026-12-07-0757-01",
-      "typ": "politisch-aktuell",
-      "stichwort": "US-Militär ist am Absturz des eigenen Kampfjets über der Strasse von Hormus selbst schuld, Gegner auf Augenhöhe",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "breit",
-      "haltbarkeit": "tagesgebunden",
-      "format": "frei",
-      "text": "Am Absturz ihres Kampfjets über der Strasse von Hormus sind die USA selbst schuld, sagt das US-Militär. Endlich ein Gegner auf Augenhöhe.",
-      "jury": {
-        "anker": true,
-        "neu": true,
-        "witz": true
-      }
-    },
-    {
-      "id": "2026-12-07-0757-02",
-      "typ": "politisch-aktuell",
-      "stichwort": "Europas Konservative blockieren das Ethikgremium im EU-Parlament, aus Gewissensgründen",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "mittel",
-      "haltbarkeit": "tagesgebunden",
-      "format": "frei",
-      "text": "Europas Konservative blockieren im EU-Parlament das Ethikgremium, die Lehre aus dem Korruptionsskandal. Aus Gewissensgründen.",
-      "jury": {
-        "anker": false,
-        "neu": true,
-        "witz": false
-      }
-    },
-    {
-      "id": "2026-12-07-0757-03",
-      "typ": "politisch-aktuell",
-      "stichwort": "Basler Thunfisch sieht frischer aus, als er ist, am selben Tag ersetzt die SVP Graber auf dem Bundesratsticket",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "steil",
-      "haltbarkeit": "tagesgebunden",
-      "format": 18,
-      "text": "In Basel verkaufter Thunfisch sieht frischer aus, als er ist. Am selben Tag ersetzt die SVP Michael Graber auf ihrem Bundesratsticket.",
-      "jury": {
-        "anker": true,
-        "neu": false,
-        "witz": false
-      }
-    },
-    {
-      "id": "2026-12-07-0757-04",
-      "typ": "politisch-aktuell",
-      "stichwort": "USA wollen Europas Chip-Exporte kontrollieren, gleiche Woche erklärt Nvidia-Chef Huang dem Senat seine chinesische Geliebte: Washington zugestimmt, das Sicherheitsrisiko ist Europa",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "mittel",
-      "haltbarkeit": "tagesgebunden",
-      "format": "frei",
-      "text": "Washington will Europa vorschreiben, wem es Chiptechnik verkaufen darf, gleiche Woche erklärt der Nvidia-Chef dem Senat seine chinesische Geliebte. Stimmt, das Sicherheitsrisiko ist eindeutig Europa.",
-      "jury": {
-        "anker": true,
-        "neu": false,
-        "witz": false
-      }
-    },
-    {
-      "id": "2026-12-07-0757-05",
-      "typ": "politisch-aktuell",
-      "stichwort": "Kanton Zürich entschädigt ehemalige Verdingkinder, das lange Warten des Staates als vernünftige Sparsamkeit ernst genommen",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "steil",
-      "haltbarkeit": "tagesgebunden",
-      "format": "frei",
-      "text": "Zürich entschädigt jetzt ehemalige Verdingkinder, die noch leben. Verständlich, dass man so lange gewartet hat, früher wären es ja viel mehr gewesen.",
-      "jury": {
-        "anker": true,
-        "neu": true,
-        "witz": true
-      }
-    },
-    {
-      "id": "2026-12-07-0757-08",
-      "typ": "politisch-aktuell",
-      "stichwort": "Teilzeit heisst es, obwohl nach dem Büro die zweite Schicht beginnt, Frage für den Arbeitgeberverband",
-      "plattform": "Threads + Bluesky",
+      "id": "2026-12-08-0757-11",
+      "typ": "schnittmenge",
+      "stichwort": "Parlament verschärft Strafe für Velodiebstahl, Bankmanager, die eine Grossbank versenkt haben, dürfen ihren Bonus behalten",
+      "plattform": "Instagram + Threads + Bluesky",
       "schaerfe": "mittel",
       "haltbarkeit": "evergreen",
-      "format": "frei",
-      "text": "Wieso heisst es eigentlich Teilzeit, wenn nach dem Büro die zweite Schicht mit Kochen, Waschen und Hausaufgaben beginnt? Frage für den Arbeitgeberverband.",
-      "jury": {
-        "witz": false,
-        "anker": true,
-        "neu": true
-      }
-    },
-    {
-      "id": "2026-12-07-0757-09",
-      "typ": "politisch-aktuell",
-      "stichwort": "Rüstungsaktien gelten als nachhaltige Anlage, Krieg ist erneuerbar",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "steil",
-      "haltbarkeit": "evergreen",
-      "format": 3,
-      "text": "Rüstungsaktien gelten bei Banken neuerdings als nachhaltige Anlage. Stimmt schon, Krieg ist erneuerbar.",
-      "jury": {
-        "witz": true,
-        "anker": false,
-        "neu": false
-      }
-    },
-    {
-      "id": "2026-12-07-0757-22",
-      "typ": "politisch-aktuell",
-      "stichwort": "SVP sucht nach Graber-Rückzug Ersatz fürs Bundesratsticket, rhetorische Frage zum Fachkräftemangel ohne Zuwanderung",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "mittel",
-      "haltbarkeit": "tagesgebunden",
-      "format": "frei",
-      "text": "Wie soll die SVP nach Grabers Rückzug bis Mittwoch eine Fachkraft für den Bundesrat finden, ganz ohne Zuwanderung?",
-      "jury": {
-        "anker": true,
-        "witz": true,
-        "neu": false
-      }
-    },
-    {
-      "id": "2026-12-07-0757-24",
-      "typ": "politisch-aktuell",
-      "stichwort": "Ungarn streitet über Schiefergas, das es dort nicht gibt, gespielte Frage, ob das Burkaverbot die Vorlage war",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "mittel",
-      "haltbarkeit": "tagesgebunden",
-      "format": "frei",
-      "text": "Ungarn streitet über ein Moratorium für Schiefergas, das es dort gar nicht gibt. Seh ich das richtig, die haben uns das Burkaverbot abgeschaut?",
-      "jury": {
-        "witz": true,
-        "anker": true,
-        "neu": true
-      }
-    },
-    {
-      "id": "2026-12-07-0757-30",
-      "typ": "politisch-aktuell",
-      "stichwort": "Blutspenden gibt ein Sandwich, Blutvergiessen eine Dividende",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "steil",
-      "haltbarkeit": "evergreen",
-      "format": "frei",
-      "text": "Fürs Blutspenden gibt es in der Schweiz ein Sandwich und einen Sirup, fürs Blutvergiessen eine Dividende. Quartalsweise.",
-      "jury": {
-        "anker": true,
-        "neu": false,
-        "witz": true
-      }
+      "format": 1,
+      "text": "Wer ein E-Bike klaut, wird härter bestraft. Wer eine Grossbank versenkt, behält den Bonus."
     }
   ]
 }
