@@ -4,6 +4,21 @@
   "fertig": true,
   "ideen": [
     {
+      "id": "2026-12-09-0757-01",
+      "typ": "politisch-aktuell",
+      "stichwort": "Brand in einer Wasserstoff-Pipeline legt den Hafen von Rotterdam lahm, die Ölbranche kondoliert mit Blumen und einer Studie",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Wasserstoff-Pipeline brennt, Rotterdams Hafen steht still. Die Ölbranche schickt Blumen und eine Studie.",
+      "jury": {
+        "anker": true,
+        "witz": true,
+        "neu": true
+      }
+    },
+    {
       "id": "2026-12-09-0757-04",
       "typ": "politisch-aktuell",
       "stichwort": "Gleiche Woche: Studie lobt kaltes Duschen, in Syrien fällt zwei Jahre nach Assad ständig der Strom aus, SVP-Rückführungswunsch als Kur ernst genommen",
@@ -11,7 +26,12 @@
       "schaerfe": "steil",
       "haltbarkeit": "tagesgebunden",
       "format": "frei",
-      "text": "Gleiche Woche: Kalt duschen ist laut Studie gesund, in Syrien fällt ständig der Strom aus. Seh ich das richtig, die SVP will Geflüchtete also zur Kur zurückschicken?"
+      "text": "Gleiche Woche: Kalt duschen ist laut Studie gesund, in Syrien fällt ständig der Strom aus. Seh ich das richtig, die SVP will Geflüchtete also zur Kur zurückschicken?",
+      "jury": {
+        "anker": true,
+        "witz": true,
+        "neu": false
+      }
     },
     {
       "id": "2026-12-09-0757-05",
@@ -21,7 +41,12 @@
       "schaerfe": "mittel",
       "haltbarkeit": "tagesgebunden",
       "format": "frei",
-      "text": "Nestlé meldet einen möglichen Datendiebstahl. Unfassbar, dass jemand einfach abzapft, was ihm nicht gehört."
+      "text": "Nestlé meldet einen möglichen Datendiebstahl. Unfassbar, dass jemand einfach abzapft, was ihm nicht gehört.",
+      "jury": {
+        "anker": true,
+        "witz": true,
+        "neu": true
+      }
     },
     {
       "id": "2026-12-09-0757-06",
@@ -31,27 +56,42 @@
       "schaerfe": "breit",
       "haltbarkeit": "tagesgebunden",
       "format": "frei",
-      "text": "Bei LG steht nach einem Cyberangriff weltweit die Produktion still. Zum Glück nur Hacker, stell dir vor, die Angestellten hätten mehr Lohn gewollt."
+      "text": "Bei LG steht nach einem Cyberangriff weltweit die Produktion still. Zum Glück nur Hacker, stell dir vor, die Angestellten hätten mehr Lohn gewollt.",
+      "jury": {
+        "anker": true,
+        "neu": true,
+        "witz": true
+      }
     },
     {
-      "id": "2026-12-09-0757-21",
+      "id": "2026-12-09-0757-10",
       "typ": "politisch-aktuell",
-      "stichwort": "Polens Aussenminister Sikorski sagt Russland «Genug ist genug», am selben Tag wählt Bern einen neuen Bundesrat und vertagt das Besorgtsein",
+      "stichwort": "Diebstahlschutz am Rindsfilet bei Coop, das Kobalt aus dem Kongo hat Glencore",
       "plattform": "Threads + Bluesky",
-      "schaerfe": "mittel",
-      "haltbarkeit": "tagesgebunden",
-      "format": "frei",
-      "text": "Polens Aussenminister Sikorski so: Russland, genug ist genug. Bern so, am selben Tag: Wir wählen erst einen neuen Bundesrat, der übernimmt dann das Besorgtsein."
-    },
-    {
-      "id": "2026-12-09-0757-22",
-      "typ": "politisch-aktuell",
-      "stichwort": "Inklusion im ersten Arbeitsmarkt: leere Liste der Verwaltungsräte, die für ihren Job eine IV-Abklärung bestehen mussten",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "breit",
+      "schaerfe": "steil",
       "haltbarkeit": "evergreen",
-      "format": "frei",
-      "text": "Hier alle Verwaltungsräte, die für ihren Job erst eine IV-Abklärung bestehen mussten:\n-\n-\nEben."
+      "format": 16,
+      "text": "Beim Coop hat jedes Rindsfilet einen Diebstahlschutz. Das Kobalt aus dem Kongo hat Glencore.",
+      "jury": {
+        "anker": true,
+        "witz": true,
+        "neu": false
+      }
+    },
+    {
+      "id": "2026-12-09-0757-11",
+      "typ": "schnittmenge",
+      "stichwort": "Neue Asylstrategie: kein Asyl bei Chancenlosigkeit, die Credit Suisse war zum Glück eine Bank",
+      "plattform": "Instagram + Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "evergreen",
+      "format": 1,
+      "text": "Kein Asyl bei Chancenlosigkeit, sagt der Bund. Zum Glück war die Credit Suisse eine Bank.",
+      "jury": {
+        "anker": true,
+        "neu": true,
+        "witz": true
+      }
     },
     {
       "id": "2026-12-09-0757-23",
@@ -61,47 +101,57 @@
       "schaerfe": "steil",
       "haltbarkeit": "tagesgebunden",
       "format": "frei",
-      "text": "Das EU-Parlament nennt die erste AfD-Regierung «zweifellos die letzte Warnstufe». So wie ein Rauchmelder, der erst piepst, wenn der Brandstifter den Hausschlüssel hat. Und den Kanister."
+      "text": "Das EU-Parlament nennt die erste AfD-Regierung «zweifellos die letzte Warnstufe». So wie ein Rauchmelder, der erst piepst, wenn der Brandstifter den Hausschlüssel hat. Und den Kanister.",
+      "jury": {
+        "anker": true,
+        "neu": true,
+        "witz": true
+      }
     },
     {
-      "id": "2026-12-09-0757-27",
+      "id": "2026-12-09-0757-24",
       "typ": "politisch-aktuell",
-      "stichwort": "Parkbusse kostet alle gleich viel, für den Range Rover vor Louis Vuitton ist sie ein Parkticket ohne Zeitlimit",
+      "stichwort": "Nestlé untersucht einen möglichen Datendiebstahl: gespielte Empörung darüber, dass sich jemand an etwas bedient, das ihm nicht gehört, mit ratloser Frage, wo man das lernt",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Hacker sollen sich bei Nestlé an etwas bedient haben, das ihnen nicht gehört. Wo die das bloss gelernt haben. Vittel vielleicht. Oder Pakistan.",
+      "jury": {
+        "anker": true,
+        "witz": false,
+        "neu": true
+      }
+    },
+    {
+      "id": "2026-12-09-0757-26",
+      "typ": "politisch-aktuell",
+      "stichwort": "Neue Studie: kalt duschen ist gesünder, die Angst des Normalbürgers, dass die Krankenkassen mitlesen",
       "plattform": "Threads + Bluesky",
       "schaerfe": "breit",
-      "haltbarkeit": "evergreen",
+      "haltbarkeit": "tagesgebunden",
       "format": "frei",
-      "text": "Vierzig Franken kostet die Parkbusse, für alle gleich. Für den Range Rover vor Louis Vuitton ist das kein Strafzettel, sondern ein Parkticket. Ohne Zeitlimit."
+      "text": "Kalt duschen ist laut neuer Studie gesünder. Habe Angst, dass die Krankenkassen mitlesen.",
+      "jury": {
+        "anker": true,
+        "witz": false,
+        "neu": true
+      }
     },
     {
-      "id": "2026-12-09-0757-28",
-      "typ": "politisch-aktuell",
-      "stichwort": "Leere Liste der Pauschalbesteuerten, die für ihren Steuerrabatt Kontoauszüge und Arztzeugnis vorlegen mussten",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "mittel",
-      "haltbarkeit": "evergreen",
-      "format": "frei",
-      "text": "Hier alle Pauschalbesteuerten, die für ihren Steuerrabatt Kontoauszüge, Mietvertrag und Arztzeugnis vorlegen mussten:\n-\n-\nGilt erst ab Sozialhilfe."
-    },
-    {
-      "id": "2026-12-09-0757-29",
-      "typ": "politisch-aktuell",
-      "stichwort": "Glencore erledigt Korruption im Kongo per Strafbefehl, rhetorische Frage, wie oft man dafür schwarzfahren muss",
-      "plattform": "Threads + Bluesky",
+      "id": "2026-12-09-0757-31",
+      "typ": "schnittmenge",
+      "stichwort": "Feuerwehr rettet in Polen neun Wisente aus dem Sumpf, das Pull-Faktor-Argument gegen Seenotrettung schweigt",
+      "plattform": "Threads + Bluesky + Instagram",
       "schaerfe": "steil",
-      "haltbarkeit": "evergreen",
-      "format": 1,
-      "text": "Glencore hat Korruption im Kongo per Strafbefehl erledigt. Wie oft muss man eigentlich schwarzfahren, bis man den gleichen Rabatt bekommt?"
-    },
-    {
-      "id": "2026-12-09-0757-30",
-      "typ": "politisch-aktuell",
-      "stichwort": "Vor dem Gesetz sind alle gleich, vor dem Richter nur, wer den Kostenvorschuss hat",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "mittel",
-      "haltbarkeit": "evergreen",
-      "format": 17,
-      "text": "Vor dem Gesetz sind alle gleich. Vor dem Richter nur, wer den Kostenvorschuss hat."
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "In Polen holt die Feuerwehr neun Wisente aus dem Sumpf. Niemand fragt, ob das weitere Wisente anlockt.",
+      "jury": {
+        "anker": true,
+        "witz": true,
+        "neu": true
+      }
     }
   ]
 }
