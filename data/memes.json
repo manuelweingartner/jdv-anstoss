@@ -1,46 +1,46 @@
 {
-  "stand": "2026-12-08T08:01:42+01:00",
+  "stand": "2026-12-09T08:01:30+01:00",
   "vorschlaege": [
     {
       "vorlage": "schild",
       "name": "Change My Mind",
       "zeilen": [
-        "23 Stunden Börse braucht niemand"
+        "Niemand braucht 23 Stunden Börse"
       ],
-      "warum": "die Wall Street erklärt eine These zum Fortschritt, der niemand ernsthaft widersprechen kann",
+      "warum": "die Wall Street verkauft Dauerhandel als Fortschritt, und die nüchterne Gegenthese lässt sich nicht widerlegen",
       "bild": "vorschlag-1.jpg"
     },
     {
       "vorlage": "abzweigung",
       "name": "Left Exit 12 Off Ramp",
       "zeilen": [
-        "Marco Chiesa nachnominieren",
-        "Ticket mit Michael Graber",
-        "SVP-Fraktion"
+        "Wilder Kandidat",
+        "Offizielles SVP-Ticket",
+        "Bundesversammlung"
       ],
-      "warum": "die SVP reisst das Steuer kurz vor der Wahl herum, und das ist genau der Kurswechsel in letzter Sekunde",
+      "warum": "vor der Ersatzwahl für Parmelin warnen alle vor der taktischen Falle, und das Parlament reisst traditionell im letzten Moment das Steuer her",
       "bild": "vorschlag-2.jpg"
     },
     {
       "vorlage": "doge",
       "name": "Buff Doge vs. Cheems",
       "zeilen": [
-        "Ponte San Michele 1889",
-        "trägt Züge und Autos",
-        "Italien 2026",
-        "zu viel Brücke für uns"
+        "Musk 2022",
+        "Kauft Twitter in Wochen",
+        "Musk 2026",
+        "Einigt sich nicht mit sich"
       ],
-      "warum": "eine 137-jährige Brücke wirkt stärker als der Staat, der sie aufgeben will",
+      "warum": "der Mann, der Texas kaufen will, scheitert an der Fusion seiner eigenen Firmen, und dieses Gefälle ist die Figur",
       "bild": "vorschlag-3.jpg"
     },
     {
       "vorlage": "winnie",
       "name": "Tuxedo Winnie The Pooh",
       "zeilen": [
-        "Europa erpressen",
-        "Shutdown-Verhandlungen"
+        "Nestlé wurde gehackt",
+        "Interne Untersuchung zu möglichem Vorfall"
       ],
-      "warum": "Trump verkauft eine Erpressung als Haushaltspolitik, und genau dieser Euphemismus ist die Pointe",
+      "warum": "die Konzernsprache liefert den Euphemismus gleich selbst, das Bild muss ihn nur neben die schlichte Fassung stellen",
       "bild": "vorschlag-4.jpg"
     }
   ]
