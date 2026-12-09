@@ -1,6 +1,6 @@
 {
   "datum": "2026-12-09",
-  "hinweis": "10 Vorschläge, Dubletten-Check läuft noch.",
+  "hinweis": "",
   "fertig": true,
   "ideen": [
     {
@@ -109,21 +109,6 @@
       }
     },
     {
-      "id": "2026-12-09-0757-24",
-      "typ": "politisch-aktuell",
-      "stichwort": "Nestlé untersucht einen möglichen Datendiebstahl: gespielte Empörung darüber, dass sich jemand an etwas bedient, das ihm nicht gehört, mit ratloser Frage, wo man das lernt",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "mittel",
-      "haltbarkeit": "tagesgebunden",
-      "format": "frei",
-      "text": "Hacker sollen sich bei Nestlé an etwas bedient haben, das ihnen nicht gehört. Wo die das bloss gelernt haben. Vittel vielleicht. Oder Pakistan.",
-      "jury": {
-        "anker": true,
-        "witz": false,
-        "neu": true
-      }
-    },
-    {
       "id": "2026-12-09-0757-26",
       "typ": "politisch-aktuell",
       "stichwort": "Neue Studie: kalt duschen ist gesünder, die Angst des Normalbürgers, dass die Krankenkassen mitlesen",
@@ -132,6 +117,21 @@
       "haltbarkeit": "tagesgebunden",
       "format": "frei",
       "text": "Kalt duschen ist laut neuer Studie gesünder. Habe Angst, dass die Krankenkassen mitlesen.",
+      "jury": {
+        "anker": true,
+        "witz": false,
+        "neu": true
+      }
+    },
+    {
+      "id": "2026-12-09-0757-27",
+      "typ": "politisch-aktuell",
+      "stichwort": "Parkbusse kostet alle gleich viel, für den Range Rover vor Louis Vuitton ist sie ein Parkticket ohne Zeitlimit",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Vierzig Franken kostet die Parkbusse, für alle gleich. Für den Range Rover vor Louis Vuitton ist das kein Strafzettel, sondern ein Parkticket. Ohne Zeitlimit.",
       "jury": {
         "anker": true,
         "witz": false,
