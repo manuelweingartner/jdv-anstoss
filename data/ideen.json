@@ -1,8 +1,48 @@
 {
   "datum": "2026-12-09",
-  "hinweis": "2 von 10 da, der Rest lädt noch.",
+  "hinweis": "6 von 10 da, der Rest lädt noch.",
   "fertig": false,
   "ideen": [
+    {
+      "id": "2026-12-09-0757-27",
+      "typ": "politisch-aktuell",
+      "stichwort": "Parkbusse kostet alle gleich viel, für den Range Rover vor Louis Vuitton ist sie ein Parkticket ohne Zeitlimit",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Vierzig Franken kostet die Parkbusse, für alle gleich. Für den Range Rover vor Louis Vuitton ist das kein Strafzettel, sondern ein Parkticket. Ohne Zeitlimit."
+    },
+    {
+      "id": "2026-12-09-0757-28",
+      "typ": "politisch-aktuell",
+      "stichwort": "Leere Liste der Pauschalbesteuerten, die für ihren Steuerrabatt Kontoauszüge und Arztzeugnis vorlegen mussten",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Hier alle Pauschalbesteuerten, die für ihren Steuerrabatt Kontoauszüge, Mietvertrag und Arztzeugnis vorlegen mussten:\n-\n-\nGilt erst ab Sozialhilfe."
+    },
+    {
+      "id": "2026-12-09-0757-29",
+      "typ": "politisch-aktuell",
+      "stichwort": "Glencore erledigt Korruption im Kongo per Strafbefehl, rhetorische Frage, wie oft man dafür schwarzfahren muss",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "steil",
+      "haltbarkeit": "evergreen",
+      "format": 1,
+      "text": "Glencore hat Korruption im Kongo per Strafbefehl erledigt. Wie oft muss man eigentlich schwarzfahren, bis man den gleichen Rabatt bekommt?"
+    },
+    {
+      "id": "2026-12-09-0757-30",
+      "typ": "politisch-aktuell",
+      "stichwort": "Vor dem Gesetz sind alle gleich, vor dem Richter nur, wer den Kostenvorschuss hat",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "evergreen",
+      "format": 17,
+      "text": "Vor dem Gesetz sind alle gleich. Vor dem Richter nur, wer den Kostenvorschuss hat."
+    },
     {
       "id": "2026-12-09-0757-31",
       "typ": "schnittmenge",
