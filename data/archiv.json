@@ -26773,6 +26773,150 @@
         "witz": true
       },
       "datum": "2026-12-07"
+    },
+    {
+      "id": "2026-12-08-0757-01",
+      "typ": "politisch-aktuell",
+      "stichwort": "Fusion von Tesla und SpaceX geplatzt, gleiche Woche will Musk Texas kaufen: er wird sich mit sich selbst nicht einig, aber ein Bundesstaat liegt drin",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "tagesgebunden",
+      "format": 18,
+      "text": "Elon Musk kann Tesla und SpaceX nicht fusionieren, weil er sich mit sich selbst nicht einig wird. Gleiche Woche will er Texas kaufen. Am Stück.",
+      "jury": {
+        "anker": true,
+        "witz": false,
+        "neu": false
+      },
+      "datum": "2026-12-08"
+    },
+    {
+      "id": "2026-12-08-0757-02",
+      "typ": "politisch-aktuell",
+      "stichwort": "Trump droht mit Truppenabzug aus Europa, falls der Kongress kein Budget beschliesst: Europa als Scheidungskind, das die Alimente selbst zahlt",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Trump droht mit Truppenabzug aus Europa, falls der US-Kongress kein Budget hinkriegt. Europa ist jetzt das Scheidungskind, das die Alimente selbst bezahlt. In Kampfjets.",
+      "jury": {
+        "anker": true,
+        "witz": false,
+        "neu": true
+      },
+      "datum": "2026-12-08"
+    },
+    {
+      "id": "2026-12-08-0757-03",
+      "typ": "politisch-aktuell",
+      "stichwort": "Grossbritannien sperrt Social Media für Jugendliche, rhetorische Frage nach dem Verbot für Andreas Glarner",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "steil",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Grossbritannien sperrt Social Media für Jugendliche. Wann endlich für Andreas Glarner?",
+      "jury": {
+        "anker": true,
+        "witz": false,
+        "neu": false
+      },
+      "datum": "2026-12-08"
+    },
+    {
+      "id": "2026-12-08-0757-06",
+      "typ": "politisch-aktuell",
+      "stichwort": "Parmelin unterzeichnet in London das Freihandelsabkommen mit Grossbritannien, die SVP-Angst vor fremden Richtern ernst genommen",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Parmelin unterzeichnet in London ein Freihandelsabkommen mit Grossbritannien. Darf man das, mit einem Land voller fremder Richter mit Perücke?",
+      "jury": {
+        "anker": true,
+        "witz": true,
+        "neu": true
+      },
+      "datum": "2026-12-08"
+    },
+    {
+      "id": "2026-12-08-0757-24",
+      "typ": "politisch-aktuell",
+      "stichwort": "Parlament verschärft die Strafe für Velodiebstahl, die Angst der Mieter*innen vor Diebstahl ernst genommen, bis das Abus-Schloss bei der Hausverwaltung versagt",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Velodiebstahl wird härter bestraft, endlich nimmt das Parlament die Angst der Mieter*innen ernst. Gegen die Hausverwaltung hilft ja kein Abus-Schloss.",
+      "jury": {
+        "witz": true,
+        "anker": true,
+        "neu": false
+      },
+      "datum": "2026-12-08"
+    },
+    {
+      "id": "2026-12-08-0757-25",
+      "typ": "politisch-aktuell",
+      "stichwort": "Dunkelflaute treibt Europas Strompreise, gleiche Woche sabotiert Russland Ostseekabel: dem Stammtisch zugestimmt, dass Windkraft unzuverlässig ist und Russland verlässlich",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Stimmt, Windkraft ist unzuverlässig, eine Woche Flaute und Europas Strompreise explodieren. Russland dagegen sabotiert in derselben Woche wieder Ostseekabel, auf den ist wenigstens Verlass.",
+      "jury": {
+        "witz": true,
+        "anker": true,
+        "neu": false
+      },
+      "datum": "2026-12-08"
+    },
+    {
+      "id": "2026-12-08-0757-27",
+      "typ": "politisch-aktuell",
+      "stichwort": "Leere Liste der CEOs, die das Homeoffice abschaffen und danach selbst jeden Morgen im Grossraumbüro sitzen",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Hier alle CEOs, die das Homeoffice abgeschafft haben und seither selbst jeden Morgen im Grossraumbüro sitzen:\n-\n-",
+      "jury": {
+        "witz": false,
+        "anker": true,
+        "neu": true
+      },
+      "datum": "2026-12-08"
+    },
+    {
+      "id": "2026-12-08-0757-28",
+      "typ": "politisch-aktuell",
+      "stichwort": "Wohnungsnot im Engadin, die Lehrerin pendelt aus dem Veltlin, die Chalets stehen mit Frostschutzheizung leer",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Engadin so: Wohnungsnot, die Lehrerin pendelt aus dem Veltlin. Die Chalets so: Rollläden unten, Heizung auf Frostschutz, bis Februar.",
+      "jury": {
+        "witz": false,
+        "anker": true,
+        "neu": true
+      },
+      "datum": "2026-12-08"
+    },
+    {
+      "id": "2026-12-08-0757-30",
+      "typ": "politisch-aktuell",
+      "stichwort": "Frieden als humanitäre Katastrophe für die Portfolios am Paradeplatz",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "steil",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Frieden wäre für manche Portfolios am Paradeplatz eine humanitäre Katastrophe. Mit Gewinnwarnung.",
+      "jury": {
+        "anker": true,
+        "witz": true,
+        "neu": false
+      },
+      "datum": "2026-12-08"
     }
   ]
 }
