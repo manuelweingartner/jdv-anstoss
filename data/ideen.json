@@ -1,6 +1,6 @@
 {
   "datum": "2026-12-09",
-  "hinweis": "9 von 10 da, der Rest lädt noch.",
+  "hinweis": "10 von 10 da, der Rest lädt noch.",
   "fertig": false,
   "ideen": [
     {
@@ -32,6 +32,36 @@
       "haltbarkeit": "tagesgebunden",
       "format": "frei",
       "text": "Bei LG steht nach einem Cyberangriff weltweit die Produktion still. Zum Glück nur Hacker, stell dir vor, die Angestellten hätten mehr Lohn gewollt."
+    },
+    {
+      "id": "2026-12-09-0757-21",
+      "typ": "politisch-aktuell",
+      "stichwort": "Polens Aussenminister Sikorski sagt Russland «Genug ist genug», am selben Tag wählt Bern einen neuen Bundesrat und vertagt das Besorgtsein",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Polens Aussenminister Sikorski so: Russland, genug ist genug. Bern so, am selben Tag: Wir wählen erst einen neuen Bundesrat, der übernimmt dann das Besorgtsein."
+    },
+    {
+      "id": "2026-12-09-0757-22",
+      "typ": "politisch-aktuell",
+      "stichwort": "Inklusion im ersten Arbeitsmarkt: leere Liste der Verwaltungsräte, die für ihren Job eine IV-Abklärung bestehen mussten",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Hier alle Verwaltungsräte, die für ihren Job erst eine IV-Abklärung bestehen mussten:\n-\n-\nEben."
+    },
+    {
+      "id": "2026-12-09-0757-23",
+      "typ": "politisch-aktuell",
+      "stichwort": "EU-Parlament nennt die erste AfD-Regierung «die letzte Warnstufe», Streitbild Rauchmelder",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "steil",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Das EU-Parlament nennt die erste AfD-Regierung «zweifellos die letzte Warnstufe». So wie ein Rauchmelder, der erst piepst, wenn der Brandstifter den Hausschlüssel hat. Und den Kanister."
     },
     {
       "id": "2026-12-09-0757-27",
@@ -72,26 +102,6 @@
       "haltbarkeit": "evergreen",
       "format": 17,
       "text": "Vor dem Gesetz sind alle gleich. Vor dem Richter nur, wer den Kostenvorschuss hat."
-    },
-    {
-      "id": "2026-12-09-0757-31",
-      "typ": "schnittmenge",
-      "stichwort": "Feuerwehr rettet in Polen neun Wisente aus dem Sumpf, das Pull-Faktor-Argument gegen Seenotrettung schweigt",
-      "plattform": "Threads + Bluesky + Instagram",
-      "schaerfe": "steil",
-      "haltbarkeit": "tagesgebunden",
-      "format": "frei",
-      "text": "In Polen holt die Feuerwehr neun Wisente aus dem Sumpf. Niemand fragt, ob das weitere Wisente anlockt."
-    },
-    {
-      "id": "2026-12-09-0757-32",
-      "typ": "politisch-aktuell",
-      "stichwort": "Teure Energie wird an der Gipfeli-Theke weitergegeben, billige Energie nicht",
-      "plattform": "Threads + Bluesky + Instagram",
-      "schaerfe": "breit",
-      "haltbarkeit": "evergreen",
-      "format": 1,
-      "text": "Steigt der Strompreis, wird das Gipfeli teurer. Sinkt er, wird die Dividende grösser."
     }
   ]
 }
