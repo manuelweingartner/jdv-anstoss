@@ -1,62 +1,52 @@
 {
-  "stand": "2026-12-09T08:00:57+01:00",
-  "lauf": "0800",
+  "stand": "2026-12-09T17:00:48+01:00",
+  "lauf": "1700",
   "fotos": [
     {
-      "id": "0800-1",
-      "titel": "Nachfolge von Guy Parmelin – So läuft die Bundesratswahl ab",
-      "was": "Vereinigte Bundesversammlung im Nationalratssaal, Chiesa und Aeschi auf ihren Plätzen",
-      "richtung": "Mechanik: Umetikettieren derselben Handlung. Achse: Das Parlament feiert eine offene Wahl, obwohl beide Kandidaten von derselben Partei kommen und vom selben Ticket stammen.",
+      "id": "1700-1",
+      "titel": "Marco Chiesa wird Bundesrat – «Marco, Marco!» – wie die Tessiner Delegation die Wahl feiert",
+      "was": "Tessiner SVP-Delegation jubelt mit Fahnen und Sprechchören in Bern",
+      "richtung": "Mechanik: Umetikettieren derselben Handlung, der Jubel wird zum Fussballfest nach einem Meistertitel. Achse: Volksfest-Ekstase gegen eine Wahl, die als kleineres Übel und Wahl gegen Aeschi gilt.",
       "grund": "breit",
       "raum": "schweiz",
       "quelle": "SRF",
       "auch_bei": [
-        "20 Minuten"
+        "20 Minuten",
+        "NZZ"
       ],
-      "artikel": "https://www.srf.ch/news/schweiz/bundesratswahl/nachfolge-von-guy-parmelin-so-laeuft-die-bundesratswahl-ab",
-      "bild": "https://www.srf.ch/static/cms/images/branded_srf_news/6ea4240.jpg",
-      "zeit": "2026-12-09T06:04+01:00"
+      "artikel": "https://www.srf.ch/news/schweiz/marco-chiesa-wird-bundesrat-marco-marco-wie-die-tessiner-delegation-die-wahl-feiert",
+      "bild": "https://www.srf.ch/static/cms/images/branded_srf_news/7a15b4.jpg",
+      "zeit": "2026-12-09T16:44+01:00"
     },
     {
-      "id": "0800-2",
-      "titel": "AfD-Regierung Sachsen-Anhalt: Das ist das Kabinett von Ulrich Siegmund",
-      "was": "Offizielles Kabinettsfoto Siegmund mit acht Ministern, ausschliesslich Männer",
-      "richtung": "Mechanik: Grössenordnung an etwas Unpassendem messen. Achse: Eine Landesregierung, die das ganze Volk vertreten will, sieht auf dem Gruppenfoto aus wie ein Herrenstammtisch.",
+      "id": "1700-2",
+      "titel": "Trump als Vorbild: Die EU will China mit Zöllen und Quoten bestrafen, wenn es Europa wirtschaftlich bedrängt",
+      "was": "EU-Kommission am Pressepult in Brüssel vor Europaflaggen",
+      "richtung": "Mechanik: Doppelmoral zwischen zwei Gruppen. Achse: Europa beklagt Trumps Zollpolitik und übernimmt sie jetzt selbst als Vorbild.",
       "grund": "breit",
-      "raum": "",
-      "quelle": "Spiegel",
-      "auch_bei": [
-        "SRF",
-        "Tagesschau",
-        "taz"
-      ],
-      "artikel": "https://www.spiegel.de/politik/deutschland/afd-regierung-sachsen-anhalt-das-ist-das-kabinett-von-ulrich-siegmund-a-a27c90b1-d118-4da1-95cf-aab6fd99606c#ref=rss",
-      "bild": "https://cdn.prod.www.spiegel.de/images/6398078f-2dcc-4868-b5e2-fbc238524a92_w520_r2.08_fpx49_fpy45.jpg",
-      "zeit": "2026-12-09T06:14+01:00"
-    },
-    {
-      "id": "0800-3",
-      "titel": "Dem FC Bayern droht jetzt das grosse Champions-League-Debakel",
-      "was": "Bayern-Spieler mit gesenktem Kopf nach dem 3:5 gegen Slavia Prag",
-      "richtung": "Mechanik: Rollenrede aus Sicht der Abgebildeten. Achse: Das Selbstbild des ewigen Serienmeisters gegen die Niederlage gegen einen Aussenseiter.",
-      "grund": "memetauglich",
       "raum": "weltweit",
-      "quelle": "20 Minuten",
-      "auch_bei": [],
-      "artikel": "https://www.20min.ch/story/ganz-fruehes-cl-aus-peinlich-pleite-dem-fc-bayern-droht-jetzt-das-grosse-debakel-103681867",
-      "bild": "https://image.20min.ch/2026/12/08/96947261-8c56-4446-94a3-fb10943ebff1.jpg?s=5eece0447d8fd473131c53c6afbacba1",
-      "zeit": "2026-12-09T04:44+01:00"
-    }
-  ],
-  "erwartet": [
-    {
-      "wann": "heute ab 08:00",
-      "was": "Gewähltes Bundesratsmitglied beim Gratulieren, mit Blumenstrauss, danach bei der Vereidigung im Bundeshaus"
+      "quelle": "NZZ",
+      "auch_bei": [
+        "Spiegel"
+      ],
+      "artikel": "https://www.nzz.ch/wirtschaft/trump-als-vorbild-die-eu-will-china-mit-zoellen-und-quoten-bestrafen-wenn-es-europa-wirtschaftlich-bedraengt-ld.10087304",
+      "bild": "https://img-msp-prod.nzz.ch/2026/12/09/143acde7-904a-430b-a5f7-56e087e1c527.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=1582,1582,x715,y4",
+      "zeit": "2026-12-09T15:20+01:00"
     },
     {
-      "wann": "heute, Zeit offen",
-      "was": "Versteigerung von Dianas Rachekleid, Auktionator mit Hammer und Kleid auf der Puppe"
+      "id": "1700-3",
+      "titel": "Ein Tanz um das Opernhaus im Zürcher Parlament: Die Bürgerlichen finden, dass die zu tiefen Löhne des Ballettensembles keine Angelegenheit des Kantons seien",
+      "was": "Ballettensemble des Zürcher Opernhauses tanzt auf der Bühne",
+      "richtung": "Mechanik: wörtlich nehmen, was symbolisch gemeint ist, der Tanz um das Opernhaus. Achse: Das Parlament tanzt um die Zuständigkeit herum, das Ensemble tanzt für zu tiefe Löhne.",
+      "grund": "memetauglich",
+      "raum": "schweiz",
+      "quelle": "NZZ",
+      "auch_bei": [],
+      "artikel": "https://www.nzz.ch/zuerich/ein-tanz-um-das-opernhaus-im-zuercher-parlament-die-buergerlichen-finden-dass-die-zu-tiefen-loehne-des-ballettensembles-keine-angelegenheit-des-kantons-seien-ld.10087217",
+      "bild": "https://img-msp-prod.nzz.ch/2026/11/17/5772fd54-71c5-4181-a159-a6c7038db775.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=1769,1769,x0,y340",
+      "zeit": "2026-12-09T16:00+01:00"
     }
   ],
+  "erwartet": [],
   "hinweis": ""
 }
