@@ -1,59 +1,61 @@
 {
-  "stand": "2026-12-08T17:00:22+01:00",
-  "lauf": "1700",
+  "stand": "2026-12-09T08:00:57+01:00",
+  "lauf": "0800",
   "fotos": [
     {
-      "id": "1700-1",
-      "titel": "Bundesratsersatzwahl – Nach Hearing-Marathon: Die Fraktionen nehmen Stellung",
-      "was": "Marco Chiesa lächelnd im Bundeshaus nach dem Hearing vor Mikrofonen",
-      "richtung": "Mechanik: Umetikettieren derselben Handlung. Achse: Ein Hearing gilt als strenge Prüfung, dabei hat die Partei nur in letzter Minute eine Lücke auf dem Ticket gestopft.",
+      "id": "0800-1",
+      "titel": "Nachfolge von Guy Parmelin – So läuft die Bundesratswahl ab",
+      "was": "Vereinigte Bundesversammlung im Nationalratssaal, Chiesa und Aeschi auf ihren Plätzen",
+      "richtung": "Mechanik: Umetikettieren derselben Handlung. Achse: Das Parlament feiert eine offene Wahl, obwohl beide Kandidaten von derselben Partei kommen und vom selben Ticket stammen.",
       "grund": "breit",
       "raum": "schweiz",
       "quelle": "SRF",
       "auch_bei": [
-        "NZZ"
+        "20 Minuten"
       ],
-      "artikel": "https://www.srf.ch/news/schweiz/bundesratsersatzwahl-nach-hearing-marathon-die-fraktionen-nehmen-stellung",
-      "bild": "https://www.srf.ch/static/cms/images/branded_srf_news/72da3c.jpg",
-      "zeit": "2026-12-08T16:56+01:00"
+      "artikel": "https://www.srf.ch/news/schweiz/bundesratswahl/nachfolge-von-guy-parmelin-so-laeuft-die-bundesratswahl-ab",
+      "bild": "https://www.srf.ch/static/cms/images/branded_srf_news/6ea4240.jpg",
+      "zeit": "2026-12-09T06:04+01:00"
     },
     {
-      "id": "1700-2",
-      "titel": "Sachsen-Anhalt: Turbulente Wahl von Ulrich Siegmund – das waren die chaotischsten Szenen im Landtag",
-      "was": "Siegmund beim Amtseid im Landtag, Tumult auf der Zuschauertribüne",
-      "richtung": "Mechanik: wörtlich nehmen, was symbolisch gemeint ist. Achse: Ein feierlicher Eid auf die Verfassung, abgelegt von jemandem, den der Verfassungsschutz beobachtet.",
+      "id": "0800-2",
+      "titel": "AfD-Regierung Sachsen-Anhalt: Das ist das Kabinett von Ulrich Siegmund",
+      "was": "Offizielles Kabinettsfoto Siegmund mit acht Ministern, ausschliesslich Männer",
+      "richtung": "Mechanik: Grössenordnung an etwas Unpassendem messen. Achse: Eine Landesregierung, die das ganze Volk vertreten will, sieht auf dem Gruppenfoto aus wie ein Herrenstammtisch.",
       "grund": "breit",
       "raum": "",
       "quelle": "Spiegel",
       "auch_bei": [
-        "20 Minuten",
-        "NZZ",
         "SRF",
         "Tagesschau",
         "taz"
       ],
-      "artikel": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-turbulente-wahl-von-ulrich-siegmund-das-waren-die-chaotischsten-szenen-im-landtag-a-f54b8dbe-2478-45d2-8d90-83bbef07025b#ref=rss",
-      "bild": "https://cdn.prod.www.spiegel.de/images/6cff3331-9059-4b72-9dd2-d92a5daa0b32_w520_r2.08_fpx64.01_fpy49.98.jpg",
-      "zeit": "2026-12-08T16:03+01:00"
+      "artikel": "https://www.spiegel.de/politik/deutschland/afd-regierung-sachsen-anhalt-das-ist-das-kabinett-von-ulrich-siegmund-a-a27c90b1-d118-4da1-95cf-aab6fd99606c#ref=rss",
+      "bild": "https://cdn.prod.www.spiegel.de/images/6398078f-2dcc-4868-b5e2-fbc238524a92_w520_r2.08_fpx49_fpy45.jpg",
+      "zeit": "2026-12-09T06:14+01:00"
     },
     {
-      "id": "1700-3",
-      "titel": "Kometenhafte Karriere – Der Schweizer Raumfahrt-Pionier Thomas Zurbuchen zieht weiter",
-      "was": "Thomas Zurbuchen vor einer Blue-Origin-Rakete oder im Raumfahrtkontrollraum",
-      "richtung": "Mechanik: Grössenordnung an etwas Unpassendem messen. Achse: Öffentlich finanzierte Forschung von NASA und ETH landet am Ende im Raketenhobby eines Milliardärs.",
+      "id": "0800-3",
+      "titel": "Dem FC Bayern droht jetzt das grosse Champions-League-Debakel",
+      "was": "Bayern-Spieler mit gesenktem Kopf nach dem 3:5 gegen Slavia Prag",
+      "richtung": "Mechanik: Rollenrede aus Sicht der Abgebildeten. Achse: Das Selbstbild des ewigen Serienmeisters gegen die Niederlage gegen einen Aussenseiter.",
       "grund": "memetauglich",
-      "raum": "schweiz",
-      "quelle": "SRF",
+      "raum": "weltweit",
+      "quelle": "20 Minuten",
       "auch_bei": [],
-      "artikel": "https://www.srf.ch/wissen/weltraum/kometenhafte-karriere-der-schweizer-raumfahrt-pionier-thomas-zurbuchen-zieht-weiter",
-      "bild": "https://www.srf.ch/static/cms/images/branded_srf/ad4de9.jpg",
-      "zeit": "2026-12-08T12:37+01:00"
+      "artikel": "https://www.20min.ch/story/ganz-fruehes-cl-aus-peinlich-pleite-dem-fc-bayern-droht-jetzt-das-grosse-debakel-103681867",
+      "bild": "https://image.20min.ch/2026/12/08/96947261-8c56-4446-94a3-fb10943ebff1.jpg?s=5eece0447d8fd473131c53c6afbacba1",
+      "zeit": "2026-12-09T04:44+01:00"
     }
   ],
   "erwartet": [
     {
-      "wann": "heute Abend",
-      "was": "Fraktionen verkünden nach den Hearings ihre Haltung zum SVP-Ticket"
+      "wann": "heute ab 08:00",
+      "was": "Gewähltes Bundesratsmitglied beim Gratulieren, mit Blumenstrauss, danach bei der Vereidigung im Bundeshaus"
+    },
+    {
+      "wann": "heute, Zeit offen",
+      "was": "Versteigerung von Dianas Rachekleid, Auktionator mit Hammer und Kleid auf der Puppe"
     }
   ],
   "hinweis": ""
