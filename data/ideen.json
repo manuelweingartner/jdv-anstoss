@@ -1,6 +1,6 @@
 {
   "datum": "2026-12-10",
-  "hinweis": "8 von 10 da, der Rest lädt noch.",
+  "hinweis": "10 von 10 da, der Rest lädt noch.",
   "fertig": false,
   "ideen": [
     {
@@ -34,6 +34,46 @@
       "text": "Kükentöten ist in der Schweiz verboten. Aussortiert wird nur noch bei der IV."
     },
     {
+      "id": "2026-12-10-0757-07",
+      "typ": "politisch-aktuell",
+      "stichwort": "Höheres Rentenalter sei zumutbar, sagt der Verwaltungsrat mit 72, Sitzen geht eben lange",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Rentenalter 67 sei zumutbar, sagt der Verwaltungsrat mit 72. Stimmt. Sitzen geht lange."
+    },
+    {
+      "id": "2026-12-10-0757-08",
+      "typ": "politisch-aktuell",
+      "stichwort": "Kopfprämie als Gerechtigkeit ernst genommen, Coop-Kassiererin und UBS-Chef zahlen gleich viel",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Die Coop-Kassiererin und der UBS-Chef zahlen dieselbe Krankenkassenprämie. Absolut fair. Er zahlt ein Abendessen, sie den Februar."
+    },
+    {
+      "id": "2026-12-10-0757-09",
+      "typ": "politisch-aktuell",
+      "stichwort": "Vor dem Gesetz sind alle gleich, manche kommen nur nie bis dorthin: Vergleich, Schweigeklausel, Kunsthaus-Flügel",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "steil",
+      "haltbarkeit": "evergreen",
+      "format": 17,
+      "text": "Vor dem Gesetz sind alle gleich. Nur kommen manche nie bis zum Gesetz. Vergleich. Schweigeklausel. Neuer Flügel fürs Kunsthaus."
+    },
+    {
+      "id": "2026-12-10-0757-10",
+      "typ": "politisch-aktuell",
+      "stichwort": "Waschküchenplan regelt jede Minute, wem das Haus gehört, weiss niemand",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "evergreen",
+      "format": 16,
+      "text": "Auf die Minute regelt der Waschküchenplan, wer wann waschen darf. Wem das Haus gehört, weiss niemand, nicht mal die Hausverwaltung."
+    },
+    {
       "id": "2026-12-10-0757-24",
       "typ": "politisch-aktuell",
       "stichwort": "Tannensterben nach der Rekordhitze, Christbäume werden importiert, die Angst vor Überfremdung ernst genommen",
@@ -62,26 +102,6 @@
       "haltbarkeit": "tagesgebunden",
       "format": "frei",
       "text": "Seh ich das richtig, Russland schützt seine Schattenflotte mit Fregatten und wir mit Neutralität?"
-    },
-    {
-      "id": "2026-12-10-0757-31",
-      "typ": "schnittmenge",
-      "stichwort": "Wall Street handelt neu 23 Stunden am Tag und heisst das Effizienz, bei der Betreuerin, die 24 Stunden im Haushalt arbeitet, heisst es Familienanschluss",
-      "plattform": "Threads + Bluesky + Instagram",
-      "schaerfe": "mittel",
-      "haltbarkeit": "evergreen",
-      "format": 1,
-      "text": "Die Wall Street handelt neu 23 Stunden am Tag, das heisst «Effizienz». Arbeitet eine Betreuerin aus Polen 24 Stunden im Haushalt, heisst es «Familienanschluss»."
-    },
-    {
-      "id": "2026-12-10-0757-32",
-      "typ": "politisch-aktuell",
-      "stichwort": "Firma bittet Kranke, zu Hause zu bleiben, verlangt aber ein Arztzeugnis aus dem vollen Wartezimmer",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "breit",
-      "haltbarkeit": "evergreen",
-      "format": "frei",
-      "text": "Krank zu Hause bleiben, bittet die Firma. Arztzeugnis bitte trotzdem, abzuholen im vollen Wartezimmer."
     }
   ]
 }
