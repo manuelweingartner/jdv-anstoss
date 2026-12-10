@@ -1,8 +1,38 @@
 {
   "datum": "2026-12-10",
-  "hinweis": "2 von 10 da, der Rest lädt noch.",
+  "hinweis": "5 von 10 da, der Rest lädt noch.",
   "fertig": false,
   "ideen": [
+    {
+      "id": "2026-12-10-0757-24",
+      "typ": "politisch-aktuell",
+      "stichwort": "Tannensterben nach der Rekordhitze, Christbäume werden importiert, die Angst vor Überfremdung ernst genommen",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Wegen der Rekordhitze sterben die Schweizer Tannen, dieses Jahr wird der Christbaum importiert. Schwierig, was jetzt beunruhigender ist: der Klimawandel oder eine Nordmanntanne mit Migrationshintergrund."
+    },
+    {
+      "id": "2026-12-10-0757-25",
+      "typ": "politisch-aktuell",
+      "stichwort": "Axpo verdient weniger und stösst mehr CO₂ aus, die Warnung, Klimaschutz schade dem Geschäft, ernst genommen",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Klimaschutz schadet dem Geschäft, warnt die Wirtschaft. Stimmt, Axpo hat dieses Jahr weniger verdient und mehr CO₂ ausgestossen, muss irgendwie am Klimaschutz liegen."
+    },
+    {
+      "id": "2026-12-10-0757-26",
+      "typ": "politisch-aktuell",
+      "stichwort": "Russische Fregatte eskortiert die Schattenflotte vor Norwegen, die Schweiz schützt sie auf ihre Art",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "steil",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Seh ich das richtig, Russland schützt seine Schattenflotte mit Fregatten und wir mit Neutralität?"
+    },
     {
       "id": "2026-12-10-0757-31",
       "typ": "schnittmenge",
