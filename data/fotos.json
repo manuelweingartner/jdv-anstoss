@@ -1,59 +1,61 @@
 {
-  "stand": "2026-12-10T08:00:56+01:00",
-  "lauf": "0800",
+  "stand": "2026-12-10T17:00:31+01:00",
+  "lauf": "1700",
   "fotos": [
     {
-      "id": "0800-1",
-      "titel": "Nach der Bundesratswahl – Wie steckt der ehrgeizige Thomas Aeschi die Niederlage weg?",
-      "was": "Thomas Aeschi mit versteinerter Miene im Bundeshaus nach der Wahl",
-      "richtung": "Mechanik: Rollenrede aus Sicht des Abgebildeten. Achse: jahrelange Karriereplanung gegen einen einzigen verlorenen Wahlgang.",
-      "grund": "breit",
-      "raum": "schweiz",
-      "quelle": "SRF",
-      "auch_bei": [
-        "20 Minuten"
-      ],
-      "artikel": "https://www.srf.ch/news/schweiz/nach-der-bundesratswahl-wie-steckt-der-ehrgeizige-thomas-aeschi-die-niederlage-weg",
-      "bild": "https://www.srf.ch/static/cms/images/branded_srf_news/f70d76.jpg",
-      "zeit": "2026-12-09T19:54+01:00"
-    },
-    {
-      "id": "0800-2",
-      "titel": "Nach Leitzinserhöhung - Trump schimpft über US-Notenbank",
-      "was": "Trump gestikuliert verärgert, daneben Fed-Chef Kevin Warsh bei früherem Auftritt",
-      "richtung": "Mechanik: Umetikettieren derselben Handlung. Achse: als treuer Wunschkandidat geholt gegen unabhängig entschieden, sobald es zählt.",
+      "id": "1700-1",
+      "titel": "Jahrespressekonferenz: Putin gibt sich siegessicher und schwört Volk ein",
+      "was": "Putin am Rednerpult vor Bildschirmwand, Publikum mit vorab ausgewählten Fragestellern",
+      "richtung": "Mechanik: Umetikettieren derselben Handlung, die inszenierte Fragestunde als etwas anderes Gestelltes lesen. Achse: angeblich offenes Bürgergespräch gegen vorher ausgesuchte Fragen und feststehende An",
       "grund": "breit",
       "raum": "weltweit",
       "quelle": "Tagesschau",
       "auch_bei": [
         "SRF"
       ],
-      "artikel": "https://www.tagesschau.de/ausland/amerika/leitzinserhoehung-trump-us-notenbank-100.html",
-      "bild": "https://images.tagesschau.de/image/2cceecff-40b7-4c89-99ea-a5050e81dfe1/AAABol6qxSQ/AAABnSSvrFg/16x9-big/trump-5474.jpg?width=1280",
-      "zeit": "2026-12-10T07:36+01:00"
+      "artikel": "https://www.tagesschau.de/ausland/asien/putin-donbass-100.html",
+      "bild": "https://images.tagesschau.de/image/13ba34bd-441c-4e2c-80c7-1c3a014c863e/AAABomCgJgs/AAABnSSvrFg/16x9-big/putin-1604.jpg?width=1280",
+      "zeit": "2026-12-10T16:50+01:00"
     },
     {
-      "id": "0800-3",
-      "titel": "Einmal pro Jahr hört Putin dem einfachen Bürger zu: Wieso der inszenierte «Direkte Draht» zum Präsidenten für Russlands Regime so wichtig ist",
-      "was": "Putin am Pult vor riesiger Videowand mit zugeschalteten Bürgern",
-      "richtung": "Mechanik: wörtlich nehmen, was symbolisch gemeint ist. Achse: einmal im Jahr zuhören gegen vorher sorgfältig gefilterte Fragen.",
+      "id": "1700-2",
+      "titel": "+++ Nachrichten zu Sachsen-Anhalt +++: „Keine Normalität“ mit Siegmund",
+      "was": "Gruppenfoto der Ministerpräsidentenkonferenz mit Siegmund, alle halten sichtbar Abstand",
+      "richtung": "Mechanik: Doppelmoral zwischen zwei Gruppen. Achse: lautstark verkündete Distanz gegen gemeinsames Familienfoto, dasselbe Buffet und dieselbe Sitzordnung.",
+      "grund": "breit",
+      "raum": "",
+      "quelle": "taz",
+      "auch_bei": [
+        "SRF",
+        "Spiegel",
+        "Tagesschau"
+      ],
+      "artikel": "https://taz.de/-Nachrichten-zu-Sachsen-Anhalt-/!6237536/",
+      "bild": "https://taz.de/picture/8917712/948/1021.jpeg",
+      "zeit": "2026-12-10T08:39+01:00"
+    },
+    {
+      "id": "1700-3",
+      "titel": "Nach der Bundesratswahl – Wie steckt der ehrgeizige Thomas Aeschi die Niederlage weg?",
+      "was": "Thomas Aeschi im Nationalratssaal, applaudiert dem gewählten Chiesa mit gefrorenem Lächeln",
+      "richtung": "Mechanik: Rollenrede aus Sicht des Abgebildeten. Achse: jahrelang geplanter Ehrgeiz gegen den Pflichtapplaus für den Sieger aus der eigenen Partei.",
       "grund": "memetauglich",
-      "raum": "weltweit",
-      "quelle": "NZZ",
+      "raum": "schweiz",
+      "quelle": "SRF",
       "auch_bei": [],
-      "artikel": "https://www.nzz.ch/international/putins-jahres-pressekonferenz-simulierte-direkte-demokratie-im-kreml-ld.10087183",
-      "bild": "https://img-msp-prod.nzz.ch/2026/12/09/705243f3-e3d1-47ad-a739-25d5a15ad456.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=2991,2991,x1491,y954",
-      "zeit": "2026-12-10T05:30+01:00"
+      "artikel": "https://www.srf.ch/news/schweiz/nach-der-bundesratswahl-wie-steckt-der-ehrgeizige-thomas-aeschi-die-niederlage-weg",
+      "bild": "https://www.srf.ch/static/cms/images/branded_srf_news/f70d76.jpg",
+      "zeit": "2026-12-09T19:54+01:00"
     }
   ],
   "erwartet": [
     {
-      "wann": "heute",
-      "was": "Abstimmung in der Knesset, Eisenkot und Netanjahu im Plenarsaal"
+      "wann": "heute, Zeitpunkt offen",
+      "was": "Bundesrat nach der Departementsverteilung, Chiesa mit neuem Departement vor der Presse"
     },
     {
-      "wann": "heute",
-      "was": "Ministerpräsidentenkonferenz mit Merz, Handschlag zwischen Özdemir und Siegmund"
+      "wann": "heute Nachmittag",
+      "was": "Pressekonferenz nach der Ministerpräsidentenkonferenz, Siegmund neben den übrigen Länderchefs"
     }
   ],
   "hinweis": ""
