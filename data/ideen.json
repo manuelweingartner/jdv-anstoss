@@ -4,26 +4,6 @@
   "fertig": true,
   "ideen": [
     {
-      "id": "2026-12-10-0757-01",
-      "typ": "politisch-aktuell",
-      "stichwort": "Schnee bis ins Flachland und weisse Weihnachten, gleiche Woche zündet Kyjiw im fünften Kriegswinter den Christbaum an",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "breit",
-      "haltbarkeit": "tagesgebunden",
-      "format": 18,
-      "text": "Die Schweiz fragt sich, ob es weisse Weihnachten gibt. Kyjiw zündet in derselben Woche den Christbaum an und fragt sich, ob es Strom gibt."
-    },
-    {
-      "id": "2026-12-10-0757-02",
-      "typ": "politisch-aktuell",
-      "stichwort": "Departementsverteilung: Für Chiesa wird das Wirtschaftsdepartement frei, die SVP schielt aufs Justizdepartement",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "mittel",
-      "haltbarkeit": "tagesgebunden",
-      "format": "frei",
-      "text": "Für Bundesrat Marco Chiesa wird das Wirtschaftsdepartement frei. SVP so: nö, lieber Justiz, die Wirtschaft regelt ja der Markt, Ausländer*innen leider nicht."
-    },
-    {
       "id": "2026-12-10-0757-03",
       "typ": "politisch-aktuell",
       "stichwort": "EU will das Kükentöten verbieten, die Schweiz verzichtet schon seit Januar darauf, aussortiert wird nur noch bei der IV",
@@ -31,7 +11,27 @@
       "schaerfe": "steil",
       "haltbarkeit": "evergreen",
       "format": "frei",
-      "text": "Kükentöten ist in der Schweiz verboten. Aussortiert wird nur noch bei der IV."
+      "text": "Kükentöten ist in der Schweiz verboten. Aussortiert wird nur noch bei der IV.",
+      "jury": {
+        "anker": true,
+        "witz": true,
+        "neu": true
+      }
+    },
+    {
+      "id": "2026-12-10-0757-06",
+      "typ": "politisch-aktuell",
+      "stichwort": "EU ebnet den Weg für den digitalen Euro, die Angst vor nachverfolgbarem Geld ernst genommen, aus Sorge um den Paradeplatz",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Die EU bringt den digitalen Euro, nachverfolgbares Geld. Habe Angst um den Paradeplatz.",
+      "jury": {
+        "anker": true,
+        "witz": true,
+        "neu": false
+      }
     },
     {
       "id": "2026-12-10-0757-07",
@@ -41,7 +41,12 @@
       "schaerfe": "mittel",
       "haltbarkeit": "evergreen",
       "format": "frei",
-      "text": "Rentenalter 67 sei zumutbar, sagt der Verwaltungsrat mit 72. Stimmt. Sitzen geht lange."
+      "text": "Rentenalter 67 sei zumutbar, sagt der Verwaltungsrat mit 72. Stimmt. Sitzen geht lange.",
+      "jury": {
+        "anker": true,
+        "witz": true,
+        "neu": true
+      }
     },
     {
       "id": "2026-12-10-0757-08",
@@ -51,7 +56,12 @@
       "schaerfe": "mittel",
       "haltbarkeit": "evergreen",
       "format": "frei",
-      "text": "Die Coop-Kassiererin und der UBS-Chef zahlen dieselbe Krankenkassenprämie. Absolut fair. Er zahlt ein Abendessen, sie den Februar."
+      "text": "Die Coop-Kassiererin und der UBS-Chef zahlen dieselbe Krankenkassenprämie. Absolut fair. Er zahlt ein Abendessen, sie den Februar.",
+      "jury": {
+        "anker": true,
+        "witz": true,
+        "neu": false
+      }
     },
     {
       "id": "2026-12-10-0757-09",
@@ -61,17 +71,57 @@
       "schaerfe": "steil",
       "haltbarkeit": "evergreen",
       "format": 17,
-      "text": "Vor dem Gesetz sind alle gleich. Nur kommen manche nie bis zum Gesetz. Vergleich. Schweigeklausel. Neuer Flügel fürs Kunsthaus."
+      "text": "Vor dem Gesetz sind alle gleich. Nur kommen manche nie bis zum Gesetz. Vergleich. Schweigeklausel. Neuer Flügel fürs Kunsthaus.",
+      "jury": {
+        "anker": true,
+        "witz": false,
+        "neu": true
+      }
     },
     {
-      "id": "2026-12-10-0757-10",
+      "id": "2026-12-10-0757-12",
       "typ": "politisch-aktuell",
-      "stichwort": "Waschküchenplan regelt jede Minute, wem das Haus gehört, weiss niemand",
+      "stichwort": "Warteschleife der Krankenkasse: «Ihr Anruf ist uns wichtig», ins Bundeshaus muss sie nie anrufen, weil sie dort schon sitzt",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "evergreen",
+      "format": 16,
+      "text": "«Ihr Anruf ist uns wichtig», sagt die Krankenkasse, Minute 43 in der Warteschleife. Ins Bundeshaus muss sie nie anrufen, dort sitzt sie schon.",
+      "jury": {
+        "anker": true,
+        "witz": true,
+        "neu": true
+      }
+    },
+    {
+      "id": "2026-12-10-0757-21",
+      "typ": "politisch-aktuell",
+      "stichwort": "Brack-Chef: bald kaufen Bots für uns ein, nur die Lohnarbeit nimmt uns die KI nicht ab",
       "plattform": "Threads + Bluesky",
       "schaerfe": "breit",
       "haltbarkeit": "evergreen",
-      "format": 16,
-      "text": "Auf die Minute regelt der Waschküchenplan, wer wann waschen darf. Wem das Haus gehört, weiss niemand, nicht mal die Hausverwaltung."
+      "format": "frei",
+      "text": "Bald shoppen Bots für uns, sagt der Brack-Chef. Zur Arbeit gehen wir weiterhin selbst.",
+      "jury": {
+        "anker": true,
+        "witz": false,
+        "neu": true
+      }
+    },
+    {
+      "id": "2026-12-10-0757-22",
+      "typ": "politisch-aktuell",
+      "stichwort": "Kyjiw zündet im fünften Kriegswinter den Weihnachtsbaum an, die Schweiz schickt Neutralität als Geschenk",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Kyjiw zündet im fünften Kriegswinter seinen Weihnachtsbaum an, die Schweiz schickt wie jedes Jahr ihre Neutralität. Wärmt nicht, leuchtet nicht, hält ewig.",
+      "jury": {
+        "anker": true,
+        "witz": false,
+        "neu": true
+      }
     },
     {
       "id": "2026-12-10-0757-24",
@@ -81,27 +131,27 @@
       "schaerfe": "mittel",
       "haltbarkeit": "tagesgebunden",
       "format": "frei",
-      "text": "Wegen der Rekordhitze sterben die Schweizer Tannen, dieses Jahr wird der Christbaum importiert. Schwierig, was jetzt beunruhigender ist: der Klimawandel oder eine Nordmanntanne mit Migrationshintergrund."
+      "text": "Wegen der Rekordhitze sterben die Schweizer Tannen, dieses Jahr wird der Christbaum importiert. Schwierig, was jetzt beunruhigender ist: der Klimawandel oder eine Nordmanntanne mit Migrationshintergrund.",
+      "jury": {
+        "anker": true,
+        "witz": true,
+        "neu": true
+      }
     },
     {
-      "id": "2026-12-10-0757-25",
+      "id": "2026-12-10-0757-27",
       "typ": "politisch-aktuell",
-      "stichwort": "Axpo verdient weniger und stösst mehr CO₂ aus, die Warnung, Klimaschutz schade dem Geschäft, ernst genommen",
+      "stichwort": "Unbezahltes Praktikum in der Zürcher Kanzlei, offen für alle, die Bewerbung braucht einen Vater",
       "plattform": "Threads + Bluesky",
       "schaerfe": "breit",
-      "haltbarkeit": "tagesgebunden",
+      "haltbarkeit": "evergreen",
       "format": "frei",
-      "text": "Klimaschutz schadet dem Geschäft, warnt die Wirtschaft. Stimmt, Axpo hat dieses Jahr weniger verdient und mehr CO₂ ausgestossen, muss irgendwie am Klimaschutz liegen."
-    },
-    {
-      "id": "2026-12-10-0757-26",
-      "typ": "politisch-aktuell",
-      "stichwort": "Russische Fregatte eskortiert die Schattenflotte vor Norwegen, die Schweiz schützt sie auf ihre Art",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "steil",
-      "haltbarkeit": "tagesgebunden",
-      "format": "frei",
-      "text": "Seh ich das richtig, Russland schützt seine Schattenflotte mit Fregatten und wir mit Neutralität?"
+      "text": "Unbezahltes Praktikum bei einer Zürcher Kanzlei, offen für alle. Bewerbung mit Lebenslauf und Vater.",
+      "jury": {
+        "anker": true,
+        "witz": true,
+        "neu": true
+      }
     }
   ]
 }
