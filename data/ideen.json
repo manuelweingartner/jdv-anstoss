@@ -1,8 +1,38 @@
 {
   "datum": "2026-12-10",
-  "hinweis": "5 von 10 da, der Rest lädt noch.",
+  "hinweis": "8 von 10 da, der Rest lädt noch.",
   "fertig": false,
   "ideen": [
+    {
+      "id": "2026-12-10-0757-01",
+      "typ": "politisch-aktuell",
+      "stichwort": "Schnee bis ins Flachland und weisse Weihnachten, gleiche Woche zündet Kyjiw im fünften Kriegswinter den Christbaum an",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "tagesgebunden",
+      "format": 18,
+      "text": "Die Schweiz fragt sich, ob es weisse Weihnachten gibt. Kyjiw zündet in derselben Woche den Christbaum an und fragt sich, ob es Strom gibt."
+    },
+    {
+      "id": "2026-12-10-0757-02",
+      "typ": "politisch-aktuell",
+      "stichwort": "Departementsverteilung: Für Chiesa wird das Wirtschaftsdepartement frei, die SVP schielt aufs Justizdepartement",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Für Bundesrat Marco Chiesa wird das Wirtschaftsdepartement frei. SVP so: nö, lieber Justiz, die Wirtschaft regelt ja der Markt, Ausländer*innen leider nicht."
+    },
+    {
+      "id": "2026-12-10-0757-03",
+      "typ": "politisch-aktuell",
+      "stichwort": "EU will das Kükentöten verbieten, die Schweiz verzichtet schon seit Januar darauf, aussortiert wird nur noch bei der IV",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "steil",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Kükentöten ist in der Schweiz verboten. Aussortiert wird nur noch bei der IV."
+    },
     {
       "id": "2026-12-10-0757-24",
       "typ": "politisch-aktuell",
