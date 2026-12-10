@@ -1,52 +1,60 @@
 {
-  "stand": "2026-12-09T17:00:48+01:00",
-  "lauf": "1700",
+  "stand": "2026-12-10T08:00:56+01:00",
+  "lauf": "0800",
   "fotos": [
     {
-      "id": "1700-1",
-      "titel": "Marco Chiesa wird Bundesrat – «Marco, Marco!» – wie die Tessiner Delegation die Wahl feiert",
-      "was": "Tessiner SVP-Delegation jubelt mit Fahnen und Sprechchören in Bern",
-      "richtung": "Mechanik: Umetikettieren derselben Handlung, der Jubel wird zum Fussballfest nach einem Meistertitel. Achse: Volksfest-Ekstase gegen eine Wahl, die als kleineres Übel und Wahl gegen Aeschi gilt.",
+      "id": "0800-1",
+      "titel": "Nach der Bundesratswahl – Wie steckt der ehrgeizige Thomas Aeschi die Niederlage weg?",
+      "was": "Thomas Aeschi mit versteinerter Miene im Bundeshaus nach der Wahl",
+      "richtung": "Mechanik: Rollenrede aus Sicht des Abgebildeten. Achse: jahrelange Karriereplanung gegen einen einzigen verlorenen Wahlgang.",
       "grund": "breit",
       "raum": "schweiz",
       "quelle": "SRF",
       "auch_bei": [
-        "20 Minuten",
-        "NZZ"
+        "20 Minuten"
       ],
-      "artikel": "https://www.srf.ch/news/schweiz/marco-chiesa-wird-bundesrat-marco-marco-wie-die-tessiner-delegation-die-wahl-feiert",
-      "bild": "https://www.srf.ch/static/cms/images/branded_srf_news/7a15b4.jpg",
-      "zeit": "2026-12-09T16:44+01:00"
+      "artikel": "https://www.srf.ch/news/schweiz/nach-der-bundesratswahl-wie-steckt-der-ehrgeizige-thomas-aeschi-die-niederlage-weg",
+      "bild": "https://www.srf.ch/static/cms/images/branded_srf_news/f70d76.jpg",
+      "zeit": "2026-12-09T19:54+01:00"
     },
     {
-      "id": "1700-2",
-      "titel": "Trump als Vorbild: Die EU will China mit Zöllen und Quoten bestrafen, wenn es Europa wirtschaftlich bedrängt",
-      "was": "EU-Kommission am Pressepult in Brüssel vor Europaflaggen",
-      "richtung": "Mechanik: Doppelmoral zwischen zwei Gruppen. Achse: Europa beklagt Trumps Zollpolitik und übernimmt sie jetzt selbst als Vorbild.",
+      "id": "0800-2",
+      "titel": "Nach Leitzinserhöhung - Trump schimpft über US-Notenbank",
+      "was": "Trump gestikuliert verärgert, daneben Fed-Chef Kevin Warsh bei früherem Auftritt",
+      "richtung": "Mechanik: Umetikettieren derselben Handlung. Achse: als treuer Wunschkandidat geholt gegen unabhängig entschieden, sobald es zählt.",
       "grund": "breit",
       "raum": "weltweit",
-      "quelle": "NZZ",
+      "quelle": "Tagesschau",
       "auch_bei": [
-        "Spiegel"
+        "SRF"
       ],
-      "artikel": "https://www.nzz.ch/wirtschaft/trump-als-vorbild-die-eu-will-china-mit-zoellen-und-quoten-bestrafen-wenn-es-europa-wirtschaftlich-bedraengt-ld.10087304",
-      "bild": "https://img-msp-prod.nzz.ch/2026/12/09/143acde7-904a-430b-a5f7-56e087e1c527.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=1582,1582,x715,y4",
-      "zeit": "2026-12-09T15:20+01:00"
+      "artikel": "https://www.tagesschau.de/ausland/amerika/leitzinserhoehung-trump-us-notenbank-100.html",
+      "bild": "https://images.tagesschau.de/image/2cceecff-40b7-4c89-99ea-a5050e81dfe1/AAABol6qxSQ/AAABnSSvrFg/16x9-big/trump-5474.jpg?width=1280",
+      "zeit": "2026-12-10T07:36+01:00"
     },
     {
-      "id": "1700-3",
-      "titel": "Ein Tanz um das Opernhaus im Zürcher Parlament: Die Bürgerlichen finden, dass die zu tiefen Löhne des Ballettensembles keine Angelegenheit des Kantons seien",
-      "was": "Ballettensemble des Zürcher Opernhauses tanzt auf der Bühne",
-      "richtung": "Mechanik: wörtlich nehmen, was symbolisch gemeint ist, der Tanz um das Opernhaus. Achse: Das Parlament tanzt um die Zuständigkeit herum, das Ensemble tanzt für zu tiefe Löhne.",
+      "id": "0800-3",
+      "titel": "Einmal pro Jahr hört Putin dem einfachen Bürger zu: Wieso der inszenierte «Direkte Draht» zum Präsidenten für Russlands Regime so wichtig ist",
+      "was": "Putin am Pult vor riesiger Videowand mit zugeschalteten Bürgern",
+      "richtung": "Mechanik: wörtlich nehmen, was symbolisch gemeint ist. Achse: einmal im Jahr zuhören gegen vorher sorgfältig gefilterte Fragen.",
       "grund": "memetauglich",
-      "raum": "schweiz",
+      "raum": "weltweit",
       "quelle": "NZZ",
       "auch_bei": [],
-      "artikel": "https://www.nzz.ch/zuerich/ein-tanz-um-das-opernhaus-im-zuercher-parlament-die-buergerlichen-finden-dass-die-zu-tiefen-loehne-des-ballettensembles-keine-angelegenheit-des-kantons-seien-ld.10087217",
-      "bild": "https://img-msp-prod.nzz.ch/2026/11/17/5772fd54-71c5-4181-a159-a6c7038db775.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=1769,1769,x0,y340",
-      "zeit": "2026-12-09T16:00+01:00"
+      "artikel": "https://www.nzz.ch/international/putins-jahres-pressekonferenz-simulierte-direkte-demokratie-im-kreml-ld.10087183",
+      "bild": "https://img-msp-prod.nzz.ch/2026/12/09/705243f3-e3d1-47ad-a739-25d5a15ad456.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=2991,2991,x1491,y954",
+      "zeit": "2026-12-10T05:30+01:00"
     }
   ],
-  "erwartet": [],
+  "erwartet": [
+    {
+      "wann": "heute",
+      "was": "Abstimmung in der Knesset, Eisenkot und Netanjahu im Plenarsaal"
+    },
+    {
+      "wann": "heute",
+      "was": "Ministerpräsidentenkonferenz mit Merz, Handschlag zwischen Özdemir und Siegmund"
+    }
+  ],
   "hinweis": ""
 }
