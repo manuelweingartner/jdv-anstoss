@@ -1,61 +1,56 @@
 {
-  "stand": "2026-12-11T08:00:28+01:00",
-  "lauf": "0800",
+  "stand": "2026-12-11T17:00:36+01:00",
+  "lauf": "1700",
   "fotos": [
     {
-      "id": "0800-1",
-      "titel": "Die AfD-Regierung in Sachsen-Anhalt ist ein Problem für die Nato",
-      "was": "Gruppenfoto der Ministerpräsidentenkonferenz im Kanzleramt, Siegmund am Rand neben Merz",
-      "richtung": "Mechanik: Rollenrede aus Sicht des Abgebildeten, der sich über das ausgelassene Frühstück beklagt. Achse: Brandmauer als Sitzordnung beim Kaffee gegen gemeinsames Lächeln auf dem offiziellen Gruppenfo",
+      "id": "1700-1",
+      "titel": "Ausbildung und Forschung – Bundesrat will Lifesciences-Standort Schweiz stärken",
+      "was": "Bundesrat an der Medienkonferenz, vielleicht im Labor mit Pharmavertretern",
+      "richtung": "Mechanik: Doppelmoral zwischen zwei Gruppen. Achse: Der Bundesrat rettet den Pharmastandort, und die Prämienzahlenden zahlen die Medikamentenpreise.",
       "grund": "breit",
-      "raum": "weltweit",
+      "raum": "schweiz",
+      "quelle": "SRF",
+      "auch_bei": [
+        "NZZ"
+      ],
+      "artikel": "https://www.srf.ch/news/schweiz/ausbildung-und-forschung-bundesrat-will-lifesciences-standort-schweiz-staerken",
+      "bild": "https://www.srf.ch/static/cms/images/branded_srf_news/dbffb5d.jpg",
+      "zeit": "2026-12-11T16:35+01:00"
+    },
+    {
+      "id": "1700-2",
+      "titel": "Mit diesen Männern will Gadi Eisenkot Israel verändern",
+      "was": "Eisenkot mit seinen Ministern beim Gruppenfoto oder Handschlag",
+      "richtung": "Mechanik: Umetikettieren derselben Handlung. Achse: Gefeiert wird ein Neuanfang, regiert wird mit einer Minderheitsregierung, die jederzeit kippen kann.",
+      "grund": "breit",
+      "raum": "",
       "quelle": "NZZ",
       "auch_bei": [
-        "Spiegel",
+        "SRF",
         "Tagesschau"
       ],
-      "artikel": "https://www.nzz.ch/pro/afd-in-sachsen-anhalt-folgen-fuer-die-sicherheit-deutschlands-und-die-nato-ld.10088434",
-      "bild": "https://img-msp-prod.nzz.ch/2026/12/08/6bdfa49f-4716-41db-b4f3-0c9f4301b5c0.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=3882,3882,x971,y0",
-      "zeit": "2026-12-11T05:30+01:00"
+      "artikel": "https://www.nzz.ch/international/mit-diesen-maennern-will-gadi-eisenkot-israel-veraendern-ld.10089739",
+      "bild": "https://img-msp-prod.nzz.ch/2026/12/11/016e1347-389c-4ff5-a5c8-2125447e86b7.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=1333,1333,x334,y0",
+      "zeit": "2026-12-11T15:31+01:00"
     },
     {
-      "id": "0800-2",
-      "titel": "Israel: Gadi Eisenkot will »neues Kapitel aufschlagen«, telefoniert mit Donald Trump",
-      "was": "Eisenkot am Telefon oder im Knesset-Tumult nach der Vertrauensabstimmung",
-      "richtung": "Mechanik: Umetikettieren derselben Handlung, der erste Anruf als Neuanfang verkauft. Achse: neues Kapitel versprochen gegen dieselbe Nummer in Washington als erste Wahl.",
-      "grund": "breit",
-      "raum": "weltweit",
-      "quelle": "Spiegel",
-      "auch_bei": [
-        "Tagesschau",
-        "taz"
-      ],
-      "artikel": "https://www.spiegel.de/ausland/israel-gadi-eisenkot-will-neues-kapitel-aufschlagen-telefoniert-mit-donald-trump-a-cdf7c5a5-d358-4f32-8d9e-db711417fda6#ref=rss",
-      "bild": "https://cdn.prod.www.spiegel.de/images/4437ee49-4cf3-4e67-a389-25be98c7f463_w520_r2.08_fpx36.67_fpy44.99.jpg",
-      "zeit": "2026-12-11T07:27+01:00"
-    },
-    {
-      "id": "0800-3",
-      "titel": "SP-Badran tobt über «rechtes Machtkartell», SVP und Bauern jubeln",
-      "was": "Marco Chiesa strahlend nach der Departementsverteilung, Bundesratskollegen daneben",
-      "richtung": "Mechanik: Umetikettieren derselben Handlung, die ausgebliebene Rochade als grosse Reform gefeiert. Achse: Bundesratswahl als Aufbruch gegen alle behalten ihr Büro und der Neue nimmt, was übrig bleibt.",
+      "id": "1700-3",
+      "titel": "Fast halbe Million Franken: «VD 7» überflügelt sogar «SO 1»",
+      "was": "Autonummer VD 7 im Bild, Steigerung um fast eine halbe Million",
+      "richtung": "Mechanik: Grössenordnung an etwas Unpassendem messen. Achse: Eine halbe Million für eine einzige Ziffer auf Blech, während anderswo um jeden Franken gefeilscht wird.",
       "grund": "memetauglich",
       "raum": "schweiz",
       "quelle": "20 Minuten",
       "auch_bei": [],
-      "artikel": "https://www.20min.ch/story/jans-bleibt-asylminister-sp-badran-tobt-ueber-rechtes-machtkartell-svp-und-bauern-jubeln-103683079",
-      "bild": "https://image.20min.ch/2026/12/10/ec869890-4073-4cd9-be4b-9b7a1bf83ec4.jpg?s=04f92840904c59ba9feb3517ca68667d",
-      "zeit": "2026-12-10T20:45+01:00"
+      "artikel": "https://www.20min.ch/story/autonummer-auktion-fast-eine-halbe-million-fuer-vd-7-und-der-preis-steigt-weiter-103683452",
+      "bild": "https://image.20min.ch/2026/12/11/e9e6c269-c4b1-4f0b-95b4-58c8acd6ecc4.jpg?s=2c8916d3c53d4352e6991b2fac429bb5",
+      "zeit": "2026-12-11T16:07+01:00"
     }
   ],
   "erwartet": [
     {
-      "wann": "heute Nachmittag",
-      "was": "Bundesrat vor den Medien zum Bericht über Medikamentenpreise und den Druck aus den USA"
-    },
-    {
-      "wann": "heute im Laufe des Tages",
-      "was": "Bundestag stimmt über die Pflegereform ab, Abstimmungsbilder aus dem Plenum"
+      "wann": "heute im Lauf des Tages",
+      "was": "Ernennung weiterer Staatssekretäre in Sachsen-Anhalt, Urkundenübergabe mit Handschlag"
     }
   ],
   "hinweis": ""
