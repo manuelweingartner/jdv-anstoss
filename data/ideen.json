@@ -1,6 +1,6 @@
 {
   "datum": "2026-12-11",
-  "hinweis": "6 von 10 da, der Rest lädt noch.",
+  "hinweis": "9 von 10 da, der Rest lädt noch.",
   "fertig": false,
   "ideen": [
     {
@@ -22,6 +22,36 @@
       "haltbarkeit": "evergreen",
       "format": "frei",
       "text": "Hier eine Liste aller Packungen, die beim Schrumpfen auch billiger geworden sind:\n-\n-\nDanke für Ihren Einkauf."
+    },
+    {
+      "id": "2026-12-11-0757-21",
+      "typ": "politisch-aktuell",
+      "stichwort": "EU gibt Militärzügen im Krisenfall Vorfahrt vor Personenzügen, für SBB-Pendler*innen ändert sich nur die Durchsage",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "EU-Beschluss: Im Krisenfall haben Panzerzüge Vorfahrt. Für SBB-Pendler*innen ändert sich nur die Durchsage."
+    },
+    {
+      "id": "2026-12-11-0757-22",
+      "typ": "politisch-aktuell",
+      "stichwort": "Chiesa wird Wirtschaftsminister, am selben Tag prüft der Bundesrat auf US-Druck höhere Medikamentenpreise, fremde Richter rezeptpflichtig",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "tagesgebunden",
+      "format": 18,
+      "text": "Am Tag, an dem SVP-Mann Chiesa Wirtschaftsminister wird, prüft der Bundesrat höhere Medikamentenpreise, weil Washington es verlangt. Fremde Richter. Jetzt rezeptpflichtig."
+    },
+    {
+      "id": "2026-12-11-0757-23",
+      "typ": "politisch-aktuell",
+      "stichwort": "Vaglia macht zum Tode verurteilte Iraner zu Ehrenbürgern, in der Schweiz läge das Einbürgerungsgesuch bis nach der Hinrichtung beim Gemeinderat",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "steil",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Die italienische Gemeinde Vaglia macht sechs zum Tode verurteilte Iraner zu Ehrenbürgern. Bei uns läge ihr Einbürgerungsgesuch noch beim Gemeinderat. Bis nach der Hinrichtung."
     },
     {
       "id": "2026-12-11-0757-27",
