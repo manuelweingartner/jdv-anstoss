@@ -1,61 +1,61 @@
 {
-  "stand": "2026-12-10T17:00:31+01:00",
-  "lauf": "1700",
+  "stand": "2026-12-11T08:00:28+01:00",
+  "lauf": "0800",
   "fotos": [
     {
-      "id": "1700-1",
-      "titel": "Jahrespressekonferenz: Putin gibt sich siegessicher und schwört Volk ein",
-      "was": "Putin am Rednerpult vor Bildschirmwand, Publikum mit vorab ausgewählten Fragestellern",
-      "richtung": "Mechanik: Umetikettieren derselben Handlung, die inszenierte Fragestunde als etwas anderes Gestelltes lesen. Achse: angeblich offenes Bürgergespräch gegen vorher ausgesuchte Fragen und feststehende An",
+      "id": "0800-1",
+      "titel": "Die AfD-Regierung in Sachsen-Anhalt ist ein Problem für die Nato",
+      "was": "Gruppenfoto der Ministerpräsidentenkonferenz im Kanzleramt, Siegmund am Rand neben Merz",
+      "richtung": "Mechanik: Rollenrede aus Sicht des Abgebildeten, der sich über das ausgelassene Frühstück beklagt. Achse: Brandmauer als Sitzordnung beim Kaffee gegen gemeinsames Lächeln auf dem offiziellen Gruppenfo",
       "grund": "breit",
       "raum": "weltweit",
-      "quelle": "Tagesschau",
+      "quelle": "NZZ",
       "auch_bei": [
-        "SRF"
-      ],
-      "artikel": "https://www.tagesschau.de/ausland/asien/putin-donbass-100.html",
-      "bild": "https://images.tagesschau.de/image/13ba34bd-441c-4e2c-80c7-1c3a014c863e/AAABomCgJgs/AAABnSSvrFg/16x9-big/putin-1604.jpg?width=1280",
-      "zeit": "2026-12-10T16:50+01:00"
-    },
-    {
-      "id": "1700-2",
-      "titel": "+++ Nachrichten zu Sachsen-Anhalt +++: „Keine Normalität“ mit Siegmund",
-      "was": "Gruppenfoto der Ministerpräsidentenkonferenz mit Siegmund, alle halten sichtbar Abstand",
-      "richtung": "Mechanik: Doppelmoral zwischen zwei Gruppen. Achse: lautstark verkündete Distanz gegen gemeinsames Familienfoto, dasselbe Buffet und dieselbe Sitzordnung.",
-      "grund": "breit",
-      "raum": "",
-      "quelle": "taz",
-      "auch_bei": [
-        "SRF",
         "Spiegel",
         "Tagesschau"
       ],
-      "artikel": "https://taz.de/-Nachrichten-zu-Sachsen-Anhalt-/!6237536/",
-      "bild": "https://taz.de/picture/8917712/948/1021.jpeg",
-      "zeit": "2026-12-10T08:39+01:00"
+      "artikel": "https://www.nzz.ch/pro/afd-in-sachsen-anhalt-folgen-fuer-die-sicherheit-deutschlands-und-die-nato-ld.10088434",
+      "bild": "https://img-msp-prod.nzz.ch/2026/12/08/6bdfa49f-4716-41db-b4f3-0c9f4301b5c0.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=3882,3882,x971,y0",
+      "zeit": "2026-12-11T05:30+01:00"
     },
     {
-      "id": "1700-3",
-      "titel": "Nach der Bundesratswahl – Wie steckt der ehrgeizige Thomas Aeschi die Niederlage weg?",
-      "was": "Thomas Aeschi im Nationalratssaal, applaudiert dem gewählten Chiesa mit gefrorenem Lächeln",
-      "richtung": "Mechanik: Rollenrede aus Sicht des Abgebildeten. Achse: jahrelang geplanter Ehrgeiz gegen den Pflichtapplaus für den Sieger aus der eigenen Partei.",
+      "id": "0800-2",
+      "titel": "Israel: Gadi Eisenkot will »neues Kapitel aufschlagen«, telefoniert mit Donald Trump",
+      "was": "Eisenkot am Telefon oder im Knesset-Tumult nach der Vertrauensabstimmung",
+      "richtung": "Mechanik: Umetikettieren derselben Handlung, der erste Anruf als Neuanfang verkauft. Achse: neues Kapitel versprochen gegen dieselbe Nummer in Washington als erste Wahl.",
+      "grund": "breit",
+      "raum": "weltweit",
+      "quelle": "Spiegel",
+      "auch_bei": [
+        "Tagesschau",
+        "taz"
+      ],
+      "artikel": "https://www.spiegel.de/ausland/israel-gadi-eisenkot-will-neues-kapitel-aufschlagen-telefoniert-mit-donald-trump-a-cdf7c5a5-d358-4f32-8d9e-db711417fda6#ref=rss",
+      "bild": "https://cdn.prod.www.spiegel.de/images/4437ee49-4cf3-4e67-a389-25be98c7f463_w520_r2.08_fpx36.67_fpy44.99.jpg",
+      "zeit": "2026-12-11T07:27+01:00"
+    },
+    {
+      "id": "0800-3",
+      "titel": "SP-Badran tobt über «rechtes Machtkartell», SVP und Bauern jubeln",
+      "was": "Marco Chiesa strahlend nach der Departementsverteilung, Bundesratskollegen daneben",
+      "richtung": "Mechanik: Umetikettieren derselben Handlung, die ausgebliebene Rochade als grosse Reform gefeiert. Achse: Bundesratswahl als Aufbruch gegen alle behalten ihr Büro und der Neue nimmt, was übrig bleibt.",
       "grund": "memetauglich",
       "raum": "schweiz",
-      "quelle": "SRF",
+      "quelle": "20 Minuten",
       "auch_bei": [],
-      "artikel": "https://www.srf.ch/news/schweiz/nach-der-bundesratswahl-wie-steckt-der-ehrgeizige-thomas-aeschi-die-niederlage-weg",
-      "bild": "https://www.srf.ch/static/cms/images/branded_srf_news/f70d76.jpg",
-      "zeit": "2026-12-09T19:54+01:00"
+      "artikel": "https://www.20min.ch/story/jans-bleibt-asylminister-sp-badran-tobt-ueber-rechtes-machtkartell-svp-und-bauern-jubeln-103683079",
+      "bild": "https://image.20min.ch/2026/12/10/ec869890-4073-4cd9-be4b-9b7a1bf83ec4.jpg?s=04f92840904c59ba9feb3517ca68667d",
+      "zeit": "2026-12-10T20:45+01:00"
     }
   ],
   "erwartet": [
     {
-      "wann": "heute, Zeitpunkt offen",
-      "was": "Bundesrat nach der Departementsverteilung, Chiesa mit neuem Departement vor der Presse"
+      "wann": "heute Nachmittag",
+      "was": "Bundesrat vor den Medien zum Bericht über Medikamentenpreise und den Druck aus den USA"
     },
     {
-      "wann": "heute Nachmittag",
-      "was": "Pressekonferenz nach der Ministerpräsidentenkonferenz, Siegmund neben den übrigen Länderchefs"
+      "wann": "heute im Laufe des Tages",
+      "was": "Bundestag stimmt über die Pflegereform ab, Abstimmungsbilder aus dem Plenum"
     }
   ],
   "hinweis": ""
