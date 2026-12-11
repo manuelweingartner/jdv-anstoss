@@ -1,6 +1,6 @@
 {
   "datum": "2026-12-11",
-  "hinweis": "10 Vorschläge, Dubletten-Check läuft noch.",
+  "hinweis": "1 Idee aussortiert und nicht ersetzt, Liste hat 9 statt 10.",
   "fertig": true,
   "ideen": [
     {
@@ -12,6 +12,21 @@
       "haltbarkeit": "tagesgebunden",
       "format": 3,
       "text": "Im Krisenfall bekommen Panzerzüge in der EU Vorfahrt. Für alle anderen: Verzögerung im Betriebsablauf.",
+      "jury": {
+        "anker": true,
+        "witz": false,
+        "neu": true
+      }
+    },
+    {
+      "id": "2026-12-11-0757-02",
+      "typ": "politisch-aktuell",
+      "stichwort": "US-Druck auf Medikamentenpreise, Pharma reicht die Rechnung an die Schweiz weiter, der Bundesrat schreibt einen Bericht",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Trump will billigere Medikamente für Amerika. Roche so: gerne, dann zahlt halt die Schweiz mehr, Bundesrat so: klingt fair, Bericht folgt.",
       "jury": {
         "anker": true,
         "witz": false,
@@ -34,6 +49,21 @@
       }
     },
     {
+      "id": "2026-12-11-0757-05",
+      "typ": "politisch-aktuell",
+      "stichwort": "Privatisierungsdogma ernst genommen: Indonesien verkauft Staatshotels, gleiche Woche will Musk Texas kaufen",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Stimmt, der Staat ist ein schlechter Unternehmer und gehört verkauft. Indonesien fängt diese Woche bei den Hotels an, Elon Musk gleich bei Texas.",
+      "jury": {
+        "anker": true,
+        "witz": false,
+        "neu": false
+      }
+    },
+    {
       "id": "2026-12-11-0757-10",
       "typ": "politisch-aktuell",
       "stichwort": "Goldküste gegen Sans-Papiers, rhetorische Frage im Namen der Person, die dort den Pool putzt",
@@ -46,21 +76,6 @@
         "anker": true,
         "witz": true,
         "neu": false
-      }
-    },
-    {
-      "id": "2026-12-11-0757-21",
-      "typ": "politisch-aktuell",
-      "stichwort": "EU gibt Militärzügen im Krisenfall Vorfahrt vor Personenzügen, für SBB-Pendler*innen ändert sich nur die Durchsage",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "breit",
-      "haltbarkeit": "tagesgebunden",
-      "format": "frei",
-      "text": "EU-Beschluss: Im Krisenfall haben Panzerzüge Vorfahrt. Für SBB-Pendler*innen ändert sich nur die Durchsage.",
-      "jury": {
-        "anker": true,
-        "neu": true,
-        "witz": true
       }
     },
     {
@@ -79,21 +94,6 @@
       }
     },
     {
-      "id": "2026-12-11-0757-24",
-      "typ": "politisch-aktuell",
-      "stichwort": "SVP Aargau entzieht Nationalrat Alois Huber wegen Steuer- und AHV-Schulden das Vertrauen, die Ausschaffungslogik ernst genommen",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "mittel",
-      "haltbarkeit": "tagesgebunden",
-      "format": "frei",
-      "text": "SVP-Nationalrat Alois Huber hat Schulden bei Steuern und AHV. Stimmt, wer nicht einzahlt, gehört ausgeschafft, weiss jetzt nur nicht genau, wohin mit einem Aargauer.",
-      "jury": {
-        "anker": true,
-        "witz": true,
-        "neu": false
-      }
-    },
-    {
       "id": "2026-12-11-0757-25",
       "typ": "politisch-aktuell",
       "stichwort": "Moskauer Gericht schickt Journalisten Roldugin wegen Recherchen zum Reichtum der Regierung ins Straflager, Schweizer Selbstbild ernst genommen",
@@ -109,36 +109,6 @@
       }
     },
     {
-      "id": "2026-12-11-0757-26",
-      "typ": "schnittmenge",
-      "stichwort": "Angst vor Sozialbetrug ernst genommen, bis die IV einer Long-Covid-Betroffenen glaubt",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "steil",
-      "haltbarkeit": "evergreen",
-      "format": "frei",
-      "text": "Habe Angst vor Sozialbetrug. Neulich hat die IV einer Frau mit Long Covid geglaubt.",
-      "jury": {
-        "anker": true,
-        "witz": true,
-        "neu": true
-      }
-    },
-    {
-      "id": "2026-12-11-0757-29",
-      "typ": "politisch-aktuell",
-      "stichwort": "Vier-Tage-Woche gilt als unbezahlbar, Aktionär*innen haben die Null-Tage-Woche",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "mittel",
-      "haltbarkeit": "evergreen",
-      "format": 1,
-      "text": "Die Vier-Tage-Woche sei unbezahlbar, sagen die Arbeitgeber. Für Aktionär*innen gibt es die Null-Tage-Woche seit jeher.",
-      "jury": {
-        "anker": false,
-        "neu": true,
-        "witz": true
-      }
-    },
-    {
       "id": "2026-12-11-0757-30",
       "typ": "politisch-aktuell",
       "stichwort": "Zürichberg reagiert auf Lohnforderung der Putzhilfe und auf Gebührenerhöhung des Vermögensverwalters",
@@ -151,6 +121,21 @@
         "anker": true,
         "neu": false,
         "witz": true
+      }
+    },
+    {
+      "id": "2026-12-11-0757-32",
+      "typ": "politisch-aktuell",
+      "stichwort": "Shrinkflation als Solidarität mit den Lohnabhängigen, Toblerone fühlt mit",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Mehr Prämie, mehr Miete, gleicher Lohn. Toblerone so: Wir fühlen mit, uns fehlen auch Zacken. Und das Matterhorn.",
+      "jury": {
+        "anker": true,
+        "witz": false,
+        "neu": true
       }
     }
   ]
