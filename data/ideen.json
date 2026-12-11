@@ -1,8 +1,38 @@
 {
   "datum": "2026-12-11",
-  "hinweis": "9 von 10 da, der Rest lädt noch.",
+  "hinweis": "10 von 10 da, der Rest lädt noch.",
   "fertig": false,
   "ideen": [
+    {
+      "id": "2026-12-11-0757-04",
+      "typ": "politisch-aktuell",
+      "stichwort": "SVP Aargau will Alois Huber wegen Steuer- und AHV-Schulden loswerden, gespielte Verwirrung, weil er doch nur das Versprechen gelebt hat",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "steil",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Seh ich das richtig, die SVP Aargau will Alois Huber loswerden, weil er keine Steuern und keine AHV bezahlt hat? Dachte, das sei das Wahlversprechen."
+    },
+    {
+      "id": "2026-12-11-0757-05",
+      "typ": "politisch-aktuell",
+      "stichwort": "Privatisierungsdogma ernst genommen: Indonesien verkauft Staatshotels, gleiche Woche will Musk Texas kaufen",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Stimmt, der Staat ist ein schlechter Unternehmer und gehört verkauft. Indonesien fängt diese Woche bei den Hotels an, Elon Musk gleich bei Texas."
+    },
+    {
+      "id": "2026-12-11-0757-06",
+      "typ": "politisch-aktuell",
+      "stichwort": "Sorge um Drogen in der Fankurve ernst genommen, im VIP-Sektor heisst dasselbe anders",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Schlimm, Fussballfans brauchen immer öfter Hilfe wegen Drogen. Im VIP-Sektor heisst das Networking."
+    },
     {
       "id": "2026-12-11-0757-11",
       "typ": "schnittmenge",
@@ -72,26 +102,6 @@
       "haltbarkeit": "evergreen",
       "format": "frei",
       "text": "Wer länger lebt, soll länger arbeiten, findet der Arbeitgeberverband. Darf dann der Gerüstbauer, der Jahre vor seinem Chef stirbt, entsprechend früher aufhören?"
-    },
-    {
-      "id": "2026-12-11-0757-29",
-      "typ": "politisch-aktuell",
-      "stichwort": "Vier-Tage-Woche gilt als unbezahlbar, Aktionär*innen haben die Null-Tage-Woche",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "mittel",
-      "haltbarkeit": "evergreen",
-      "format": 1,
-      "text": "Die Vier-Tage-Woche sei unbezahlbar, sagen die Arbeitgeber. Für Aktionär*innen gibt es die Null-Tage-Woche seit jeher."
-    },
-    {
-      "id": "2026-12-11-0757-30",
-      "typ": "politisch-aktuell",
-      "stichwort": "Zürichberg reagiert auf Lohnforderung der Putzhilfe und auf Gebührenerhöhung des Vermögensverwalters",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "steil",
-      "haltbarkeit": "evergreen",
-      "format": "frei",
-      "text": "Putzhilfe will mehr Lohn, Zürichberg so: Frechheit, wir zahlen doch schon bar. Vermögensverwalter will mehr Gebühren, Zürichberg so: selbstverständlich, mit Apéro."
     }
   ]
 }
