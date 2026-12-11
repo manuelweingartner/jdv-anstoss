@@ -27077,6 +27077,166 @@
         "neu": true
       },
       "datum": "2026-12-09"
+    },
+    {
+      "id": "2026-12-10-0757-03",
+      "typ": "politisch-aktuell",
+      "stichwort": "EU will das Kükentöten verbieten, die Schweiz verzichtet schon seit Januar darauf, aussortiert wird nur noch bei der IV",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "steil",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Kükentöten ist in der Schweiz verboten. Aussortiert wird nur noch bei der IV.",
+      "jury": {
+        "anker": true,
+        "witz": true,
+        "neu": true
+      },
+      "datum": "2026-12-10"
+    },
+    {
+      "id": "2026-12-10-0757-06",
+      "typ": "politisch-aktuell",
+      "stichwort": "EU ebnet den Weg für den digitalen Euro, die Angst vor nachverfolgbarem Geld ernst genommen, aus Sorge um den Paradeplatz",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Die EU bringt den digitalen Euro, nachverfolgbares Geld. Habe Angst um den Paradeplatz.",
+      "jury": {
+        "anker": true,
+        "witz": true,
+        "neu": false
+      },
+      "datum": "2026-12-10"
+    },
+    {
+      "id": "2026-12-10-0757-08",
+      "typ": "politisch-aktuell",
+      "stichwort": "Kopfprämie als Gerechtigkeit ernst genommen, Coop-Kassiererin und UBS-Chef zahlen gleich viel",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Die Coop-Kassiererin und der UBS-Chef zahlen dieselbe Krankenkassenprämie. Absolut fair. Er zahlt ein Abendessen, sie den Februar.",
+      "jury": {
+        "anker": true,
+        "witz": true,
+        "neu": false
+      },
+      "datum": "2026-12-10"
+    },
+    {
+      "id": "2026-12-10-0757-09",
+      "typ": "politisch-aktuell",
+      "stichwort": "Vor dem Gesetz sind alle gleich, manche kommen nur nie bis dorthin: Vergleich, Schweigeklausel, Kunsthaus-Flügel",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "steil",
+      "haltbarkeit": "evergreen",
+      "format": 17,
+      "text": "Vor dem Gesetz sind alle gleich. Nur kommen manche nie bis zum Gesetz. Vergleich. Schweigeklausel. Neuer Flügel fürs Kunsthaus.",
+      "jury": {
+        "anker": true,
+        "witz": false,
+        "neu": true
+      },
+      "datum": "2026-12-10"
+    },
+    {
+      "id": "2026-12-10-0757-21",
+      "typ": "politisch-aktuell",
+      "stichwort": "Brack-Chef: bald kaufen Bots für uns ein, nur die Lohnarbeit nimmt uns die KI nicht ab",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Bald shoppen Bots für uns, sagt der Brack-Chef. Zur Arbeit gehen wir weiterhin selbst.",
+      "jury": {
+        "anker": true,
+        "witz": false,
+        "neu": true
+      },
+      "datum": "2026-12-10"
+    },
+    {
+      "id": "2026-12-10-0757-22",
+      "typ": "politisch-aktuell",
+      "stichwort": "Kyjiw zündet im fünften Kriegswinter den Weihnachtsbaum an, die Schweiz schickt Neutralität als Geschenk",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Kyjiw zündet im fünften Kriegswinter seinen Weihnachtsbaum an, die Schweiz schickt wie jedes Jahr ihre Neutralität. Wärmt nicht, leuchtet nicht, hält ewig.",
+      "jury": {
+        "anker": true,
+        "witz": false,
+        "neu": true
+      },
+      "datum": "2026-12-10"
+    },
+    {
+      "id": "2026-12-10-0757-24",
+      "typ": "politisch-aktuell",
+      "stichwort": "Tannensterben nach der Rekordhitze, Christbäume werden importiert, die Angst vor Überfremdung ernst genommen",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Wegen der Rekordhitze sterben die Schweizer Tannen, dieses Jahr wird der Christbaum importiert. Schwierig, was jetzt beunruhigender ist: der Klimawandel oder eine Nordmanntanne mit Migrationshintergrund.",
+      "jury": {
+        "anker": true,
+        "witz": true,
+        "neu": true
+      },
+      "datum": "2026-12-10"
+    },
+    {
+      "id": "2026-12-10-0757-27",
+      "typ": "politisch-aktuell",
+      "stichwort": "Unbezahltes Praktikum in der Zürcher Kanzlei, offen für alle, die Bewerbung braucht einen Vater",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Unbezahltes Praktikum bei einer Zürcher Kanzlei, offen für alle. Bewerbung mit Lebenslauf und Vater.",
+      "jury": {
+        "anker": true,
+        "witz": true,
+        "neu": true
+      },
+      "datum": "2026-12-10"
+    },
+    {
+      "id": "2026-12-10-0757-30",
+      "typ": "politisch-aktuell",
+      "stichwort": "Leeres Haus stehen lassen ist Eigentum, darin wohnen eine Straftat, Frage an den Hauseigentümerverband",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "steil",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Seh ich das richtig, ein Haus leer stehen lassen ist Eigentum, und darin wohnen ist eine Straftat? Frage für den Hauseigentümerverband.",
+      "jury": {
+        "anker": true,
+        "witz": false,
+        "neu": true
+      },
+      "datum": "2026-12-10"
+    },
+    {
+      "id": "2026-12-10-0757-32",
+      "typ": "politisch-aktuell",
+      "stichwort": "Firma bittet Kranke, zu Hause zu bleiben, verlangt aber ein Arztzeugnis aus dem vollen Wartezimmer",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Krank zu Hause bleiben, bittet die Firma. Arztzeugnis bitte trotzdem, abzuholen im vollen Wartezimmer.",
+      "jury": {
+        "anker": true,
+        "witz": false,
+        "neu": true
+      },
+      "datum": "2026-12-10"
     }
   ]
 }
