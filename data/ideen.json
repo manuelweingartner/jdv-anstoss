@@ -4,6 +4,21 @@
   "fertig": true,
   "ideen": [
     {
+      "id": "2026-12-11-0757-01",
+      "typ": "politisch-aktuell",
+      "stichwort": "EU gibt Panzerzügen im Krisenfall Vorfahrt vor Personenzügen, die Durchsage für alle anderen bleibt dieselbe",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "tagesgebunden",
+      "format": 3,
+      "text": "Im Krisenfall bekommen Panzerzüge in der EU Vorfahrt. Für alle anderen: Verzögerung im Betriebsablauf.",
+      "jury": {
+        "anker": true,
+        "witz": false,
+        "neu": true
+      }
+    },
+    {
       "id": "2026-12-11-0757-04",
       "typ": "politisch-aktuell",
       "stichwort": "SVP Aargau will Alois Huber wegen Steuer- und AHV-Schulden loswerden, gespielte Verwirrung, weil er doch nur das Versprechen gelebt hat",
@@ -11,47 +26,27 @@
       "schaerfe": "steil",
       "haltbarkeit": "tagesgebunden",
       "format": "frei",
-      "text": "Seh ich das richtig, die SVP Aargau will Alois Huber loswerden, weil er keine Steuern und keine AHV bezahlt hat? Dachte, das sei das Wahlversprechen."
+      "text": "Seh ich das richtig, die SVP Aargau will Alois Huber loswerden, weil er keine Steuern und keine AHV bezahlt hat? Dachte, das sei das Wahlversprechen.",
+      "jury": {
+        "anker": true,
+        "witz": true,
+        "neu": true
+      }
     },
     {
-      "id": "2026-12-11-0757-05",
+      "id": "2026-12-11-0757-10",
       "typ": "politisch-aktuell",
-      "stichwort": "Privatisierungsdogma ernst genommen: Indonesien verkauft Staatshotels, gleiche Woche will Musk Texas kaufen",
+      "stichwort": "Goldküste gegen Sans-Papiers, rhetorische Frage im Namen der Person, die dort den Pool putzt",
       "plattform": "Threads + Bluesky",
-      "schaerfe": "breit",
-      "haltbarkeit": "tagesgebunden",
-      "format": "frei",
-      "text": "Stimmt, der Staat ist ein schlechter Unternehmer und gehört verkauft. Indonesien fängt diese Woche bei den Hotels an, Elon Musk gleich bei Texas."
-    },
-    {
-      "id": "2026-12-11-0757-06",
-      "typ": "politisch-aktuell",
-      "stichwort": "Sorge um Drogen in der Fankurve ernst genommen, im VIP-Sektor heisst dasselbe anders",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "mittel",
+      "schaerfe": "steil",
       "haltbarkeit": "evergreen",
       "format": "frei",
-      "text": "Schlimm, Fussballfans brauchen immer öfter Hilfe wegen Drogen. Im VIP-Sektor heisst das Networking."
-    },
-    {
-      "id": "2026-12-11-0757-11",
-      "typ": "schnittmenge",
-      "stichwort": "Referenzzins steigt: Miete steigt sofort, Referenzzins sinkt: Senkung nur auf eingeschriebenen Brief",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "mittel",
-      "haltbarkeit": "evergreen",
-      "format": 1,
-      "text": "Steigt der Referenzzins, steigt die Miete am nächsten Termin. Sinkt er, sinkt sie nur auf eingeschriebenen Brief. Mit Begründung, Frist und Nerven."
-    },
-    {
-      "id": "2026-12-11-0757-12",
-      "typ": "politisch-aktuell",
-      "stichwort": "Shrinkflation: leere Liste der Packungen, die beim Schrumpfen auch billiger wurden",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "breit",
-      "haltbarkeit": "evergreen",
-      "format": "frei",
-      "text": "Hier eine Liste aller Packungen, die beim Schrumpfen auch billiger geworden sind:\n-\n-\nDanke für Ihren Einkauf."
+      "text": "Wie streng ist man an der Goldküste eigentlich gegen Sans-Papiers? Frage für die Person, die dort gerade die Poolfliesen schrubbt.",
+      "jury": {
+        "anker": true,
+        "witz": true,
+        "neu": false
+      }
     },
     {
       "id": "2026-12-11-0757-21",
@@ -61,17 +56,12 @@
       "schaerfe": "breit",
       "haltbarkeit": "tagesgebunden",
       "format": "frei",
-      "text": "EU-Beschluss: Im Krisenfall haben Panzerzüge Vorfahrt. Für SBB-Pendler*innen ändert sich nur die Durchsage."
-    },
-    {
-      "id": "2026-12-11-0757-22",
-      "typ": "politisch-aktuell",
-      "stichwort": "Chiesa wird Wirtschaftsminister, am selben Tag prüft der Bundesrat auf US-Druck höhere Medikamentenpreise, fremde Richter rezeptpflichtig",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "mittel",
-      "haltbarkeit": "tagesgebunden",
-      "format": 18,
-      "text": "Am Tag, an dem SVP-Mann Chiesa Wirtschaftsminister wird, prüft der Bundesrat höhere Medikamentenpreise, weil Washington es verlangt. Fremde Richter. Jetzt rezeptpflichtig."
+      "text": "EU-Beschluss: Im Krisenfall haben Panzerzüge Vorfahrt. Für SBB-Pendler*innen ändert sich nur die Durchsage.",
+      "jury": {
+        "anker": true,
+        "neu": true,
+        "witz": true
+      }
     },
     {
       "id": "2026-12-11-0757-23",
@@ -81,27 +71,87 @@
       "schaerfe": "steil",
       "haltbarkeit": "tagesgebunden",
       "format": "frei",
-      "text": "Die italienische Gemeinde Vaglia macht sechs zum Tode verurteilte Iraner zu Ehrenbürgern. Bei uns läge ihr Einbürgerungsgesuch noch beim Gemeinderat. Bis nach der Hinrichtung."
+      "text": "Die italienische Gemeinde Vaglia macht sechs zum Tode verurteilte Iraner zu Ehrenbürgern. Bei uns läge ihr Einbürgerungsgesuch noch beim Gemeinderat. Bis nach der Hinrichtung.",
+      "jury": {
+        "anker": true,
+        "witz": true,
+        "neu": true
+      }
     },
     {
-      "id": "2026-12-11-0757-27",
+      "id": "2026-12-11-0757-24",
       "typ": "politisch-aktuell",
-      "stichwort": "Leere Liste der Verwaltungsrät*innen, die beim Stellenabbau auf den eigenen Bonus verzichtet haben",
+      "stichwort": "SVP Aargau entzieht Nationalrat Alois Huber wegen Steuer- und AHV-Schulden das Vertrauen, die Ausschaffungslogik ernst genommen",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "SVP-Nationalrat Alois Huber hat Schulden bei Steuern und AHV. Stimmt, wer nicht einzahlt, gehört ausgeschafft, weiss jetzt nur nicht genau, wohin mit einem Aargauer.",
+      "jury": {
+        "anker": true,
+        "witz": true,
+        "neu": false
+      }
+    },
+    {
+      "id": "2026-12-11-0757-25",
+      "typ": "politisch-aktuell",
+      "stichwort": "Moskauer Gericht schickt Journalisten Roldugin wegen Recherchen zum Reichtum der Regierung ins Straflager, Schweizer Selbstbild ernst genommen",
       "plattform": "Threads + Bluesky",
       "schaerfe": "breit",
-      "haltbarkeit": "evergreen",
+      "haltbarkeit": "tagesgebunden",
       "format": "frei",
-      "text": "Hier alle Verwaltungsrät*innen, die bei einem Stellenabbau freiwillig auf den eigenen Bonus verzichtet haben:\n-\n-\nDie Pressestelle sucht noch."
+      "text": "Moskau schickt einen Journalisten ins Straflager, weil er über das Vermögen von Ministern schrieb. So was wäre in der Schweiz undenkbar, hier traut sich keiner.",
+      "jury": {
+        "anker": true,
+        "witz": true,
+        "neu": true
+      }
     },
     {
-      "id": "2026-12-11-0757-28",
+      "id": "2026-12-11-0757-26",
+      "typ": "schnittmenge",
+      "stichwort": "Angst vor Sozialbetrug ernst genommen, bis die IV einer Long-Covid-Betroffenen glaubt",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "steil",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Habe Angst vor Sozialbetrug. Neulich hat die IV einer Frau mit Long Covid geglaubt.",
+      "jury": {
+        "anker": true,
+        "witz": true,
+        "neu": true
+      }
+    },
+    {
+      "id": "2026-12-11-0757-29",
       "typ": "politisch-aktuell",
-      "stichwort": "Länger leben heisst länger arbeiten, das Argument des Arbeitgeberverbands umgekehrt auf den Gerüstbauer angewendet, der früher stirbt",
+      "stichwort": "Vier-Tage-Woche gilt als unbezahlbar, Aktionär*innen haben die Null-Tage-Woche",
       "plattform": "Threads + Bluesky",
       "schaerfe": "mittel",
       "haltbarkeit": "evergreen",
+      "format": 1,
+      "text": "Die Vier-Tage-Woche sei unbezahlbar, sagen die Arbeitgeber. Für Aktionär*innen gibt es die Null-Tage-Woche seit jeher.",
+      "jury": {
+        "anker": false,
+        "neu": true,
+        "witz": true
+      }
+    },
+    {
+      "id": "2026-12-11-0757-30",
+      "typ": "politisch-aktuell",
+      "stichwort": "Zürichberg reagiert auf Lohnforderung der Putzhilfe und auf Gebührenerhöhung des Vermögensverwalters",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "steil",
+      "haltbarkeit": "evergreen",
       "format": "frei",
-      "text": "Wer länger lebt, soll länger arbeiten, findet der Arbeitgeberverband. Darf dann der Gerüstbauer, der Jahre vor seinem Chef stirbt, entsprechend früher aufhören?"
+      "text": "Putzhilfe will mehr Lohn, Zürichberg so: Frechheit, wir zahlen doch schon bar. Vermögensverwalter will mehr Gebühren, Zürichberg so: selbstverständlich, mit Apéro.",
+      "jury": {
+        "anker": true,
+        "neu": false,
+        "witz": true
+      }
     }
   ]
 }
