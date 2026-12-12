@@ -1,8 +1,38 @@
 {
   "datum": "2026-12-12",
-  "hinweis": "2 von 10 da, der Rest lädt noch.",
+  "hinweis": "5 von 10 da, der Rest lädt noch.",
   "fertig": false,
   "ideen": [
+    {
+      "id": "2026-12-12-0757-04",
+      "typ": "politisch-aktuell",
+      "stichwort": "SVP-Zwischenfragen bremsen die EU-Debatte im Nationalrat bis in die Nachtschicht, die Angst vor Brüssel als Parlamentslähmung ernst genommen",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Habe Angst, dass uns die EU-Verträge das Parlament lahmlegen. Zum Glück erledigt das die SVP schon vorher, mit Zwischenfragen bis in die Nachtschicht."
+    },
+    {
+      "id": "2026-12-12-0757-05",
+      "typ": "politisch-aktuell",
+      "stichwort": "Parlament einigt sich bei den Bilateralen III auf den Lohnschutz, der Lohndumping-Angst vor fremden Firmen zugestimmt",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Stimmt, ohne strengen Lohnschutz in den EU-Verträgen drücken bald fremde Firmen unsere Löhne. Das war bisher Chefsache."
+    },
+    {
+      "id": "2026-12-12-0757-06",
+      "typ": "politisch-aktuell",
+      "stichwort": "Notenbankchef Warsh erhöht den Leitzins gegen den Druck aus dem Weissen Haus, gespielte Sorge um ihn mit Schweizer Asylpraxis",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "steil",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "US-Notenbankchef Warsh erhöht den Leitzins gegen Trumps Willen. Hoffentlich gilt das hier als Asylgrund."
+    },
     {
       "id": "2026-12-12-0757-11",
       "typ": "schnittmenge",
