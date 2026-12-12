@@ -1,8 +1,38 @@
 {
   "datum": "2026-12-12",
-  "hinweis": "9 von 10 da, der Rest lädt noch.",
+  "hinweis": "10 von 10 da, der Rest lädt noch.",
   "fertig": false,
   "ideen": [
+    {
+      "id": "2026-12-12-0757-01",
+      "typ": "politisch-aktuell",
+      "stichwort": "Axpo warnt vor der Winterstromlücke, beim Windstrom ist die Schweiz Europas Schlusslicht, Windräder stören den Blick aufs AKW",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Bei Windstrom ist die Schweiz Europas Schlusslicht. Windräder stören eben den Blick aufs AKW."
+    },
+    {
+      "id": "2026-12-12-0757-02",
+      "typ": "politisch-aktuell",
+      "stichwort": "Gleiche Woche: EU senkt die Zigaretten-Freimenge auf eine Stange, die EVP holt im Parlament Rechtsaussen ohne Kontrolle rein",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "tagesgebunden",
+      "format": 18,
+      "text": "Die EU lässt bald nur eine Stange Zigaretten über die Grenze. Gleiche Woche holt die EVP im EU-Parlament ganze Fraktionen von Rechtsaussen rein, zollfrei, ohne Deklaration."
+    },
+    {
+      "id": "2026-12-12-0757-03",
+      "typ": "politisch-aktuell",
+      "stichwort": "US-Militär tötet erneut auf einem mutmasslichen Drogenboot, Unschuldsvermutung nur für Präsidenten mit Strafregister",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "steil",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Trumps Militär hat mindestens 250 Menschen auf mutmasslichen Drogenbooten getötet, ohne Anklage, ohne Prozess. Gilt die Unschuldsvermutung nur für Präsidenten mit Strafregister?"
+    },
     {
       "id": "2026-12-12-0757-04",
       "typ": "politisch-aktuell",
@@ -72,26 +102,6 @@
       "haltbarkeit": "evergreen",
       "format": "frei",
       "text": "Angestellte wollen mehr Ferien, Arbeitgeberverband so: Ruin, Standort, Asien. CEO nimmt ein Sabbatical, Verwaltungsrat so: wohlverdient, Kraft tanken, Lohn läuft weiter."
-    },
-    {
-      "id": "2026-12-12-0757-29",
-      "typ": "politisch-aktuell",
-      "stichwort": "Unbezahlte Haus- und Care-Arbeit über 400 Milliarden wert, ausbezahlt als Frühstück im Bett am Muttertag",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "breit",
-      "haltbarkeit": "evergreen",
-      "format": "frei",
-      "text": "Unbezahlte Haus- und Care-Arbeit wäre in der Schweiz jedes Jahr über 400 Milliarden Franken wert. Ausbezahlt wird sie in Naturalien: Frühstück im Bett, einmal im Jahr, im Mai."
-    },
-    {
-      "id": "2026-12-12-0757-30",
-      "typ": "politisch-aktuell",
-      "stichwort": "Ab wie vielen Millionen heisst Gier Leistungsbereitschaft, Frage an die FDP und ihre Sorge vor falschen Anreizen bei der Sozialhilfe",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "steil",
-      "haltbarkeit": "evergreen",
-      "format": "frei",
-      "text": "Ab wie vielen Millionen heisst Gier eigentlich Leistungsbereitschaft? Frage für die FDP, die bei der Sozialhilfe ständig vor falschen Anreizen warnt."
     }
   ]
 }
