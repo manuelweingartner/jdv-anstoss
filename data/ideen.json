@@ -1,6 +1,6 @@
 {
   "datum": "2026-12-12",
-  "hinweis": "10 Vorschläge, Dubletten-Check läuft noch.",
+  "hinweis": "",
   "fertig": true,
   "ideen": [
     {
@@ -79,6 +79,21 @@
       }
     },
     {
+      "id": "2026-12-12-0757-08",
+      "typ": "politisch-aktuell",
+      "stichwort": "Leere Liste: Väter, die im Bewerbungsgespräch nach der Kinderbetreuung gefragt wurden",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Alle Väter, die im Bewerbungsgespräch nach der Kinderbetreuung gefragt wurden:\n-\n-\nFertig.",
+      "jury": {
+        "anker": true,
+        "witz": false,
+        "neu": true
+      }
+    },
+    {
       "id": "2026-12-12-0757-11",
       "typ": "schnittmenge",
       "stichwort": "Mercedes verlängert die Arbeitszeit bei gleichem Lohn, die Umkehrung heisst Vorstand",
@@ -121,21 +136,6 @@
         "anker": true,
         "witz": true,
         "neu": true
-      }
-    },
-    {
-      "id": "2026-12-12-0757-25",
-      "typ": "politisch-aktuell",
-      "stichwort": "SVP-Zwischenfragen zwingen den Nationalrat bei der EU-Debatte in Nachtschichten, die Angst vor einer gelähmten Schweiz ernst genommen",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "steil",
-      "haltbarkeit": "tagesgebunden",
-      "format": "frei",
-      "text": "Habe Angst, dass die EU-Verträge die Schweiz lähmen. Merkt man jetzt schon: wegen der Zwischenfragen der SVP muss der Nationalrat in die Nachtschicht.",
-      "jury": {
-        "anker": true,
-        "witz": true,
-        "neu": false
       }
     },
     {
