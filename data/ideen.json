@@ -11,17 +11,12 @@
       "schaerfe": "breit",
       "haltbarkeit": "evergreen",
       "format": "frei",
-      "text": "Bei Windstrom ist die Schweiz Europas Schlusslicht. Windräder stören eben den Blick aufs AKW."
-    },
-    {
-      "id": "2026-12-12-0757-02",
-      "typ": "politisch-aktuell",
-      "stichwort": "Gleiche Woche: EU senkt die Zigaretten-Freimenge auf eine Stange, die EVP holt im Parlament Rechtsaussen ohne Kontrolle rein",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "mittel",
-      "haltbarkeit": "tagesgebunden",
-      "format": 18,
-      "text": "Die EU lässt bald nur eine Stange Zigaretten über die Grenze. Gleiche Woche holt die EVP im EU-Parlament ganze Fraktionen von Rechtsaussen rein, zollfrei, ohne Deklaration."
+      "text": "Bei Windstrom ist die Schweiz Europas Schlusslicht. Windräder stören eben den Blick aufs AKW.",
+      "jury": {
+        "anker": true,
+        "witz": true,
+        "neu": true
+      }
     },
     {
       "id": "2026-12-12-0757-03",
@@ -31,17 +26,12 @@
       "schaerfe": "steil",
       "haltbarkeit": "tagesgebunden",
       "format": "frei",
-      "text": "Trumps Militär hat mindestens 250 Menschen auf mutmasslichen Drogenbooten getötet, ohne Anklage, ohne Prozess. Gilt die Unschuldsvermutung nur für Präsidenten mit Strafregister?"
-    },
-    {
-      "id": "2026-12-12-0757-04",
-      "typ": "politisch-aktuell",
-      "stichwort": "SVP-Zwischenfragen bremsen die EU-Debatte im Nationalrat bis in die Nachtschicht, die Angst vor Brüssel als Parlamentslähmung ernst genommen",
-      "plattform": "Threads + Bluesky",
-      "schaerfe": "mittel",
-      "haltbarkeit": "tagesgebunden",
-      "format": "frei",
-      "text": "Habe Angst, dass uns die EU-Verträge das Parlament lahmlegen. Zum Glück erledigt das die SVP schon vorher, mit Zwischenfragen bis in die Nachtschicht."
+      "text": "Trumps Militär hat mindestens 250 Menschen auf mutmasslichen Drogenbooten getötet, ohne Anklage, ohne Prozess. Gilt die Unschuldsvermutung nur für Präsidenten mit Strafregister?",
+      "jury": {
+        "anker": true,
+        "witz": false,
+        "neu": true
+      }
     },
     {
       "id": "2026-12-12-0757-05",
@@ -51,7 +41,12 @@
       "schaerfe": "breit",
       "haltbarkeit": "evergreen",
       "format": "frei",
-      "text": "Stimmt, ohne strengen Lohnschutz in den EU-Verträgen drücken bald fremde Firmen unsere Löhne. Das war bisher Chefsache."
+      "text": "Stimmt, ohne strengen Lohnschutz in den EU-Verträgen drücken bald fremde Firmen unsere Löhne. Das war bisher Chefsache.",
+      "jury": {
+        "anker": false,
+        "witz": true,
+        "neu": true
+      }
     },
     {
       "id": "2026-12-12-0757-06",
@@ -61,7 +56,27 @@
       "schaerfe": "steil",
       "haltbarkeit": "tagesgebunden",
       "format": "frei",
-      "text": "US-Notenbankchef Warsh erhöht den Leitzins gegen Trumps Willen. Hoffentlich gilt das hier als Asylgrund."
+      "text": "US-Notenbankchef Warsh erhöht den Leitzins gegen Trumps Willen. Hoffentlich gilt das hier als Asylgrund.",
+      "jury": {
+        "anker": true,
+        "witz": false,
+        "neu": true
+      }
+    },
+    {
+      "id": "2026-12-12-0757-07",
+      "typ": "politisch-aktuell",
+      "stichwort": "Die Abwesenheitsnotiz als einzige Arbeitsniederlegung, die in der Schweiz niemanden stört",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Abwesenheitsnotizen sind die einzige Arbeitsniederlegung, gegen die in der Schweiz kein Arbeitgeberverband etwas hat. Streik mit Rückkehrdatum und Stellvertretung.",
+      "jury": {
+        "anker": true,
+        "witz": false,
+        "neu": true
+      }
     },
     {
       "id": "2026-12-12-0757-11",
@@ -71,7 +86,12 @@
       "schaerfe": "mittel",
       "haltbarkeit": "tagesgebunden",
       "format": 1,
-      "text": "Mehr Arbeit für gleichen Lohn heisst bei Mercedes «Standortsicherung». Mehr Lohn für gleiche Arbeit heisst dort «Vorstand»."
+      "text": "Mehr Arbeit für gleichen Lohn heisst bei Mercedes «Standortsicherung». Mehr Lohn für gleiche Arbeit heisst dort «Vorstand».",
+      "jury": {
+        "anker": true,
+        "witz": true,
+        "neu": false
+      }
     },
     {
       "id": "2026-12-12-0757-12",
@@ -81,27 +101,57 @@
       "schaerfe": "breit",
       "haltbarkeit": "evergreen",
       "format": 16,
-      "text": "Cumulus merkt nach drei Einkäufen, dass jemand krank ist, und schickt Rabatte. Die IV merkt es nach drei Gutachten nicht und schickt ein viertes."
+      "text": "Cumulus merkt nach drei Einkäufen, dass jemand krank ist, und schickt Rabatte. Die IV merkt es nach drei Gutachten nicht und schickt ein viertes.",
+      "jury": {
+        "anker": true,
+        "witz": true,
+        "neu": true
+      }
     },
     {
-      "id": "2026-12-12-0757-27",
+      "id": "2026-12-12-0757-24",
       "typ": "politisch-aktuell",
-      "stichwort": "Leere Liste der Studien, nach denen Menschen am Freitagnachmittag noch produktiv sind, dafür ein Arbeitgeberverband",
+      "stichwort": "Säntisbahn verzögert sich wegen eines weiteren Sicherheitsnachweises des BAV, der Klage über lähmende Bürokratie wird recht gegeben",
       "plattform": "Threads + Bluesky",
-      "schaerfe": "mittel",
-      "haltbarkeit": "evergreen",
+      "schaerfe": "breit",
+      "haltbarkeit": "tagesgebunden",
       "format": "frei",
-      "text": "Hier alle Studien, nach denen Menschen am Freitagnachmittag noch produktiv sind:\n-\n-\nDafür ein Arbeitgeberverband."
+      "text": "Klar, die Bürokratie lähmt dieses Land. Die neue Säntisbahn darf nicht fahren, bloss weil das Bundesamt für Verkehr nachgewiesen haben will, dass sie nicht abstürzt.",
+      "jury": {
+        "anker": true,
+        "witz": true,
+        "neu": true
+      }
     },
     {
-      "id": "2026-12-12-0757-28",
+      "id": "2026-12-12-0757-25",
       "typ": "politisch-aktuell",
-      "stichwort": "Mehr Ferien für Angestellte gegen Sabbatical für den CEO, Reaktionen von Arbeitgeberverband und Verwaltungsrat",
+      "stichwort": "SVP-Zwischenfragen zwingen den Nationalrat bei der EU-Debatte in Nachtschichten, die Angst vor einer gelähmten Schweiz ernst genommen",
       "plattform": "Threads + Bluesky",
-      "schaerfe": "mittel",
+      "schaerfe": "steil",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Habe Angst, dass die EU-Verträge die Schweiz lähmen. Merkt man jetzt schon: wegen der Zwischenfragen der SVP muss der Nationalrat in die Nachtschicht.",
+      "jury": {
+        "anker": true,
+        "witz": true,
+        "neu": false
+      }
+    },
+    {
+      "id": "2026-12-12-0757-29",
+      "typ": "politisch-aktuell",
+      "stichwort": "Unbezahlte Haus- und Care-Arbeit über 400 Milliarden wert, ausbezahlt als Frühstück im Bett am Muttertag",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
       "haltbarkeit": "evergreen",
       "format": "frei",
-      "text": "Angestellte wollen mehr Ferien, Arbeitgeberverband so: Ruin, Standort, Asien. CEO nimmt ein Sabbatical, Verwaltungsrat so: wohlverdient, Kraft tanken, Lohn läuft weiter."
+      "text": "Unbezahlte Haus- und Care-Arbeit wäre in der Schweiz jedes Jahr über 400 Milliarden Franken wert. Ausbezahlt wird sie in Naturalien: Frühstück im Bett, einmal im Jahr, im Mai.",
+      "jury": {
+        "anker": true,
+        "witz": true,
+        "neu": true
+      }
     }
   ]
 }
