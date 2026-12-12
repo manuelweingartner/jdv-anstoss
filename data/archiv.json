@@ -27237,6 +27237,150 @@
         "neu": true
       },
       "datum": "2026-12-10"
+    },
+    {
+      "id": "2026-12-11-0757-01",
+      "typ": "politisch-aktuell",
+      "stichwort": "EU gibt Panzerzügen im Krisenfall Vorfahrt vor Personenzügen, die Durchsage für alle anderen bleibt dieselbe",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "tagesgebunden",
+      "format": 3,
+      "text": "Im Krisenfall bekommen Panzerzüge in der EU Vorfahrt. Für alle anderen: Verzögerung im Betriebsablauf.",
+      "jury": {
+        "anker": true,
+        "witz": false,
+        "neu": true
+      },
+      "datum": "2026-12-11"
+    },
+    {
+      "id": "2026-12-11-0757-02",
+      "typ": "politisch-aktuell",
+      "stichwort": "US-Druck auf Medikamentenpreise, Pharma reicht die Rechnung an die Schweiz weiter, der Bundesrat schreibt einen Bericht",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Trump will billigere Medikamente für Amerika. Roche so: gerne, dann zahlt halt die Schweiz mehr, Bundesrat so: klingt fair, Bericht folgt.",
+      "jury": {
+        "anker": true,
+        "witz": false,
+        "neu": true
+      },
+      "datum": "2026-12-11"
+    },
+    {
+      "id": "2026-12-11-0757-04",
+      "typ": "politisch-aktuell",
+      "stichwort": "SVP Aargau will Alois Huber wegen Steuer- und AHV-Schulden loswerden, gespielte Verwirrung, weil er doch nur das Versprechen gelebt hat",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "steil",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Seh ich das richtig, die SVP Aargau will Alois Huber loswerden, weil er keine Steuern und keine AHV bezahlt hat? Dachte, das sei das Wahlversprechen.",
+      "jury": {
+        "anker": true,
+        "witz": true,
+        "neu": true
+      },
+      "datum": "2026-12-11"
+    },
+    {
+      "id": "2026-12-11-0757-05",
+      "typ": "politisch-aktuell",
+      "stichwort": "Privatisierungsdogma ernst genommen: Indonesien verkauft Staatshotels, gleiche Woche will Musk Texas kaufen",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Stimmt, der Staat ist ein schlechter Unternehmer und gehört verkauft. Indonesien fängt diese Woche bei den Hotels an, Elon Musk gleich bei Texas.",
+      "jury": {
+        "anker": true,
+        "witz": false,
+        "neu": false
+      },
+      "datum": "2026-12-11"
+    },
+    {
+      "id": "2026-12-11-0757-10",
+      "typ": "politisch-aktuell",
+      "stichwort": "Goldküste gegen Sans-Papiers, rhetorische Frage im Namen der Person, die dort den Pool putzt",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "steil",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Wie streng ist man an der Goldküste eigentlich gegen Sans-Papiers? Frage für die Person, die dort gerade die Poolfliesen schrubbt.",
+      "jury": {
+        "anker": true,
+        "witz": true,
+        "neu": false
+      },
+      "datum": "2026-12-11"
+    },
+    {
+      "id": "2026-12-11-0757-23",
+      "typ": "politisch-aktuell",
+      "stichwort": "Vaglia macht zum Tode verurteilte Iraner zu Ehrenbürgern, in der Schweiz läge das Einbürgerungsgesuch bis nach der Hinrichtung beim Gemeinderat",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "steil",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Die italienische Gemeinde Vaglia macht sechs zum Tode verurteilte Iraner zu Ehrenbürgern. Bei uns läge ihr Einbürgerungsgesuch noch beim Gemeinderat. Bis nach der Hinrichtung.",
+      "jury": {
+        "anker": true,
+        "witz": true,
+        "neu": true
+      },
+      "datum": "2026-12-11"
+    },
+    {
+      "id": "2026-12-11-0757-25",
+      "typ": "politisch-aktuell",
+      "stichwort": "Moskauer Gericht schickt Journalisten Roldugin wegen Recherchen zum Reichtum der Regierung ins Straflager, Schweizer Selbstbild ernst genommen",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "tagesgebunden",
+      "format": "frei",
+      "text": "Moskau schickt einen Journalisten ins Straflager, weil er über das Vermögen von Ministern schrieb. So was wäre in der Schweiz undenkbar, hier traut sich keiner.",
+      "jury": {
+        "anker": true,
+        "witz": true,
+        "neu": true
+      },
+      "datum": "2026-12-11"
+    },
+    {
+      "id": "2026-12-11-0757-30",
+      "typ": "politisch-aktuell",
+      "stichwort": "Zürichberg reagiert auf Lohnforderung der Putzhilfe und auf Gebührenerhöhung des Vermögensverwalters",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "steil",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Putzhilfe will mehr Lohn, Zürichberg so: Frechheit, wir zahlen doch schon bar. Vermögensverwalter will mehr Gebühren, Zürichberg so: selbstverständlich, mit Apéro.",
+      "jury": {
+        "anker": true,
+        "neu": false,
+        "witz": true
+      },
+      "datum": "2026-12-11"
+    },
+    {
+      "id": "2026-12-11-0757-32",
+      "typ": "politisch-aktuell",
+      "stichwort": "Shrinkflation als Solidarität mit den Lohnabhängigen, Toblerone fühlt mit",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Mehr Prämie, mehr Miete, gleicher Lohn. Toblerone so: Wir fühlen mit, uns fehlen auch Zacken. Und das Matterhorn.",
+      "jury": {
+        "anker": true,
+        "witz": false,
+        "neu": true
+      },
+      "datum": "2026-12-11"
     }
   ]
 }
