@@ -1,6 +1,6 @@
 {
   "datum": "2026-12-12",
-  "hinweis": "5 von 10 da, der Rest lädt noch.",
+  "hinweis": "9 von 10 da, der Rest lädt noch.",
   "fertig": false,
   "ideen": [
     {
@@ -52,6 +52,46 @@
       "haltbarkeit": "evergreen",
       "format": 16,
       "text": "Cumulus merkt nach drei Einkäufen, dass jemand krank ist, und schickt Rabatte. Die IV merkt es nach drei Gutachten nicht und schickt ein viertes."
+    },
+    {
+      "id": "2026-12-12-0757-27",
+      "typ": "politisch-aktuell",
+      "stichwort": "Leere Liste der Studien, nach denen Menschen am Freitagnachmittag noch produktiv sind, dafür ein Arbeitgeberverband",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Hier alle Studien, nach denen Menschen am Freitagnachmittag noch produktiv sind:\n-\n-\nDafür ein Arbeitgeberverband."
+    },
+    {
+      "id": "2026-12-12-0757-28",
+      "typ": "politisch-aktuell",
+      "stichwort": "Mehr Ferien für Angestellte gegen Sabbatical für den CEO, Reaktionen von Arbeitgeberverband und Verwaltungsrat",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "mittel",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Angestellte wollen mehr Ferien, Arbeitgeberverband so: Ruin, Standort, Asien. CEO nimmt ein Sabbatical, Verwaltungsrat so: wohlverdient, Kraft tanken, Lohn läuft weiter."
+    },
+    {
+      "id": "2026-12-12-0757-29",
+      "typ": "politisch-aktuell",
+      "stichwort": "Unbezahlte Haus- und Care-Arbeit über 400 Milliarden wert, ausbezahlt als Frühstück im Bett am Muttertag",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "breit",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Unbezahlte Haus- und Care-Arbeit wäre in der Schweiz jedes Jahr über 400 Milliarden Franken wert. Ausbezahlt wird sie in Naturalien: Frühstück im Bett, einmal im Jahr, im Mai."
+    },
+    {
+      "id": "2026-12-12-0757-30",
+      "typ": "politisch-aktuell",
+      "stichwort": "Ab wie vielen Millionen heisst Gier Leistungsbereitschaft, Frage an die FDP und ihre Sorge vor falschen Anreizen bei der Sozialhilfe",
+      "plattform": "Threads + Bluesky",
+      "schaerfe": "steil",
+      "haltbarkeit": "evergreen",
+      "format": "frei",
+      "text": "Ab wie vielen Millionen heisst Gier eigentlich Leistungsbereitschaft? Frage für die FDP, die bei der Sozialhilfe ständig vor falschen Anreizen warnt."
     }
   ]
 }
