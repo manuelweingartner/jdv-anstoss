@@ -1,57 +1,51 @@
 {
-  "stand": "2026-12-11T17:00:36+01:00",
-  "lauf": "1700",
+  "stand": "2026-12-12T08:00:27+01:00",
+  "lauf": "0800",
   "fotos": [
     {
-      "id": "1700-1",
-      "titel": "Ausbildung und Forschung – Bundesrat will Lifesciences-Standort Schweiz stärken",
-      "was": "Bundesrat an der Medienkonferenz, vielleicht im Labor mit Pharmavertretern",
-      "richtung": "Mechanik: Doppelmoral zwischen zwei Gruppen. Achse: Der Bundesrat rettet den Pharmastandort, und die Prämienzahlenden zahlen die Medikamentenpreise.",
+      "id": "0800-1",
+      "titel": "Kanada baut eine CIA auf: Mark Carney vertraut dem US-Geheimdienst nicht mehr und schickt eigene Spione ins Ausland",
+      "was": "Mark Carney ernst am Rednerpult vor kanadischer Flagge",
+      "richtung": "Mechanik: Umetikettieren derselben Handlung. Achse: Der freundlichste Nachbar der Welt bespitzelt jetzt seinen Verbündeten so wie sonst nur Feinde.",
       "grund": "breit",
-      "raum": "schweiz",
-      "quelle": "SRF",
-      "auch_bei": [
-        "NZZ"
-      ],
-      "artikel": "https://www.srf.ch/news/schweiz/ausbildung-und-forschung-bundesrat-will-lifesciences-standort-schweiz-staerken",
-      "bild": "https://www.srf.ch/static/cms/images/branded_srf_news/dbffb5d.jpg",
-      "zeit": "2026-12-11T16:35+01:00"
-    },
-    {
-      "id": "1700-2",
-      "titel": "Mit diesen Männern will Gadi Eisenkot Israel verändern",
-      "was": "Eisenkot mit seinen Ministern beim Gruppenfoto oder Handschlag",
-      "richtung": "Mechanik: Umetikettieren derselben Handlung. Achse: Gefeiert wird ein Neuanfang, regiert wird mit einer Minderheitsregierung, die jederzeit kippen kann.",
-      "grund": "breit",
-      "raum": "",
+      "raum": "weltweit",
       "quelle": "NZZ",
       "auch_bei": [
-        "SRF",
-        "Tagesschau"
+        "Spiegel"
       ],
-      "artikel": "https://www.nzz.ch/international/mit-diesen-maennern-will-gadi-eisenkot-israel-veraendern-ld.10089739",
-      "bild": "https://img-msp-prod.nzz.ch/2026/12/11/016e1347-389c-4ff5-a5c8-2125447e86b7.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=1333,1333,x334,y0",
-      "zeit": "2026-12-11T15:31+01:00"
+      "artikel": "https://www.nzz.ch/international/mark-carney-baut-kanadas-cia-auf-eine-antwort-auf-trumps-feindseligkeiten-ld.10090028",
+      "bild": "https://img-msp-prod.nzz.ch/2026/12/10/f726fbfd-b49a-4670-a69e-15e4ffaffd73.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=2000,2000,x500,y0",
+      "zeit": "2026-12-12T05:30+01:00"
     },
     {
-      "id": "1700-3",
-      "titel": "Fast halbe Million Franken: «VD 7» überflügelt sogar «SO 1»",
-      "was": "Autonummer VD 7 im Bild, Steigerung um fast eine halbe Million",
-      "richtung": "Mechanik: Grössenordnung an etwas Unpassendem messen. Achse: Eine halbe Million für eine einzige Ziffer auf Blech, während anderswo um jeden Franken gefeilscht wird.",
+      "id": "0800-2",
+      "titel": "Staatssekretärin im Umweltministerium: AfD verliert in Sachsen-Anhalt erstes Regierungsmitglied",
+      "was": "Ulrich Siegmund mit Kabinett beim Gruppenfoto in Magdeburg",
+      "richtung": "Mechanik: Grössenordnung an etwas Unpassendem messen. Achse: Die Partei verspricht einen Neuanfang mit hartem Durchgreifen und bringt nicht einmal das eigene Kabinett vollständig ins Amt.",
+      "grund": "breit",
+      "raum": "",
+      "quelle": "taz",
+      "auch_bei": [
+        "Spiegel"
+      ],
+      "artikel": "https://taz.de/Staatssekretaerin-im-Umweltministerium/!6237998/",
+      "bild": "https://taz.de/picture/8921845/948/afd-staatssekretarin-sachsen-anhalt-regierung.jpeg",
+      "zeit": "2026-12-11T16:43+01:00"
+    },
+    {
+      "id": "0800-3",
+      "titel": "Über 3 Stunden diskutiert – darum bleibt Jans Asylminister",
+      "was": "Beat Jans und Marco Chiesa nebeneinander nach der Bundesratssitzung",
+      "richtung": "Mechanik: Rollenrede aus Sicht des Abgebildeten. Achse: Die Landesregierung spricht von Stabilität, und einer wollte nach drei Stunden Streit trotzdem nur weg aus seinem Departement.",
       "grund": "memetauglich",
       "raum": "schweiz",
       "quelle": "20 Minuten",
       "auch_bei": [],
-      "artikel": "https://www.20min.ch/story/autonummer-auktion-fast-eine-halbe-million-fuer-vd-7-und-der-preis-steigt-weiter-103683452",
-      "bild": "https://image.20min.ch/2026/12/11/e9e6c269-c4b1-4f0b-95b4-58c8acd6ecc4.jpg?s=2c8916d3c53d4352e6991b2fac429bb5",
-      "zeit": "2026-12-11T16:07+01:00"
+      "artikel": "https://www.20min.ch/story/departementsverteilung-ueber-3-stunden-diskutiert-darum-bleibt-jans-asylminister-103683699",
+      "bild": "https://image.20min.ch/2026/12/12/67c433af-7c32-4ee4-9835-57c058b4a186.jpg?s=48b4629174d616ce02553362ab79b0b0",
+      "zeit": "2026-12-12T07:28+01:00"
     }
   ],
-  "erwartet": [
-    {
-      "wann": "heute im Lauf des Tages",
-      "was": "Ernennung weiterer Staatssekretäre in Sachsen-Anhalt, Urkundenübergabe mit Handschlag"
-    }
-  ],
+  "erwartet": [],
   "hinweis": ""
 }
