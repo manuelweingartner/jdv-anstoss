@@ -1,46 +1,46 @@
 {
-  "stand": "2026-12-11T08:00:53+01:00",
+  "stand": "2026-12-12T08:00:49+01:00",
   "vorschlaege": [
+    {
+      "vorlage": "winnie",
+      "name": "Tuxedo Winnie The Pooh",
+      "zeilen": [
+        "EU-Debatte verschleppen",
+        "Fragerecht wahrnehmen"
+      ],
+      "warum": "die SVP-Blockade kommt im Nationalrat als vornehmes Parlamentsrecht daher",
+      "bild": "vorschlag-1.jpg"
+    },
     {
       "vorlage": "abzweigung",
       "name": "Left Exit 12 Off Ramp",
       "zeilen": [
-        "Rhetorik der extremen Rechten",
-        "Sozialdemokratische Migrationspolitik",
-        "Mette Frederiksen"
+        "Länger arbeiten, gleicher Lohn",
+        "Bessere Autos bauen",
+        "Mercedes-Vorstand"
       ],
-      "warum": "eine Sozialdemokratin, die in letzter Sekunde nach rechts abbiegt, ist genau dieser Kurswechsel",
-      "bild": "vorschlag-1.jpg"
+      "warum": "in der Krise biegt die Führung zur Belegschaft ab statt zum eigenen Produkt",
+      "bild": "vorschlag-2.jpg"
     },
     {
       "vorlage": "doge",
       "name": "Buff Doge vs. Cheems",
       "zeilen": [
-        "Schutzraum für jede Person",
-        "Bunkerland Schweiz seit 1963",
-        "Einstellhalle Thun",
-        "Ebene minus 2"
+        "Swissair 1990",
+        "Stolz der Nation",
+        "Swiss 2027",
+        "Piloten ohne Vertrag"
       ],
-      "warum": "der stolze Bunkermythos neben dem Parkhaus als Notunterkunft ist der Abstieg von früher zu heute",
-      "bild": "vorschlag-2.jpg"
-    },
-    {
-      "vorlage": "winnie",
-      "name": "Tuxedo Winnie The Pooh",
-      "zeilen": [
-        "Wir zahlen, was Trump will",
-        "Bundesratsbericht zur Preisgestaltung"
-      ],
-      "warum": "Nachgeben unter US-Druck kommt als vornehmer Massnahmenbericht verpackt daher",
+      "warum": "der behauptete Glanz der Schweizer Luftfahrt neben dem vertragslosen Jahresstart",
       "bild": "vorschlag-3.jpg"
     },
     {
       "vorlage": "schild",
       "name": "Change My Mind",
       "zeilen": [
-        "Departemente verteilt das Dienstalter, nicht die Eignung"
+        "Albert Rösti fürchtet den Wind"
       ],
-      "warum": "die ausgebliebene Rochade belegt eine These, der niemand im Bundesrat widersprechen kann",
+      "warum": "die Schweiz ist bei der Windkraft Schlusslicht, der Energieminister müsste also widersprechen und kann es nicht",
       "bild": "vorschlag-4.jpg"
     }
   ]
